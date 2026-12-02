@@ -132,3 +132,7 @@ uv run python -m deeplearning.train \
 - **Тесты без артефактов:** на чистом клоне без весов и изображений часть тестов пропускается (`skipped`).
 
 Замечания и результаты аудита удобно оставлять в [Issues](https://github.com/darklezzzz/hand-gesture-recognition/issues).
+
+## Лицензия
+
+Код распространяется по лицензии [MIT](LICENSE). Она не распространяется на изображения HaGRID: для них действует [их собственная лицензия](data/sources/hagrid/LICENSE.txt).
