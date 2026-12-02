@@ -31,7 +31,7 @@ cd hand-gesture-recognition
 # веса (models/) и датасет (data/processed15/{train,val,test})
 curl -LO https://github.com/darklezzzz/hand-gesture-recognition/releases/download/v1.0/models.zip
 curl -LO https://github.com/darklezzzz/hand-gesture-recognition/releases/download/v1.0/dataset.zip
-unzip models.zip && unzip dataset.zip
+unzip -o models.zip && unzip -o dataset.zip
 
 uv sync                 # зависимости
 uv run deeplearning     # live-распознавание с веб-камеры (Q/Esc — выход, S — снимок)
