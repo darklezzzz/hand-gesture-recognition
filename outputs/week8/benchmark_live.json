@@ -1,0 +1,728 @@
+{
+  "measured_at_utc": "2026-11-19 12:52 UTC",
+  "platform": "Darwin arm64",
+  "cpu_brand": "Apple M4 Pro",
+  "python_version": "3.12.14",
+  "torch_version": "2.14.0",
+  "mediapipe_version": "1.0.1",
+  "checkpoint": "/Users/artyom/Projects/DeepLearning/models/fusion_final/best.pt",
+  "protocol": {
+    "warmup_frames": 30,
+    "repeats": 3,
+    "frames_per_repeat": 200,
+    "live_camera_includes_capture_wait": false,
+    "interactive_preview_used": true
+  },
+  "camera_rate_note": "Фактическая частота захвата веб-камеры обычно ограничена ~30 кадр/с; таблица показывает пропускную способность программного конвейера (кадров/с) раздельно для кадров с рукой и без руки.",
+  "crop_resolution_note": "Строка «test-фото» измеряется на заранее обрезанных кропах 256×256 (детектор работает быстрее, чем на полном кадре веб-камеры 640×480 и выше), поэтому её нельзя считать оценкой скорости живой камеры.",
+  "live_camera_capture_note": "Для строк «кадры с камеры» 200 кадров предварительно считываются с веб-камеры в память, поэтому замер НЕ включает ожидание нового кадра от камеры — это чистая скорость обработки.",
+  "detector_delegate_note": "На macOS детектор MediaPipe всегда работает на GPU/Metal, поэтому строка с устройством классификатора `cpu` отражает перевод на CPU только классификатора, а не всего конвейера.",
+  "bench_frames": {
+    "with_hand": "/Users/artyom/Projects/DeepLearning/outputs/week8/bench_frames/camera_with_hand.png",
+    "without_hand": "/Users/artyom/Projects/DeepLearning/outputs/week8/bench_frames/camera_without_hand.png"
+  },
+  "test_frames_benchmark": {
+    "mps": {
+      "classifier_device": "mps",
+      "detector_delegate": "GPU/Metal",
+      "frame_resolution": "256x256",
+      "repeats": 3,
+      "warmup_frames": 30,
+      "total_frames_per_repeat": 200,
+      "with_hand": {
+        "frames_per_repeat": 192,
+        "detector": {
+          "median_ms": 1.68,
+          "median_min_ms": 1.68,
+          "median_max_ms": 1.74,
+          "p95_ms": 2.49
+        },
+        "crop": {
+          "median_ms": 0.47,
+          "median_min_ms": 0.47,
+          "median_max_ms": 0.47,
+          "p95_ms": 0.52
+        },
+        "classifier": {
+          "median_ms": 6.02,
+          "median_min_ms": 5.95,
+          "median_max_ms": 6.1,
+          "p95_ms": 6.76
+        },
+        "total": {
+          "median_ms": 8.2,
+          "median_min_ms": 8.16,
+          "median_max_ms": 8.29,
+          "p95_ms": 9.6
+        },
+        "throughput_min_frames_per_sec": 120.6,
+        "throughput_max_frames_per_sec": 122.6
+      },
+      "without_hand": {
+        "frames_per_repeat": 8,
+        "detector": {
+          "median_ms": 1.6,
+          "median_min_ms": 1.54,
+          "median_max_ms": 1.65,
+          "p95_ms": 2.4
+        },
+        "crop": {
+          "median_ms": 0.0,
+          "median_min_ms": 0.0,
+          "median_max_ms": 0.0,
+          "p95_ms": 0.0
+        },
+        "classifier": {
+          "median_ms": 0.0,
+          "median_min_ms": 0.0,
+          "median_max_ms": 0.0,
+          "p95_ms": 0.0
+        },
+        "total": {
+          "median_ms": 1.63,
+          "median_min_ms": 1.58,
+          "median_max_ms": 1.66,
+          "p95_ms": 2.4
+        },
+        "throughput_min_frames_per_sec": 602.8,
+        "throughput_max_frames_per_sec": 632.5
+      },
+      "per_repeat": [
+        {
+          "classifier_device": "mps",
+          "detector_delegate": "GPU/Metal",
+          "frame_resolution": "256x256",
+          "frames": 200,
+          "with_hand": {
+            "frames": 192,
+            "detector": {
+              "median_ms": 1.675,
+              "p95_ms": 2.487
+            },
+            "crop": {
+              "median_ms": 0.467,
+              "p95_ms": 0.514
+            },
+            "classifier": {
+              "median_ms": 5.951,
+              "p95_ms": 6.756
+            },
+            "total": {
+              "median_ms": 8.157,
+              "p95_ms": 9.6
+            },
+            "throughput_frames_per_sec": 122.6
+          },
+          "without_hand": {
+            "frames": 8,
+            "detector": {
+              "median_ms": 1.539,
+              "p95_ms": 2.356
+            },
+            "crop": {
+              "median_ms": 0.001,
+              "p95_ms": 0.001
+            },
+            "classifier": {
+              "median_ms": 0.0,
+              "p95_ms": 0.0
+            },
+            "total": {
+              "median_ms": 1.581,
+              "p95_ms": 2.404
+            },
+            "throughput_frames_per_sec": 632.5
+          }
+        },
+        {
+          "classifier_device": "mps",
+          "detector_delegate": "GPU/Metal",
+          "frame_resolution": "256x256",
+          "frames": 200,
+          "with_hand": {
+            "frames": 192,
+            "detector": {
+              "median_ms": 1.683,
+              "p95_ms": 1.983
+            },
+            "crop": {
+              "median_ms": 0.466,
+              "p95_ms": 0.519
+            },
+            "classifier": {
+              "median_ms": 6.022,
+              "p95_ms": 6.584
+            },
+            "total": {
+              "median_ms": 8.204,
+              "p95_ms": 9.427
+            },
+            "throughput_frames_per_sec": 121.9
+          },
+          "without_hand": {
+            "frames": 8,
+            "detector": {
+              "median_ms": 1.6,
+              "p95_ms": 2.396
+            },
+            "crop": {
+              "median_ms": 0.001,
+              "p95_ms": 0.001
+            },
+            "classifier": {
+              "median_ms": 0.0,
+              "p95_ms": 0.0
+            },
+            "total": {
+              "median_ms": 1.626,
+              "p95_ms": 2.402
+            },
+            "throughput_frames_per_sec": 615.0
+          }
+        },
+        {
+          "classifier_device": "mps",
+          "detector_delegate": "GPU/Metal",
+          "frame_resolution": "256x256",
+          "frames": 200,
+          "with_hand": {
+            "frames": 192,
+            "detector": {
+              "median_ms": 1.737,
+              "p95_ms": 2.557
+            },
+            "crop": {
+              "median_ms": 0.469,
+              "p95_ms": 0.546
+            },
+            "classifier": {
+              "median_ms": 6.099,
+              "p95_ms": 7.768
+            },
+            "total": {
+              "median_ms": 8.29,
+              "p95_ms": 10.507
+            },
+            "throughput_frames_per_sec": 120.6
+          },
+          "without_hand": {
+            "frames": 8,
+            "detector": {
+              "median_ms": 1.652,
+              "p95_ms": 2.483
+            },
+            "crop": {
+              "median_ms": 0.001,
+              "p95_ms": 0.003
+            },
+            "classifier": {
+              "median_ms": 0.0,
+              "p95_ms": 0.0
+            },
+            "total": {
+              "median_ms": 1.659,
+              "p95_ms": 2.496
+            },
+            "throughput_frames_per_sec": 602.8
+          }
+        }
+      ]
+    },
+    "cpu": {
+      "classifier_device": "cpu",
+      "detector_delegate": "GPU/Metal",
+      "frame_resolution": "256x256",
+      "repeats": 3,
+      "warmup_frames": 30,
+      "total_frames_per_repeat": 200,
+      "with_hand": {
+        "frames_per_repeat": 192,
+        "detector": {
+          "median_ms": 4.26,
+          "median_min_ms": 4.18,
+          "median_max_ms": 4.35,
+          "p95_ms": 5.5
+        },
+        "crop": {
+          "median_ms": 0.49,
+          "median_min_ms": 0.49,
+          "median_max_ms": 0.49,
+          "p95_ms": 0.56
+        },
+        "classifier": {
+          "median_ms": 74.91,
+          "median_min_ms": 74.11,
+          "median_max_ms": 76.3,
+          "p95_ms": 81.59
+        },
+        "total": {
+          "median_ms": 79.65,
+          "median_min_ms": 78.91,
+          "median_max_ms": 81.78,
+          "p95_ms": 86.94
+        },
+        "throughput_min_frames_per_sec": 12.2,
+        "throughput_max_frames_per_sec": 12.7
+      },
+      "without_hand": {
+        "frames_per_repeat": 8,
+        "detector": {
+          "median_ms": 4.05,
+          "median_min_ms": 4.01,
+          "median_max_ms": 4.23,
+          "p95_ms": 6.34
+        },
+        "crop": {
+          "median_ms": 0.0,
+          "median_min_ms": 0.0,
+          "median_max_ms": 0.0,
+          "p95_ms": 0.0
+        },
+        "classifier": {
+          "median_ms": 0.0,
+          "median_min_ms": 0.0,
+          "median_max_ms": 0.0,
+          "p95_ms": 0.0
+        },
+        "total": {
+          "median_ms": 4.07,
+          "median_min_ms": 4.03,
+          "median_max_ms": 4.25,
+          "p95_ms": 6.35
+        },
+        "throughput_min_frames_per_sec": 235.3,
+        "throughput_max_frames_per_sec": 248.4
+      },
+      "per_repeat": [
+        {
+          "classifier_device": "cpu",
+          "detector_delegate": "GPU/Metal",
+          "frame_resolution": "256x256",
+          "frames": 200,
+          "with_hand": {
+            "frames": 192,
+            "detector": {
+              "median_ms": 4.177,
+              "p95_ms": 5.501
+            },
+            "crop": {
+              "median_ms": 0.486,
+              "p95_ms": 0.558
+            },
+            "classifier": {
+              "median_ms": 74.912,
+              "p95_ms": 83.178
+            },
+            "total": {
+              "median_ms": 79.654,
+              "p95_ms": 88.385
+            },
+            "throughput_frames_per_sec": 12.6
+          },
+          "without_hand": {
+            "frames": 8,
+            "detector": {
+              "median_ms": 4.05,
+              "p95_ms": 6.336
+            },
+            "crop": {
+              "median_ms": 0.002,
+              "p95_ms": 0.003
+            },
+            "classifier": {
+              "median_ms": 0.0,
+              "p95_ms": 0.0
+            },
+            "total": {
+              "median_ms": 4.066,
+              "p95_ms": 6.351
+            },
+            "throughput_frames_per_sec": 245.9
+          }
+        },
+        {
+          "classifier_device": "cpu",
+          "detector_delegate": "GPU/Metal",
+          "frame_resolution": "256x256",
+          "frames": 200,
+          "with_hand": {
+            "frames": 192,
+            "detector": {
+              "median_ms": 4.347,
+              "p95_ms": 5.632
+            },
+            "crop": {
+              "median_ms": 0.49,
+              "p95_ms": 0.557
+            },
+            "classifier": {
+              "median_ms": 76.301,
+              "p95_ms": 79.603
+            },
+            "total": {
+              "median_ms": 81.782,
+              "p95_ms": 85.519
+            },
+            "throughput_frames_per_sec": 12.2
+          },
+          "without_hand": {
+            "frames": 8,
+            "detector": {
+              "median_ms": 4.233,
+              "p95_ms": 7.644
+            },
+            "crop": {
+              "median_ms": 0.002,
+              "p95_ms": 0.002
+            },
+            "classifier": {
+              "median_ms": 0.0,
+              "p95_ms": 0.0
+            },
+            "total": {
+              "median_ms": 4.25,
+              "p95_ms": 7.656
+            },
+            "throughput_frames_per_sec": 235.3
+          }
+        },
+        {
+          "classifier_device": "cpu",
+          "detector_delegate": "GPU/Metal",
+          "frame_resolution": "256x256",
+          "frames": 200,
+          "with_hand": {
+            "frames": 192,
+            "detector": {
+              "median_ms": 4.257,
+              "p95_ms": 4.768
+            },
+            "crop": {
+              "median_ms": 0.49,
+              "p95_ms": 0.557
+            },
+            "classifier": {
+              "median_ms": 74.111,
+              "p95_ms": 81.589
+            },
+            "total": {
+              "median_ms": 78.913,
+              "p95_ms": 86.938
+            },
+            "throughput_frames_per_sec": 12.7
+          },
+          "without_hand": {
+            "frames": 8,
+            "detector": {
+              "median_ms": 4.013,
+              "p95_ms": 4.954
+            },
+            "crop": {
+              "median_ms": 0.002,
+              "p95_ms": 0.003
+            },
+            "classifier": {
+              "median_ms": 0.0,
+              "p95_ms": 0.0
+            },
+            "total": {
+              "median_ms": 4.025,
+              "p95_ms": 4.974
+            },
+            "throughput_frames_per_sec": 248.4
+          }
+        }
+      ]
+    }
+  },
+  "live_camera_benchmark": {
+    "classifier_device": "mps",
+    "detector_delegate": "GPU/Metal",
+    "frame_resolution": "1920x1080",
+    "repeats": 3,
+    "warmup_frames": 30,
+    "total_frames_per_repeat": 200,
+    "with_hand": {
+      "frames_per_repeat": 200,
+      "detector": {
+        "median_ms": 9.01,
+        "median_min_ms": 8.9,
+        "median_max_ms": 9.09,
+        "p95_ms": 10.28
+      },
+      "crop": {
+        "median_ms": 3.78,
+        "median_min_ms": 3.75,
+        "median_max_ms": 3.79,
+        "p95_ms": 4.64
+      },
+      "classifier": {
+        "median_ms": 8.29,
+        "median_min_ms": 8.06,
+        "median_max_ms": 8.33,
+        "p95_ms": 9.79
+      },
+      "total": {
+        "median_ms": 21.5,
+        "median_min_ms": 21.16,
+        "median_max_ms": 22.08,
+        "p95_ms": 24.23
+      },
+      "throughput_min_frames_per_sec": 45.3,
+      "throughput_max_frames_per_sec": 47.3
+    },
+    "without_hand": {
+      "frames_per_repeat": 178,
+      "detector": {
+        "median_ms": 10.12,
+        "median_min_ms": 9.79,
+        "median_max_ms": 10.57,
+        "p95_ms": 13.97
+      },
+      "crop": {
+        "median_ms": 0.0,
+        "median_min_ms": 0.0,
+        "median_max_ms": 0.0,
+        "p95_ms": 0.0
+      },
+      "classifier": {
+        "median_ms": 0.0,
+        "median_min_ms": 0.0,
+        "median_max_ms": 0.0,
+        "p95_ms": 0.0
+      },
+      "total": {
+        "median_ms": 10.48,
+        "median_min_ms": 9.95,
+        "median_max_ms": 10.72,
+        "p95_ms": 14.18
+      },
+      "throughput_min_frames_per_sec": 93.3,
+      "throughput_max_frames_per_sec": 100.5
+    },
+    "low_hand_coverage_warning": false,
+    "per_repeat_with_hand_series": [
+      {
+        "classifier_device": "mps",
+        "detector_delegate": "GPU/Metal",
+        "frame_resolution": "1920x1080",
+        "frames": 200,
+        "with_hand": {
+          "frames": 200,
+          "detector": {
+            "median_ms": 9.085,
+            "p95_ms": 10.284
+          },
+          "crop": {
+            "median_ms": 3.789,
+            "p95_ms": 4.634
+          },
+          "classifier": {
+            "median_ms": 8.29,
+            "p95_ms": 9.794
+          },
+          "total": {
+            "median_ms": 22.078,
+            "p95_ms": 24.226
+          },
+          "throughput_frames_per_sec": 45.3
+        },
+        "without_hand": null
+      },
+      {
+        "classifier_device": "mps",
+        "detector_delegate": "GPU/Metal",
+        "frame_resolution": "1920x1080",
+        "frames": 200,
+        "with_hand": {
+          "frames": 200,
+          "detector": {
+            "median_ms": 8.9,
+            "p95_ms": 9.83
+          },
+          "crop": {
+            "median_ms": 3.748,
+            "p95_ms": 4.648
+          },
+          "classifier": {
+            "median_ms": 8.061,
+            "p95_ms": 9.731
+          },
+          "total": {
+            "median_ms": 21.159,
+            "p95_ms": 23.457
+          },
+          "throughput_frames_per_sec": 47.3
+        },
+        "without_hand": null
+      },
+      {
+        "classifier_device": "mps",
+        "detector_delegate": "GPU/Metal",
+        "frame_resolution": "1920x1080",
+        "frames": 200,
+        "with_hand": {
+          "frames": 200,
+          "detector": {
+            "median_ms": 9.01,
+            "p95_ms": 10.64
+          },
+          "crop": {
+            "median_ms": 3.778,
+            "p95_ms": 4.645
+          },
+          "classifier": {
+            "median_ms": 8.332,
+            "p95_ms": 10.975
+          },
+          "total": {
+            "median_ms": 21.501,
+            "p95_ms": 24.636
+          },
+          "throughput_frames_per_sec": 46.5
+        },
+        "without_hand": null
+      }
+    ],
+    "per_repeat_without_hand_series": [
+      {
+        "classifier_device": "mps",
+        "detector_delegate": "GPU/Metal",
+        "frame_resolution": "1920x1080",
+        "frames": 200,
+        "with_hand": {
+          "frames": 22,
+          "detector": {
+            "median_ms": 10.478,
+            "p95_ms": 13.236
+          },
+          "crop": {
+            "median_ms": 1.605,
+            "p95_ms": 2.473
+          },
+          "classifier": {
+            "median_ms": 9.632,
+            "p95_ms": 11.654
+          },
+          "total": {
+            "median_ms": 21.53,
+            "p95_ms": 27.298
+          },
+          "throughput_frames_per_sec": 46.4
+        },
+        "without_hand": {
+          "frames": 178,
+          "detector": {
+            "median_ms": 10.571,
+            "p95_ms": 16.267
+          },
+          "crop": {
+            "median_ms": 0.0,
+            "p95_ms": 0.0
+          },
+          "classifier": {
+            "median_ms": 0.0,
+            "p95_ms": 0.0
+          },
+          "total": {
+            "median_ms": 10.722,
+            "p95_ms": 16.608
+          },
+          "throughput_frames_per_sec": 93.3
+        }
+      },
+      {
+        "classifier_device": "mps",
+        "detector_delegate": "GPU/Metal",
+        "frame_resolution": "1920x1080",
+        "frames": 200,
+        "with_hand": {
+          "frames": 22,
+          "detector": {
+            "median_ms": 8.836,
+            "p95_ms": 10.933
+          },
+          "crop": {
+            "median_ms": 1.53,
+            "p95_ms": 2.384
+          },
+          "classifier": {
+            "median_ms": 7.879,
+            "p95_ms": 9.108
+          },
+          "total": {
+            "median_ms": 18.502,
+            "p95_ms": 22.167
+          },
+          "throughput_frames_per_sec": 54.0
+        },
+        "without_hand": {
+          "frames": 178,
+          "detector": {
+            "median_ms": 9.786,
+            "p95_ms": 13.452
+          },
+          "crop": {
+            "median_ms": 0.0,
+            "p95_ms": 0.0
+          },
+          "classifier": {
+            "median_ms": 0.0,
+            "p95_ms": 0.0
+          },
+          "total": {
+            "median_ms": 9.949,
+            "p95_ms": 13.916
+          },
+          "throughput_frames_per_sec": 100.5
+        }
+      },
+      {
+        "classifier_device": "mps",
+        "detector_delegate": "GPU/Metal",
+        "frame_resolution": "1920x1080",
+        "frames": 200,
+        "with_hand": {
+          "frames": 22,
+          "detector": {
+            "median_ms": 9.216,
+            "p95_ms": 11.343
+          },
+          "crop": {
+            "median_ms": 1.584,
+            "p95_ms": 2.458
+          },
+          "classifier": {
+            "median_ms": 8.353,
+            "p95_ms": 11.337
+          },
+          "total": {
+            "median_ms": 19.696,
+            "p95_ms": 24.504
+          },
+          "throughput_frames_per_sec": 50.8
+        },
+        "without_hand": {
+          "frames": 178,
+          "detector": {
+            "median_ms": 10.125,
+            "p95_ms": 13.968
+          },
+          "crop": {
+            "median_ms": 0.0,
+            "p95_ms": 0.0
+          },
+          "classifier": {
+            "median_ms": 0.0,
+            "p95_ms": 0.0
+          },
+          "total": {
+            "median_ms": 10.48,
+            "p95_ms": 14.184
+          },
+          "throughput_frames_per_sec": 95.4
+        }
+      }
+    ]
+  }
+}

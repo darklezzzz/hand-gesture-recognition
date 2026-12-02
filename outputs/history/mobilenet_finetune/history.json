@@ -1,0 +1,165 @@
+[
+  {
+    "epoch": 1,
+    "train_loss": 1.01152214606603,
+    "train_accuracy": 0.6476190476190476,
+    "val_loss": 0.5797129520663509,
+    "val_accuracy": 0.8185185185185185,
+    "seconds": 4.473903042002348,
+    "stage": "frozen",
+    "trainable_parameters": 596998,
+    "learning_rates": [
+      0.001
+    ]
+  },
+  {
+    "epoch": 2,
+    "train_loss": 0.3956240588710422,
+    "train_accuracy": 0.8714285714285714,
+    "val_loss": 0.4063800701388606,
+    "val_accuracy": 0.8592592592592593,
+    "seconds": 3.9611301660188474,
+    "stage": "frozen",
+    "trainable_parameters": 596998,
+    "learning_rates": [
+      0.001
+    ]
+  },
+  {
+    "epoch": 3,
+    "train_loss": 0.31445555256472696,
+    "train_accuracy": 0.8976190476190476,
+    "val_loss": 0.368190907880112,
+    "val_accuracy": 0.8703703703703703,
+    "seconds": 3.9618358750012703,
+    "stage": "frozen",
+    "trainable_parameters": 596998,
+    "learning_rates": [
+      0.001
+    ]
+  },
+  {
+    "epoch": 4,
+    "train_loss": 0.21831176356663778,
+    "train_accuracy": 0.9301587301587302,
+    "val_loss": 0.329049535923534,
+    "val_accuracy": 0.8703703703703703,
+    "seconds": 3.9770590830012225,
+    "stage": "frozen",
+    "trainable_parameters": 596998,
+    "learning_rates": [
+      0.001
+    ]
+  },
+  {
+    "epoch": 5,
+    "train_loss": 0.16444745517912365,
+    "train_accuracy": 0.9515873015873015,
+    "val_loss": 0.2827689787855855,
+    "val_accuracy": 0.8962962962962963,
+    "seconds": 3.982665499992436,
+    "stage": "frozen",
+    "trainable_parameters": 596998,
+    "learning_rates": [
+      0.001
+    ]
+  },
+  {
+    "epoch": 6,
+    "train_loss": 0.26614833086255996,
+    "train_accuracy": 0.9055555555555556,
+    "val_loss": 0.1925796735893797,
+    "val_accuracy": 0.9296296296296296,
+    "seconds": 6.220294291997561,
+    "stage": "finetune",
+    "trainable_parameters": 1241638,
+    "learning_rates": [
+      0.001,
+      0.0001
+    ]
+  },
+  {
+    "epoch": 7,
+    "train_loss": 0.09548464723426613,
+    "train_accuracy": 0.9706349206349206,
+    "val_loss": 0.0964138811626644,
+    "val_accuracy": 0.9666666666666667,
+    "seconds": 4.450888958002906,
+    "stage": "finetune",
+    "trainable_parameters": 1241638,
+    "learning_rates": [
+      0.001,
+      0.0001
+    ]
+  },
+  {
+    "epoch": 8,
+    "train_loss": 0.06790948355245212,
+    "train_accuracy": 0.976984126984127,
+    "val_loss": 0.14220582358021702,
+    "val_accuracy": 0.9481481481481482,
+    "seconds": 4.432657458004542,
+    "stage": "finetune",
+    "trainable_parameters": 1241638,
+    "learning_rates": [
+      0.001,
+      0.0001
+    ]
+  },
+  {
+    "epoch": 9,
+    "train_loss": 0.037453235851393804,
+    "train_accuracy": 0.9904761904761905,
+    "val_loss": 0.10754316006054136,
+    "val_accuracy": 0.9629629629629629,
+    "seconds": 4.5604395830014255,
+    "stage": "finetune",
+    "trainable_parameters": 1241638,
+    "learning_rates": [
+      0.001,
+      0.0001
+    ]
+  },
+  {
+    "epoch": 10,
+    "train_loss": 0.03594733869863881,
+    "train_accuracy": 0.9920634920634921,
+    "val_loss": 0.10681492261312626,
+    "val_accuracy": 0.9592592592592593,
+    "seconds": 4.615358500013826,
+    "stage": "finetune",
+    "trainable_parameters": 1241638,
+    "learning_rates": [
+      0.001,
+      0.0001
+    ]
+  },
+  {
+    "epoch": 11,
+    "train_loss": 0.0379169481673411,
+    "train_accuracy": 0.9873015873015873,
+    "val_loss": 0.10556785640720692,
+    "val_accuracy": 0.9592592592592593,
+    "seconds": 4.603549125022255,
+    "stage": "finetune",
+    "trainable_parameters": 1241638,
+    "learning_rates": [
+      0.001,
+      0.0001
+    ]
+  },
+  {
+    "epoch": 12,
+    "train_loss": 0.03169384677968328,
+    "train_accuracy": 0.9888888888888889,
+    "val_loss": 0.11568734854183815,
+    "val_accuracy": 0.9555555555555556,
+    "seconds": 4.5320841249777,
+    "stage": "finetune",
+    "trainable_parameters": 1241638,
+    "learning_rates": [
+      0.001,
+      0.0001
+    ]
+  }
+]

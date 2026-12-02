@@ -1,0 +1,119 @@
+{
+  "run_name": "w8_cnn15_s42",
+  "created_at_utc": "2026-11-19T10:48:42.702247+00:00",
+  "git_commit": "c050ca7",
+  "git_dirty": false,
+  "platform": "Darwin arm64",
+  "architecture": "GestureCNN",
+  "classes": [
+    "thumbs_up",
+    "thumbs_down",
+    "peace",
+    "ok",
+    "open_palm",
+    "fist",
+    "call",
+    "four",
+    "mute",
+    "one",
+    "rock",
+    "three",
+    "two_up",
+    "grabbing",
+    "point"
+  ],
+  "seed": 42,
+  "initialization_checkpoint": null,
+  "initialization_sha256": null,
+  "epochs": 20,
+  "batch_size": 32,
+  "learning_rate": 0.001,
+  "weight_decay": 0.0001,
+  "patience": 5,
+  "device": "mps",
+  "num_workers": 0,
+  "torch_version": "2.14.0",
+  "preprocessing": {
+    "image_size": 128,
+    "mean": [
+      0.5,
+      0.5,
+      0.5
+    ],
+    "std": [
+      0.5,
+      0.5,
+      0.5
+    ]
+  },
+  "pretrained_weights": null,
+  "transfer_mode": null,
+  "warmup_epochs": 0,
+  "fine_tune_blocks": 0,
+  "backbone_learning_rate": null,
+  "dataset_root": "/Users/artyom/Projects/DeepLearning/data/processed15",
+  "dataset_sizes": {
+    "train": 1050,
+    "val": 225,
+    "test": 225
+  },
+  "dataset_manifest_sha256": "82a88309bc60f425f09f785af7ad8de28d6aba17deba52b86dbdfa8980684b12",
+  "augmentation": {
+    "enabled": false
+  },
+  "class_counts": {
+    "train": {
+      "thumbs_up": 70,
+      "thumbs_down": 70,
+      "peace": 70,
+      "ok": 70,
+      "open_palm": 70,
+      "fist": 70,
+      "call": 70,
+      "four": 70,
+      "mute": 70,
+      "one": 70,
+      "rock": 70,
+      "three": 70,
+      "two_up": 70,
+      "grabbing": 70,
+      "point": 70
+    },
+    "val": {
+      "thumbs_up": 15,
+      "thumbs_down": 15,
+      "peace": 15,
+      "ok": 15,
+      "open_palm": 15,
+      "fist": 15,
+      "call": 15,
+      "four": 15,
+      "mute": 15,
+      "one": 15,
+      "rock": 15,
+      "three": 15,
+      "two_up": 15,
+      "grabbing": 15,
+      "point": 15
+    },
+    "test": {
+      "thumbs_up": 15,
+      "thumbs_down": 15,
+      "peace": 15,
+      "ok": 15,
+      "open_palm": 15,
+      "fist": 15,
+      "call": 15,
+      "four": 15,
+      "mute": 15,
+      "one": 15,
+      "rock": 15,
+      "three": 15,
+      "two_up": 15,
+      "grabbing": 15,
+      "point": 15
+    }
+  },
+  "class_balancing": "none; unweighted loss and ordinary shuffled sampling",
+  "checkpoint_selection": "minimum validation cross-entropy loss"
+}

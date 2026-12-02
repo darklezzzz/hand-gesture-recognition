@@ -1,0 +1,47 @@
+{
+  "status": "NO_HAND",
+  "label": "NO_HAND",
+  "box": null,
+  "classes": [
+    "thumbs_up",
+    "thumbs_down",
+    "peace",
+    "ok",
+    "open_palm",
+    "fist",
+    "call",
+    "four",
+    "mute",
+    "one",
+    "rock",
+    "three",
+    "two_up",
+    "grabbing",
+    "point"
+  ],
+  "predicted_class": null,
+  "confidence": null,
+  "probabilities": null,
+  "confidence_threshold": 0.7,
+  "processing_ms": 7.677124987822026,
+  "source": "/Users/artyom/Projects/DeepLearning/data/processed15/test/one/hagrid_01863656-85a2-4fdf-acd5-f404cc058fe9.png",
+  "mirror": false,
+  "checkpoint": "/Users/artyom/Projects/DeepLearning/models/mobilenet_15/best.pt",
+  "checkpoint_sha256": "7075bc0e7422a7b4ae008949bbaae92d2ed06805ed2719f93cbe7303246f6ff3",
+  "architecture": "MobileNetV3Small",
+  "preprocessing": {
+    "image_size": 224,
+    "mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "std": [
+      0.229,
+      0.224,
+      0.225
+    ]
+  },
+  "detector_device": "GPU/Metal",
+  "device": "mps"
+}

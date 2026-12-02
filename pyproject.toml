@@ -1,0 +1,26 @@
+[project]
+name = "deeplearning"
+version = "0.1.0"
+description = "Real-time 15-class static hand gesture recognition with MobileNetV3-Small and MediaPipe hand landmarks"
+readme = "README.md"
+authors = [
+    { name = "darklezzzz", email = "167013268+darklezzzz@users.noreply.github.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "matplotlib>=3.11.2",
+    "mediapipe>=1.0.1",
+    "numpy>=2.5.3",
+    "opencv-python>=5.0.0.93",
+    "pillow>=12.3.0",
+    "scikit-learn>=1.9.1",
+    "torch>=2.14.0",
+    "torchvision>=0.29.0",
+]
+
+[project.scripts]
+deeplearning = "deeplearning:main"
+
+[build-system]
+requires = ["uv_build>=0.12.18,<0.13.0"]
+build-backend = "uv_build"

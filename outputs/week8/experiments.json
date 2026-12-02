@@ -1,0 +1,838 @@
+{
+  "git_commit": "c050ca7",
+  "git_dirty": false,
+  "platform": "Darwin arm64",
+  "device": "mps",
+  "v1_reference": {
+    "run_name": "mobilenet_landmark_fusion_15",
+    "git_commit": "7557f41",
+    "val_loss": 0.1541059625646772,
+    "val_accuracy": 0.9555555555555556
+  },
+  "gesture_cnn_15": {
+    "runs": [
+      {
+        "run_name": "w8_cnn15_s42",
+        "seed": 42,
+        "architecture": "GestureCNN",
+        "transfer_mode": null,
+        "visual_modality_dropout": 0.0,
+        "warmup_epochs": 0,
+        "backbone_learning_rate": null,
+        "best_epoch": 20,
+        "epochs_completed": 20,
+        "val_loss": 1.0519668134053548,
+        "val_accuracy": 0.6266666666666667,
+        "parameters": 156831,
+        "trainable_parameters_at_best": 156831,
+        "checkpoint": "/Users/artyom/Projects/DeepLearning/models/w8_cnn15_s42/best.pt",
+        "elapsed_seconds": 51.72
+      },
+      {
+        "run_name": "w8_cnn15_s123",
+        "seed": 123,
+        "architecture": "GestureCNN",
+        "transfer_mode": null,
+        "visual_modality_dropout": 0.0,
+        "warmup_epochs": 0,
+        "backbone_learning_rate": null,
+        "best_epoch": 19,
+        "epochs_completed": 20,
+        "val_loss": 1.1107185559802586,
+        "val_accuracy": 0.6133333333333333,
+        "parameters": 156831,
+        "trainable_parameters_at_best": 156831,
+        "checkpoint": "/Users/artyom/Projects/DeepLearning/models/w8_cnn15_s123/best.pt",
+        "elapsed_seconds": 49.66
+      },
+      {
+        "run_name": "w8_cnn15_s2025",
+        "seed": 2025,
+        "architecture": "GestureCNN",
+        "transfer_mode": null,
+        "visual_modality_dropout": 0.0,
+        "warmup_epochs": 0,
+        "backbone_learning_rate": null,
+        "best_epoch": 19,
+        "epochs_completed": 20,
+        "val_loss": 1.0842779768837822,
+        "val_accuracy": 0.6311111111111111,
+        "parameters": 156831,
+        "trainable_parameters_at_best": 156831,
+        "checkpoint": "/Users/artyom/Projects/DeepLearning/models/w8_cnn15_s2025/best.pt",
+        "elapsed_seconds": 49.62
+      }
+    ],
+    "aggregate": {
+      "seeds": [
+        42,
+        123,
+        2025
+      ],
+      "val_loss_mean": 1.0823211154231318,
+      "val_loss_std": 0.029424713999953757,
+      "val_accuracy_mean": 0.6237037037037036,
+      "val_accuracy_std": 0.00925184888651616
+    }
+  },
+  "fusion_grid_seed42": {
+    "C1_ctrl_p07": {
+      "run_name": "w8_fusion_ctrl_p07_s42",
+      "seed": 42,
+      "architecture": "MobileNetLandmarkFusion",
+      "transfer_mode": "frozen",
+      "visual_modality_dropout": 0.7,
+      "warmup_epochs": 0,
+      "backbone_learning_rate": null,
+      "best_epoch": 20,
+      "epochs_completed": 20,
+      "val_loss": 0.13942274252543332,
+      "val_accuracy": 0.9555555555555556,
+      "parameters": 1541231,
+      "trainable_parameters_at_best": 23375,
+      "checkpoint": "/Users/artyom/Projects/DeepLearning/models/w8_fusion_ctrl_p07_s42/best.pt",
+      "elapsed_seconds": 75.62
+    },
+    "C2_p00": {
+      "run_name": "w8_fusion_p00_s42",
+      "seed": 42,
+      "architecture": "MobileNetLandmarkFusion",
+      "transfer_mode": "frozen",
+      "visual_modality_dropout": 0.0,
+      "warmup_epochs": 0,
+      "backbone_learning_rate": null,
+      "best_epoch": 17,
+      "epochs_completed": 20,
+      "val_loss": 0.27455980480389874,
+      "val_accuracy": 0.9022222222222223,
+      "parameters": 1541231,
+      "trainable_parameters_at_best": 23375,
+      "checkpoint": "/Users/artyom/Projects/DeepLearning/models/w8_fusion_p00_s42/best.pt",
+      "elapsed_seconds": 75.4
+    },
+    "C3_p03": {
+      "run_name": "w8_fusion_p03_s42",
+      "seed": 42,
+      "architecture": "MobileNetLandmarkFusion",
+      "transfer_mode": "frozen",
+      "visual_modality_dropout": 0.3,
+      "warmup_epochs": 0,
+      "backbone_learning_rate": null,
+      "best_epoch": 14,
+      "epochs_completed": 19,
+      "val_loss": 0.1734095084742229,
+      "val_accuracy": 0.9466666666666667,
+      "parameters": 1541231,
+      "trainable_parameters_at_best": 23375,
+      "checkpoint": "/Users/artyom/Projects/DeepLearning/models/w8_fusion_p03_s42/best.pt",
+      "elapsed_seconds": 73.25
+    },
+    "C4_p05": {
+      "run_name": "w8_fusion_p05_s42",
+      "seed": 42,
+      "architecture": "MobileNetLandmarkFusion",
+      "transfer_mode": "frozen",
+      "visual_modality_dropout": 0.5,
+      "warmup_epochs": 0,
+      "backbone_learning_rate": null,
+      "best_epoch": 12,
+      "epochs_completed": 17,
+      "val_loss": 0.2016225060382082,
+      "val_accuracy": 0.9333333333333333,
+      "parameters": 1541231,
+      "trainable_parameters_at_best": 23375,
+      "checkpoint": "/Users/artyom/Projects/DeepLearning/models/w8_fusion_p05_s42/best.pt",
+      "elapsed_seconds": 66.39
+    },
+    "C5_ft_bestp": {
+      "run_name": "w8_fusion_ft_p07_s42",
+      "seed": 42,
+      "architecture": "MobileNetLandmarkFusion",
+      "transfer_mode": "finetune",
+      "visual_modality_dropout": 0.7,
+      "warmup_epochs": 3,
+      "backbone_learning_rate": 0.0001,
+      "best_epoch": 8,
+      "epochs_completed": 13,
+      "val_loss": 0.21584674898948936,
+      "val_accuracy": 0.9377777777777778,
+      "parameters": 1541231,
+      "trainable_parameters_at_best": 1258863,
+      "checkpoint": "/Users/artyom/Projects/DeepLearning/models/w8_fusion_ft_p07_s42/best.pt",
+      "elapsed_seconds": 55.67
+    }
+  },
+  "best_frozen_config": "C1_ctrl_p07",
+  "best_grid_config": "C1_ctrl_p07",
+  "control_3seed": {
+    "runs": [
+      {
+        "run_name": "w8_fusion_ctrl_p07_s42",
+        "seed": 42,
+        "architecture": "MobileNetLandmarkFusion",
+        "transfer_mode": "frozen",
+        "visual_modality_dropout": 0.7,
+        "warmup_epochs": 0,
+        "backbone_learning_rate": null,
+        "best_epoch": 20,
+        "epochs_completed": 20,
+        "val_loss": 0.13942274252543332,
+        "val_accuracy": 0.9555555555555556,
+        "parameters": 1541231,
+        "trainable_parameters_at_best": 23375,
+        "checkpoint": "/Users/artyom/Projects/DeepLearning/models/w8_fusion_ctrl_p07_s42/best.pt",
+        "elapsed_seconds": 75.62
+      },
+      {
+        "run_name": "w8_fusion_ctrl_p07_s123",
+        "seed": 123,
+        "architecture": "MobileNetLandmarkFusion",
+        "transfer_mode": "frozen",
+        "visual_modality_dropout": 0.7,
+        "warmup_epochs": 0,
+        "backbone_learning_rate": null,
+        "best_epoch": 19,
+        "epochs_completed": 20,
+        "val_loss": 0.12049921830418397,
+        "val_accuracy": 0.9733333333333334,
+        "parameters": 1541231,
+        "trainable_parameters_at_best": 23375,
+        "checkpoint": "/Users/artyom/Projects/DeepLearning/models/w8_fusion_ctrl_p07_s123/best.pt",
+        "elapsed_seconds": 77.11
+      },
+      {
+        "run_name": "w8_fusion_ctrl_p07_s2025",
+        "seed": 2025,
+        "architecture": "MobileNetLandmarkFusion",
+        "transfer_mode": "frozen",
+        "visual_modality_dropout": 0.7,
+        "warmup_epochs": 0,
+        "backbone_learning_rate": null,
+        "best_epoch": 20,
+        "epochs_completed": 20,
+        "val_loss": 0.13430872737559385,
+        "val_accuracy": 0.9555555555555556,
+        "parameters": 1541231,
+        "trainable_parameters_at_best": 23375,
+        "checkpoint": "/Users/artyom/Projects/DeepLearning/models/w8_fusion_ctrl_p07_s2025/best.pt",
+        "elapsed_seconds": 77.11
+      }
+    ],
+    "aggregate": {
+      "seeds": [
+        42,
+        123,
+        2025
+      ],
+      "val_loss_mean": 0.13141022940173705,
+      "val_loss_std": 0.00978907095266919,
+      "val_accuracy_mean": 0.9614814814814815,
+      "val_accuracy_std": 0.01026400478559335
+    }
+  },
+  "best_3seed": {
+    "config": "C1_ctrl_p07",
+    "runs": [
+      {
+        "run_name": "w8_fusion_ctrl_p07_s42",
+        "seed": 42,
+        "architecture": "MobileNetLandmarkFusion",
+        "transfer_mode": "frozen",
+        "visual_modality_dropout": 0.7,
+        "warmup_epochs": 0,
+        "backbone_learning_rate": null,
+        "best_epoch": 20,
+        "epochs_completed": 20,
+        "val_loss": 0.13942274252543332,
+        "val_accuracy": 0.9555555555555556,
+        "parameters": 1541231,
+        "trainable_parameters_at_best": 23375,
+        "checkpoint": "/Users/artyom/Projects/DeepLearning/models/w8_fusion_ctrl_p07_s42/best.pt",
+        "elapsed_seconds": 75.62
+      },
+      {
+        "run_name": "w8_fusion_ctrl_p07_s123",
+        "seed": 123,
+        "architecture": "MobileNetLandmarkFusion",
+        "transfer_mode": "frozen",
+        "visual_modality_dropout": 0.7,
+        "warmup_epochs": 0,
+        "backbone_learning_rate": null,
+        "best_epoch": 19,
+        "epochs_completed": 20,
+        "val_loss": 0.12049921830418397,
+        "val_accuracy": 0.9733333333333334,
+        "parameters": 1541231,
+        "trainable_parameters_at_best": 23375,
+        "checkpoint": "/Users/artyom/Projects/DeepLearning/models/w8_fusion_ctrl_p07_s123/best.pt",
+        "elapsed_seconds": 77.11
+      },
+      {
+        "run_name": "w8_fusion_ctrl_p07_s2025",
+        "seed": 2025,
+        "architecture": "MobileNetLandmarkFusion",
+        "transfer_mode": "frozen",
+        "visual_modality_dropout": 0.7,
+        "warmup_epochs": 0,
+        "backbone_learning_rate": null,
+        "best_epoch": 20,
+        "epochs_completed": 20,
+        "val_loss": 0.13430872737559385,
+        "val_accuracy": 0.9555555555555556,
+        "parameters": 1541231,
+        "trainable_parameters_at_best": 23375,
+        "checkpoint": "/Users/artyom/Projects/DeepLearning/models/w8_fusion_ctrl_p07_s2025/best.pt",
+        "elapsed_seconds": 77.11
+      }
+    ],
+    "aggregate": {
+      "seeds": [
+        42,
+        123,
+        2025
+      ],
+      "val_loss_mean": 0.13141022940173705,
+      "val_loss_std": 0.00978907095266919,
+      "val_accuracy_mean": 0.9614814814814815,
+      "val_accuracy_std": 0.01026400478559335
+    },
+    "selected_checkpoint_run": "w8_fusion_ctrl_p07_s123"
+  },
+  "mps_repeatability": {
+    "run_a": "w8_fusion_ctrl_p07_s42",
+    "val_loss_a": 0.13942274252543332,
+    "val_acc_a": 0.9555555555555556,
+    "run_b": "w8_fusion_ctrl_p07_s42_rep",
+    "val_loss_b": 0.13942274252543332,
+    "val_acc_b": 0.9555555555555556,
+    "abs_val_loss_delta": 0.0,
+    "exact_match": true
+  },
+  "acceptance_decision": {
+    "adopt_v2_as_final": true,
+    "final_model": "w8_fusion_ctrl_p07_s123",
+    "beats_control_by_more_than_std": true
+  },
+  "final_test_evaluations": {
+    "w8_cnn15_s42": {
+      "accuracy": 0.64,
+      "correct": 144,
+      "count": 225,
+      "loss": 1.0761032952202692,
+      "macro": {
+        "precision": 0.6510828308109233,
+        "recall": 0.64,
+        "f1": 0.6279234463765866
+      },
+      "weighted": {
+        "precision": 0.6510828308109234,
+        "recall": 0.64,
+        "f1": 0.6279234463765866
+      },
+      "checkpoint_epoch": 20
+    },
+    "w8_fusion_ctrl_p07_s123": {
+      "accuracy": 0.9644444444444444,
+      "correct": 217,
+      "count": 225,
+      "loss": 0.16421608804000737,
+      "macro": {
+        "precision": 0.9654273504273505,
+        "recall": 0.9644444444444445,
+        "f1": 0.9642297438070517
+      },
+      "weighted": {
+        "precision": 0.9654273504273504,
+        "recall": 0.9644444444444444,
+        "f1": 0.9642297438070521
+      },
+      "checkpoint_epoch": 19
+    },
+    "w8_fusion_ctrl_p07_s123_ablation_no_landmarks": {
+      "accuracy": 0.8533333333333334,
+      "correct": 192,
+      "count": 225,
+      "loss": 0.48087757852125734,
+      "macro": {
+        "precision": 0.8722035480859011,
+        "recall": 0.8533333333333333,
+        "f1": 0.8542660438340823
+      },
+      "weighted": {
+        "precision": 0.872203548085901,
+        "recall": 0.8533333333333334,
+        "f1": 0.8542660438340821
+      },
+      "checkpoint_epoch": 19
+    }
+  },
+  "post_hoc_sensitivity_checks": {
+    "note": "Follow-up sensitivity checks executed after the pre-registered 3c grid; reported separately from the original plan.",
+    "gesture_cnn_15_long_80ep": {
+      "runs": [
+        {
+          "run_name": "w8_cnn15_long_s42",
+          "seed": 42,
+          "architecture": "GestureCNN",
+          "epochs_budget": 80,
+          "patience": 10,
+          "augmentation": false,
+          "transfer_mode": null,
+          "visual_modality_dropout": 0.0,
+          "best_epoch": 36,
+          "epochs_completed": 46,
+          "val_loss": 0.9004607362217373,
+          "val_accuracy": 0.7288888888888889,
+          "checkpoint": "/Users/artyom/Projects/DeepLearning/models/w8_cnn15_long_s42/best.pt",
+          "elapsed_seconds": 112.1
+        },
+        {
+          "run_name": "w8_cnn15_long_s123",
+          "seed": 123,
+          "architecture": "GestureCNN",
+          "epochs_budget": 80,
+          "patience": 10,
+          "augmentation": false,
+          "transfer_mode": null,
+          "visual_modality_dropout": 0.0,
+          "best_epoch": 34,
+          "epochs_completed": 44,
+          "val_loss": 1.0412620215945774,
+          "val_accuracy": 0.6488888888888888,
+          "checkpoint": "/Users/artyom/Projects/DeepLearning/models/w8_cnn15_long_s123/best.pt",
+          "elapsed_seconds": 112.47
+        },
+        {
+          "run_name": "w8_cnn15_long_s2025",
+          "seed": 2025,
+          "architecture": "GestureCNN",
+          "epochs_budget": 80,
+          "patience": 10,
+          "augmentation": false,
+          "transfer_mode": null,
+          "visual_modality_dropout": 0.0,
+          "best_epoch": 25,
+          "epochs_completed": 35,
+          "val_loss": 1.0459714465671115,
+          "val_accuracy": 0.6755555555555556,
+          "checkpoint": "/Users/artyom/Projects/DeepLearning/models/w8_cnn15_long_s2025/best.pt",
+          "elapsed_seconds": 89.32
+        }
+      ],
+      "aggregate": {
+        "seeds": [
+          42,
+          123,
+          2025
+        ],
+        "val_loss_mean": 0.9958980681278087,
+        "val_loss_std": 0.08268468970677227,
+        "val_accuracy_mean": 0.6844444444444444,
+        "val_accuracy_std": 0.040734006177385276
+      }
+    },
+    "gesture_cnn_15_aug_long_80ep": {
+      "runs": [
+        {
+          "run_name": "w8_cnn15_aug_long_s42",
+          "seed": 42,
+          "architecture": "GestureCNN",
+          "epochs_budget": 80,
+          "patience": 10,
+          "augmentation": true,
+          "transfer_mode": null,
+          "visual_modality_dropout": 0.0,
+          "best_epoch": 53,
+          "epochs_completed": 63,
+          "val_loss": 0.7613660192489624,
+          "val_accuracy": 0.7555555555555555,
+          "checkpoint": "/Users/artyom/Projects/DeepLearning/models/w8_cnn15_aug_long_s42/best.pt",
+          "elapsed_seconds": 182.53
+        },
+        {
+          "run_name": "w8_cnn15_aug_long_s123",
+          "seed": 123,
+          "architecture": "GestureCNN",
+          "epochs_budget": 80,
+          "patience": 10,
+          "augmentation": true,
+          "transfer_mode": null,
+          "visual_modality_dropout": 0.0,
+          "best_epoch": 77,
+          "epochs_completed": 80,
+          "val_loss": 0.6478407761785719,
+          "val_accuracy": 0.7644444444444445,
+          "checkpoint": "/Users/artyom/Projects/DeepLearning/models/w8_cnn15_aug_long_s123/best.pt",
+          "elapsed_seconds": 229.85
+        },
+        {
+          "run_name": "w8_cnn15_aug_long_s2025",
+          "seed": 2025,
+          "architecture": "GestureCNN",
+          "epochs_budget": 80,
+          "patience": 10,
+          "augmentation": true,
+          "transfer_mode": null,
+          "visual_modality_dropout": 0.0,
+          "best_epoch": 41,
+          "epochs_completed": 51,
+          "val_loss": 0.766385403474172,
+          "val_accuracy": 0.7377777777777778,
+          "checkpoint": "/Users/artyom/Projects/DeepLearning/models/w8_cnn15_aug_long_s2025/best.pt",
+          "elapsed_seconds": 147.73
+        }
+      ],
+      "aggregate": {
+        "seeds": [
+          42,
+          123,
+          2025
+        ],
+        "val_loss_mean": 0.7251973996339021,
+        "val_loss_std": 0.06703979377062083,
+        "val_accuracy_mean": 0.7525925925925926,
+        "val_accuracy_std": 0.013578002059128442
+      }
+    },
+    "fusion_p07_40ep": {
+      "runs": [
+        {
+          "run_name": "w8_fusion_p07_e40_s42",
+          "seed": 42,
+          "architecture": "MobileNetLandmarkFusion",
+          "epochs_budget": 40,
+          "patience": 5,
+          "augmentation": true,
+          "transfer_mode": "frozen",
+          "visual_modality_dropout": 0.7,
+          "best_epoch": 20,
+          "epochs_completed": 25,
+          "val_loss": 0.13942274252543332,
+          "val_accuracy": 0.9555555555555556,
+          "checkpoint": "/Users/artyom/Projects/DeepLearning/models/w8_fusion_p07_e40_s42/best.pt",
+          "elapsed_seconds": 97.21
+        },
+        {
+          "run_name": "w8_fusion_p07_e40_s123",
+          "seed": 123,
+          "architecture": "MobileNetLandmarkFusion",
+          "epochs_budget": 40,
+          "patience": 5,
+          "augmentation": true,
+          "transfer_mode": "frozen",
+          "visual_modality_dropout": 0.7,
+          "best_epoch": 19,
+          "epochs_completed": 24,
+          "val_loss": 0.12049921830418397,
+          "val_accuracy": 0.9733333333333334,
+          "checkpoint": "/Users/artyom/Projects/DeepLearning/models/w8_fusion_p07_e40_s123/best.pt",
+          "elapsed_seconds": 93.7
+        },
+        {
+          "run_name": "w8_fusion_p07_e40_s2025",
+          "seed": 2025,
+          "architecture": "MobileNetLandmarkFusion",
+          "epochs_budget": 40,
+          "patience": 5,
+          "augmentation": true,
+          "transfer_mode": "frozen",
+          "visual_modality_dropout": 0.7,
+          "best_epoch": 21,
+          "epochs_completed": 26,
+          "val_loss": 0.12251653794904188,
+          "val_accuracy": 0.9688888888888889,
+          "checkpoint": "/Users/artyom/Projects/DeepLearning/models/w8_fusion_p07_e40_s2025/best.pt",
+          "elapsed_seconds": 101.69
+        }
+      ],
+      "aggregate": {
+        "seeds": [
+          42,
+          123,
+          2025
+        ],
+        "val_loss_mean": 0.1274794995928864,
+        "val_loss_std": 0.010392217446087074,
+        "val_accuracy_mean": 0.965925925925926,
+        "val_accuracy_std": 0.009251848886516143
+      },
+      "beats_20ep_mean_by_more_than_std": false,
+      "adopted_over_20ep": false
+    },
+    "v1_pre_cleanup_paired_3seed": {
+      "git_commit": "7557f41",
+      "runs": [
+        {
+          "run_name": "mobilenet_landmark_fusion_15",
+          "seed": 42,
+          "git_commit": "7557f41",
+          "val_loss": 0.1541059625646772,
+          "val_accuracy": 0.9555555555555556,
+          "best_epoch": 13
+        },
+        {
+          "run_name": "v1_precleanup_s123",
+          "git_commit": "7557f41",
+          "seed": 123,
+          "val_loss": 0.17378281611030819,
+          "val_accuracy": 0.9511111111111111,
+          "best_epoch": 15
+        },
+        {
+          "run_name": "v1_precleanup_s2025",
+          "git_commit": "7557f41",
+          "seed": 2025,
+          "val_loss": 0.14575190276347308,
+          "val_accuracy": 0.9555555555555556,
+          "best_epoch": 20
+        }
+      ],
+      "aggregate": {
+        "seeds": [
+          42,
+          123,
+          2025
+        ],
+        "val_loss_mean": 0.15788022714615282,
+        "val_loss_std": 0.014391554141672144,
+        "val_accuracy_mean": 0.9540740740740741,
+        "val_accuracy_std": 0.0025660011963983534
+      }
+    },
+    "test_3seed_evaluations": {
+      "w8_cnn15_20ep": {
+        "per_seed": [
+          {
+            "run_name": "w8_cnn15_s42",
+            "seed": 42,
+            "checkpoint_epoch": 20,
+            "test_accuracy": 0.64,
+            "test_correct": 144,
+            "test_count": 225,
+            "test_errors": 81,
+            "test_loss": 1.0761032952202692,
+            "test_macro_f1": 0.6279234463765866,
+            "test_macro_precision": 0.6510828308109233,
+            "test_macro_recall": 0.64,
+            "metrics_json": "outputs/week8/test_cnn15_20ep_s42/test_metrics.json"
+          },
+          {
+            "run_name": "w8_cnn15_s123",
+            "seed": 123,
+            "checkpoint_epoch": 19,
+            "test_accuracy": 0.6133333333333333,
+            "test_correct": 138,
+            "test_count": 225,
+            "test_errors": 87,
+            "test_loss": 1.0098857519361708,
+            "test_macro_f1": 0.6005782857957624,
+            "test_macro_precision": 0.6158769768243453,
+            "test_macro_recall": 0.6133333333333333,
+            "metrics_json": "outputs/week8/test_cnn15_20ep_s123/test_metrics.json"
+          },
+          {
+            "run_name": "w8_cnn15_s2025",
+            "seed": 2025,
+            "checkpoint_epoch": 19,
+            "test_accuracy": 0.68,
+            "test_correct": 153,
+            "test_count": 225,
+            "test_errors": 72,
+            "test_loss": 0.9445732373661465,
+            "test_macro_f1": 0.6788094242598839,
+            "test_macro_precision": 0.7049833937991834,
+            "test_macro_recall": 0.6799999999999998,
+            "metrics_json": "outputs/week8/test_cnn15_20ep_s2025/test_metrics.json"
+          }
+        ],
+        "aggregate": {
+          "test_accuracy_mean": 0.6444444444444445,
+          "test_accuracy_std": 0.03355481971231449,
+          "test_loss_mean": 1.0101874281741954,
+          "test_loss_std": 0.06576554786658173,
+          "test_macro_f1_mean": 0.6357703854774109,
+          "test_macro_f1_std": 0.039701493627912414
+        }
+      },
+      "w8_cnn15_long_80ep": {
+        "per_seed": [
+          {
+            "run_name": "w8_cnn15_long_s42",
+            "seed": 42,
+            "checkpoint_epoch": 36,
+            "test_accuracy": 0.7155555555555555,
+            "test_correct": 161,
+            "test_count": 225,
+            "test_errors": 64,
+            "test_loss": 0.9076828540696038,
+            "test_macro_f1": 0.7139193390183269,
+            "test_macro_precision": 0.7263741871017413,
+            "test_macro_recall": 0.7155555555555555,
+            "metrics_json": "outputs/week8/test_cnn15_long_s42/test_metrics.json"
+          },
+          {
+            "run_name": "w8_cnn15_long_s123",
+            "seed": 123,
+            "checkpoint_epoch": 34,
+            "test_accuracy": 0.6533333333333333,
+            "test_correct": 147,
+            "test_count": 225,
+            "test_errors": 78,
+            "test_loss": 0.8511980859438578,
+            "test_macro_f1": 0.6469107996193647,
+            "test_macro_precision": 0.6791291061879299,
+            "test_macro_recall": 0.6533333333333335,
+            "metrics_json": "outputs/week8/test_cnn15_long_s123/test_metrics.json"
+          },
+          {
+            "run_name": "w8_cnn15_long_s2025",
+            "seed": 2025,
+            "checkpoint_epoch": 25,
+            "test_accuracy": 0.6711111111111111,
+            "test_correct": 151,
+            "test_count": 225,
+            "test_errors": 74,
+            "test_loss": 0.9246324857076009,
+            "test_macro_f1": 0.6677394679916,
+            "test_macro_precision": 0.6788568838568839,
+            "test_macro_recall": 0.6711111111111111,
+            "metrics_json": "outputs/week8/test_cnn15_long_s2025/test_metrics.json"
+          }
+        ],
+        "aggregate": {
+          "test_accuracy_mean": 0.6799999999999999,
+          "test_accuracy_std": 0.03204934467079099,
+          "test_loss_mean": 0.8945044752403541,
+          "test_loss_std": 0.03845003275149086,
+          "test_macro_f1_mean": 0.6761898688764305,
+          "test_macro_f1_std": 0.03429421298748999
+        }
+      },
+      "w8_cnn15_aug_long_80ep": {
+        "per_seed": [
+          {
+            "run_name": "w8_cnn15_aug_long_s42",
+            "seed": 42,
+            "checkpoint_epoch": 53,
+            "test_accuracy": 0.7733333333333333,
+            "test_correct": 174,
+            "test_count": 225,
+            "test_errors": 51,
+            "test_loss": 0.6581985498799218,
+            "test_macro_f1": 0.774476338669211,
+            "test_macro_precision": 0.7930725475075323,
+            "test_macro_recall": 0.7733333333333333,
+            "metrics_json": "outputs/week8/test_cnn15_aug_long_s42/test_metrics.json"
+          },
+          {
+            "run_name": "w8_cnn15_aug_long_s123",
+            "seed": 123,
+            "checkpoint_epoch": 77,
+            "test_accuracy": 0.7733333333333333,
+            "test_correct": 174,
+            "test_count": 225,
+            "test_errors": 51,
+            "test_loss": 0.5971639262305366,
+            "test_macro_f1": 0.7733891375930678,
+            "test_macro_precision": 0.7831027795733678,
+            "test_macro_recall": 0.7733333333333333,
+            "metrics_json": "outputs/week8/test_cnn15_aug_long_s123/test_metrics.json"
+          },
+          {
+            "run_name": "w8_cnn15_aug_long_s2025",
+            "seed": 2025,
+            "checkpoint_epoch": 41,
+            "test_accuracy": 0.76,
+            "test_correct": 171,
+            "test_count": 225,
+            "test_errors": 54,
+            "test_loss": 0.6804047836197747,
+            "test_macro_f1": 0.7578570359003957,
+            "test_macro_precision": 0.7664535223977949,
+            "test_macro_recall": 0.7600000000000001,
+            "metrics_json": "outputs/week8/test_cnn15_aug_long_s2025/test_metrics.json"
+          }
+        ],
+        "aggregate": {
+          "test_accuracy_mean": 0.7688888888888888,
+          "test_accuracy_std": 0.007698003589194996,
+          "test_loss_mean": 0.645255753243411,
+          "test_loss_std": 0.043103330188100614,
+          "test_macro_f1_mean": 0.7685741707208915,
+          "test_macro_f1_std": 0.009297216552038821
+        }
+      },
+      "final_fusion": {
+        "per_seed": [
+          {
+            "run_name": "w8_fusion_ctrl_p07_s42",
+            "seed": 42,
+            "checkpoint_epoch": 20,
+            "test_accuracy": 0.9511111111111111,
+            "test_correct": 214,
+            "test_count": 225,
+            "test_errors": 11,
+            "test_loss": 0.22926905459827746,
+            "test_macro_f1": 0.9508038587293314,
+            "test_macro_precision": 0.9556956115779646,
+            "test_macro_recall": 0.9511111111111111,
+            "metrics_json": "outputs/week8/test_w8_fusion_ctrl_p07_s42/test_metrics.json"
+          },
+          {
+            "run_name": "w8_fusion_ctrl_p07_s123",
+            "seed": 123,
+            "checkpoint_epoch": 19,
+            "test_accuracy": 0.9644444444444444,
+            "test_correct": 217,
+            "test_count": 225,
+            "test_errors": 8,
+            "test_loss": 0.16421608804000737,
+            "test_macro_f1": 0.9642297438070517,
+            "test_macro_precision": 0.9654273504273505,
+            "test_macro_recall": 0.9644444444444445,
+            "metrics_json": "outputs/week8/test_w8_fusion_ctrl_p07_s123/test_metrics.json"
+          },
+          {
+            "run_name": "w8_fusion_ctrl_p07_s2025",
+            "seed": 2025,
+            "checkpoint_epoch": 20,
+            "test_accuracy": 0.96,
+            "test_correct": 216,
+            "test_count": 225,
+            "test_errors": 9,
+            "test_loss": 0.15779837174547234,
+            "test_macro_f1": 0.959721368834272,
+            "test_macro_precision": 0.9624346405228759,
+            "test_macro_recall": 0.9600000000000001,
+            "metrics_json": "outputs/week8/test_w8_fusion_ctrl_p07_s2025/test_metrics.json"
+          }
+        ],
+        "aggregate": {
+          "test_accuracy_mean": 0.9585185185185185,
+          "test_accuracy_std": 0.006789001029564191,
+          "test_loss_mean": 0.1837611714612524,
+          "test_loss_std": 0.03954140034595554,
+          "test_macro_f1_mean": 0.9582516571235516,
+          "test_macro_f1_std": 0.006832542492696971
+        }
+      }
+    },
+    "final_selected_fusion": {
+      "run_name": "w8_fusion_ctrl_p07_s123",
+      "epochs_budget": 20,
+      "seed": 123,
+      "val_loss": 0.12049921830418397,
+      "val_accuracy": 0.9733333333333334,
+      "checkpoint": "/Users/artyom/Projects/DeepLearning/models/w8_fusion_ctrl_p07_s123/best.pt",
+      "ablation_no_landmarks": {
+        "accuracy": 0.8533333333333334,
+        "correct": 192,
+        "count": 225,
+        "loss": 0.48087757852125734,
+        "macro_f1": 0.8542660438340823,
+        "macro_precision": 0.8722035480859011,
+        "metrics_json": "outputs/week8/final_fusion_ablation_no_landmarks/test_metrics.json"
+      }
+    }
+  }
+}

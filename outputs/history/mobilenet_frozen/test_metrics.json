@@ -1,0 +1,53 @@
+{
+  "accuracy": 0.9444444444444444,
+  "correct": 255,
+  "count": 270,
+  "macro": {
+    "precision": 0.9462444527394135,
+    "recall": 0.9444444444444445,
+    "f1": 0.9438569320891398
+  },
+  "weighted": {
+    "precision": 0.9462444527394136,
+    "recall": 0.9444444444444444,
+    "f1": 0.9438569320891398
+  },
+  "loss": 0.18054186814913042,
+  "split": "test",
+  "device": "mps",
+  "checkpoint": "/Users/artyom/Projects/DeepLearning/models/mobilenet_frozen/best.pt",
+  "checkpoint_epoch": 12,
+  "checkpoint_sha256": "ff30650e8f77ff62315eaf57c766b614bb24fda4ffc836df5f032e62dee0dab2",
+  "selection": "minimum validation loss",
+  "classes": [
+    "thumbs_up",
+    "thumbs_down",
+    "peace",
+    "ok",
+    "open_palm",
+    "fist"
+  ],
+  "checkpoint_val_metrics": {
+    "loss": 0.271300166859119,
+    "accuracy": 0.9,
+    "correct": 243,
+    "count": 270
+  },
+  "architecture": "MobileNetV3Small",
+  "preprocessing": {
+    "image_size": 224,
+    "mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "std": [
+      0.229,
+      0.224,
+      0.225
+    ]
+  },
+  "dataset_root": "/Users/artyom/Projects/DeepLearning/data/processed",
+  "dataset_manifest_sha256": "781431321f3f870e223010b3f05d2510e3bb2b189fb8779ccf947cd889d06b66",
+  "same_dataset_as_training": true
+}

@@ -1,0 +1,675 @@
+{
+  "error_count": 24,
+  "correct_count": 201,
+  "confusion_pairs": [
+    {
+      "true_class": "four",
+      "predicted_class": "three",
+      "count": 4
+    },
+    {
+      "true_class": "ok",
+      "predicted_class": "three",
+      "count": 2
+    },
+    {
+      "true_class": "fist",
+      "predicted_class": "point",
+      "count": 2
+    },
+    {
+      "true_class": "call",
+      "predicted_class": "thumbs_up",
+      "count": 2
+    },
+    {
+      "true_class": "rock",
+      "predicted_class": "two_up",
+      "count": 2
+    },
+    {
+      "true_class": "thumbs_up",
+      "predicted_class": "call",
+      "count": 1
+    },
+    {
+      "true_class": "peace",
+      "predicted_class": "rock",
+      "count": 1
+    },
+    {
+      "true_class": "peace",
+      "predicted_class": "three",
+      "count": 1
+    },
+    {
+      "true_class": "four",
+      "predicted_class": "mute",
+      "count": 1
+    },
+    {
+      "true_class": "one",
+      "predicted_class": "fist",
+      "count": 1
+    },
+    {
+      "true_class": "rock",
+      "predicted_class": "three",
+      "count": 1
+    },
+    {
+      "true_class": "three",
+      "predicted_class": "four",
+      "count": 1
+    },
+    {
+      "true_class": "three",
+      "predicted_class": "mute",
+      "count": 1
+    },
+    {
+      "true_class": "three",
+      "predicted_class": "two_up",
+      "count": 1
+    },
+    {
+      "true_class": "grabbing",
+      "predicted_class": "call",
+      "count": 1
+    },
+    {
+      "true_class": "point",
+      "predicted_class": "thumbs_up",
+      "count": 1
+    },
+    {
+      "true_class": "point",
+      "predicted_class": "fist",
+      "count": 1
+    }
+  ],
+  "errors_by_descending_confidence": [
+    {
+      "image": "/Users/artyom/Projects/DeepLearning/data/processed15/test/four/hagrid_845dacfa-7a62-47be-9fb5-e93c7c541f21.png",
+      "true_class": "four",
+      "predicted_class": "three",
+      "confidence": 0.9840248227119446,
+      "correct": false,
+      "probabilities": {
+        "thumbs_up": 9.66977053984408e-11,
+        "thumbs_down": 1.6521795867183164e-12,
+        "peace": 1.6852171029313467e-05,
+        "ok": 0.002775902859866619,
+        "open_palm": 1.016580508661491e-08,
+        "fist": 2.595400218187243e-15,
+        "call": 6.615044156887961e-08,
+        "four": 0.013156711123883724,
+        "mute": 2.3391955039642198e-08,
+        "one": 3.0313083154709375e-09,
+        "rock": 1.7049860616680235e-05,
+        "three": 0.9840248227119446,
+        "two_up": 8.191901542886626e-06,
+        "grabbing": 3.786718991705129e-07,
+        "point": 3.5045558035434743e-12
+      }
+    },
+    {
+      "image": "/Users/artyom/Projects/DeepLearning/data/processed15/test/four/hagrid_778551db-d37b-43d4-a315-a8289ab24c19.png",
+      "true_class": "four",
+      "predicted_class": "three",
+      "confidence": 0.9829469919204712,
+      "correct": false,
+      "probabilities": {
+        "thumbs_up": 1.5922932972145531e-09,
+        "thumbs_down": 1.2004603533455338e-08,
+        "peace": 2.2896979317010846e-06,
+        "ok": 2.8678357466560556e-06,
+        "open_palm": 3.292601104476489e-05,
+        "fist": 1.6488913345824585e-08,
+        "call": 3.98915496191421e-08,
+        "four": 0.016973786056041718,
+        "mute": 4.3196385490773537e-07,
+        "one": 1.3251539421332836e-08,
+        "rock": 3.410623685340397e-05,
+        "three": 0.9829469919204712,
+        "two_up": 4.283916041458724e-06,
+        "grabbing": 2.3023983430903172e-06,
+        "point": 1.8766883602694406e-09
+      }
+    },
+    {
+      "image": "/Users/artyom/Projects/DeepLearning/data/processed15/test/thumbs_up/hagrid_0fbfc30c-2da6-4d2a-b53c-1b828109fedc.png",
+      "true_class": "thumbs_up",
+      "predicted_class": "call",
+      "confidence": 0.9817325472831726,
+      "correct": false,
+      "probabilities": {
+        "thumbs_up": 0.012932288460433483,
+        "thumbs_down": 3.763319966765266e-07,
+        "peace": 3.1489282719121547e-06,
+        "ok": 1.2312601604946849e-08,
+        "open_palm": 4.820909452973865e-06,
+        "fist": 1.1302885710717803e-11,
+        "call": 0.9817325472831726,
+        "four": 1.6032332128546045e-09,
+        "mute": 0.005276388954371214,
+        "one": 2.2839365556137636e-05,
+        "rock": 1.4109039057075279e-06,
+        "three": 2.8819599720009137e-06,
+        "two_up": 4.416770025272854e-06,
+        "grabbing": 4.616519618139137e-06,
+        "point": 1.419656109646894e-05
+      }
+    },
+    {
+      "image": "/Users/artyom/Projects/DeepLearning/data/processed15/test/call/hagrid_bd9d5539-b99c-4dbb-b3ad-a2a9e5408cad.png",
+      "true_class": "call",
+      "predicted_class": "thumbs_up",
+      "confidence": 0.9815508127212524,
+      "correct": false,
+      "probabilities": {
+        "thumbs_up": 0.9815508127212524,
+        "thumbs_down": 9.464435635209156e-08,
+        "peace": 6.524341529257072e-07,
+        "ok": 1.6612225408607628e-06,
+        "open_palm": 5.442532824417867e-07,
+        "fist": 4.229859518201096e-12,
+        "call": 0.0180329792201519,
+        "four": 1.4942955317565065e-08,
+        "mute": 1.0120973001903621e-06,
+        "one": 2.7234916615270777e-06,
+        "rock": 1.0922835258497798e-07,
+        "three": 3.196907698566065e-07,
+        "two_up": 7.001119115557231e-07,
+        "grabbing": 5.918190072407015e-05,
+        "point": 0.0003490933158900589
+      }
+    },
+    {
+      "image": "/Users/artyom/Projects/DeepLearning/data/processed15/test/one/hagrid_23263984-9109-4aeb-973f-f6baa7eebaac.png",
+      "true_class": "one",
+      "predicted_class": "fist",
+      "confidence": 0.978585958480835,
+      "correct": false,
+      "probabilities": {
+        "thumbs_up": 7.675487267988501e-07,
+        "thumbs_down": 0.002794097177684307,
+        "peace": 3.3398107461835025e-06,
+        "ok": 5.166087930774665e-07,
+        "open_palm": 2.2580884433409665e-06,
+        "fist": 0.978585958480835,
+        "call": 2.693095382255706e-07,
+        "four": 1.0774164849181034e-07,
+        "mute": 4.3820738937938586e-05,
+        "one": 0.016956083476543427,
+        "rock": 0.0001671515783527866,
+        "three": 7.336454473261256e-06,
+        "two_up": 3.410517820157111e-05,
+        "grabbing": 0.0012667387491092086,
+        "point": 0.0001374854036839679
+      }
+    },
+    {
+      "image": "/Users/artyom/Projects/DeepLearning/data/processed15/test/four/hagrid_ce8db4e8-613f-452e-ba69-dcbdc9fa4c8c.png",
+      "true_class": "four",
+      "predicted_class": "mute",
+      "confidence": 0.9586586952209473,
+      "correct": false,
+      "probabilities": {
+        "thumbs_up": 4.819440800929442e-05,
+        "thumbs_down": 0.008082899264991283,
+        "peace": 1.9378949218662456e-05,
+        "ok": 0.007929098792374134,
+        "open_palm": 0.0004587001749314368,
+        "fist": 2.1374881953306613e-07,
+        "call": 0.008821682073175907,
+        "four": 4.940213693771511e-05,
+        "mute": 0.9586586952209473,
+        "one": 0.0005035102949477732,
+        "rock": 0.0010659323306754231,
+        "three": 0.0010752046946436167,
+        "two_up": 0.00041963852709159255,
+        "grabbing": 0.011463606730103493,
+        "point": 0.0014037723885849118
+      }
+    },
+    {
+      "image": "/Users/artyom/Projects/DeepLearning/data/processed15/test/fist/hagrid_d67de9ed-00f8-47a0-b8e1-0bae7d284aa4.png",
+      "true_class": "fist",
+      "predicted_class": "point",
+      "confidence": 0.870712399482727,
+      "correct": false,
+      "probabilities": {
+        "thumbs_up": 6.648103590123355e-05,
+        "thumbs_down": 0.0008930386393330991,
+        "peace": 4.9543486966285855e-06,
+        "ok": 6.421588594207606e-09,
+        "open_palm": 2.9571430786745623e-05,
+        "fist": 0.11016175150871277,
+        "call": 9.765236796965837e-08,
+        "four": 5.1111487664456945e-06,
+        "mute": 6.032812598277815e-05,
+        "one": 0.012488249689340591,
+        "rock": 0.0009273716132156551,
+        "three": 9.253184316548868e-07,
+        "two_up": 0.0002817440836224705,
+        "grabbing": 0.004367942921817303,
+        "point": 0.870712399482727
+      }
+    },
+    {
+      "image": "/Users/artyom/Projects/DeepLearning/data/processed15/test/rock/hagrid_09f55c96-2c43-46b6-b902-97b2655311c1.png",
+      "true_class": "rock",
+      "predicted_class": "two_up",
+      "confidence": 0.8641749620437622,
+      "correct": false,
+      "probabilities": {
+        "thumbs_up": 1.2808531209884677e-05,
+        "thumbs_down": 4.559175792451242e-08,
+        "peace": 0.0029190878849476576,
+        "ok": 1.506360149505781e-06,
+        "open_palm": 0.04958955571055412,
+        "fist": 1.780546199370292e-08,
+        "call": 7.483911758754402e-05,
+        "four": 0.00045500596752390265,
+        "mute": 0.000645550200715661,
+        "one": 0.050500404089689255,
+        "rock": 0.018666494637727737,
+        "three": 0.012958810664713383,
+        "two_up": 0.8641749620437622,
+        "grabbing": 7.100445600372041e-07,
+        "point": 2.06406483016508e-07
+      }
+    },
+    {
+      "image": "/Users/artyom/Projects/DeepLearning/data/processed15/test/call/hagrid_b938161f-0734-41f6-ab36-a7916bb51bff.png",
+      "true_class": "call",
+      "predicted_class": "thumbs_up",
+      "confidence": 0.8252779841423035,
+      "correct": false,
+      "probabilities": {
+        "thumbs_up": 0.8252779841423035,
+        "thumbs_down": 7.674706381521901e-08,
+        "peace": 6.398989338407546e-09,
+        "ok": 1.070050181795068e-08,
+        "open_palm": 8.553616148709864e-10,
+        "fist": 1.393419914331041e-15,
+        "call": 0.17471159994602203,
+        "four": 5.983465025533041e-12,
+        "mute": 1.5853698798196092e-08,
+        "one": 7.0021485498728e-08,
+        "rock": 4.685962551320699e-08,
+        "three": 9.428150704593463e-09,
+        "two_up": 8.854888733367261e-08,
+        "grabbing": 1.0561142183007632e-08,
+        "point": 1.0074414603877813e-05
+      }
+    },
+    {
+      "image": "/Users/artyom/Projects/DeepLearning/data/processed15/test/four/hagrid_c6b43cfc-ef6e-491a-980c-ca2db0791b31.png",
+      "true_class": "four",
+      "predicted_class": "three",
+      "confidence": 0.8198297023773193,
+      "correct": false,
+      "probabilities": {
+        "thumbs_up": 5.368121312049334e-12,
+        "thumbs_down": 1.0999056526683759e-10,
+        "peace": 5.7658812835370554e-08,
+        "ok": 0.010025947354733944,
+        "open_palm": 1.0172547604270221e-07,
+        "fist": 4.288267942240305e-14,
+        "call": 3.674527793151583e-09,
+        "four": 0.17014236748218536,
+        "mute": 3.1998339977690193e-07,
+        "one": 3.707951654052799e-11,
+        "rock": 3.1253222232408007e-07,
+        "three": 0.8198297023773193,
+        "two_up": 2.744328355674952e-07,
+        "grabbing": 8.91569698069361e-07,
+        "point": 4.3155773008993203e-13
+      }
+    },
+    {
+      "image": "/Users/artyom/Projects/DeepLearning/data/processed15/test/rock/hagrid_dbcefdbe-2467-4507-b71b-a51f6bb9f5fe.png",
+      "true_class": "rock",
+      "predicted_class": "three",
+      "confidence": 0.7899333834648132,
+      "correct": false,
+      "probabilities": {
+        "thumbs_up": 0.00126562244258821,
+        "thumbs_down": 0.00011561533028725535,
+        "peace": 0.028305651620030403,
+        "ok": 0.002453076420351863,
+        "open_palm": 9.638328265282325e-06,
+        "fist": 3.5427868283477437e-07,
+        "call": 0.0041040475480258465,
+        "four": 0.051514994353055954,
+        "mute": 0.0013493715086951852,
+        "one": 0.0014001061208546162,
+        "rock": 0.11818326264619827,
+        "three": 0.7899333834648132,
+        "two_up": 1.1128106052638032e-05,
+        "grabbing": 0.0013477106112986803,
+        "point": 6.03061971560237e-06
+      }
+    },
+    {
+      "image": "/Users/artyom/Projects/DeepLearning/data/processed15/test/rock/hagrid_20ab174f-fbe1-4954-ba14-db05ce72e39b.png",
+      "true_class": "rock",
+      "predicted_class": "two_up",
+      "confidence": 0.7590721249580383,
+      "correct": false,
+      "probabilities": {
+        "thumbs_up": 0.0003803125291597098,
+        "thumbs_down": 1.7676165953162126e-05,
+        "peace": 0.0030017043463885784,
+        "ok": 3.6015931982547045e-05,
+        "open_palm": 1.1137416322526406e-06,
+        "fist": 0.0010315569816157222,
+        "call": 1.976280691451393e-05,
+        "four": 9.096086432691664e-05,
+        "mute": 8.594968676334247e-05,
+        "one": 0.1718158721923828,
+        "rock": 0.06187048181891441,
+        "three": 0.0007157949730753899,
+        "two_up": 0.7590721249580383,
+        "grabbing": 0.0018290061270818114,
+        "point": 3.165233647450805e-05
+      }
+    },
+    {
+      "image": "/Users/artyom/Projects/DeepLearning/data/processed15/test/three/hagrid_d25f6ea5-8662-4dd0-b910-db04197f963b.png",
+      "true_class": "three",
+      "predicted_class": "mute",
+      "confidence": 0.7524028420448303,
+      "correct": false,
+      "probabilities": {
+        "thumbs_up": 3.582093631848693e-05,
+        "thumbs_down": 0.01267410907894373,
+        "peace": 0.005567606072872877,
+        "ok": 0.00023994184448383749,
+        "open_palm": 0.010325687006115913,
+        "fist": 1.5872811331973935e-07,
+        "call": 0.00027750968001782894,
+        "four": 0.0019984659738838673,
+        "mute": 0.7524028420448303,
+        "one": 0.000997484545223415,
+        "rock": 0.011000026017427444,
+        "three": 0.059495218098163605,
+        "two_up": 0.14317238330841064,
+        "grabbing": 0.00025395036209374666,
+        "point": 0.0015588162932544947
+      }
+    },
+    {
+      "image": "/Users/artyom/Projects/DeepLearning/data/processed15/test/four/hagrid_50a0342d-b72c-493e-8cf5-1f58cbbc8a81.png",
+      "true_class": "four",
+      "predicted_class": "three",
+      "confidence": 0.6983907222747803,
+      "correct": false,
+      "probabilities": {
+        "thumbs_up": 1.9588106692225438e-09,
+        "thumbs_down": 4.246064388979676e-09,
+        "peace": 2.3294536731555127e-05,
+        "ok": 0.00837885495275259,
+        "open_palm": 5.765641830635104e-08,
+        "fist": 1.3619922030472242e-11,
+        "call": 8.693538688930857e-08,
+        "four": 0.293148010969162,
+        "mute": 1.2661347170705994e-07,
+        "one": 6.508548811012815e-09,
+        "rock": 5.558977500186302e-05,
+        "three": 0.6983907222747803,
+        "two_up": 5.1600238748505944e-08,
+        "grabbing": 3.2747821023804136e-06,
+        "point": 3.7814559816773397e-10
+      }
+    },
+    {
+      "image": "/Users/artyom/Projects/DeepLearning/data/processed15/test/fist/hagrid_7211e6b6-d995-4d24-a153-1e3e9705eeb2.png",
+      "true_class": "fist",
+      "predicted_class": "point",
+      "confidence": 0.6668263673782349,
+      "correct": false,
+      "probabilities": {
+        "thumbs_up": 0.000366403313819319,
+        "thumbs_down": 0.0008566540782339871,
+        "peace": 1.9516728571034037e-06,
+        "ok": 4.180266842013225e-06,
+        "open_palm": 0.0003017067501787096,
+        "fist": 0.2684380114078522,
+        "call": 2.267295894853305e-05,
+        "four": 1.0517651389818639e-05,
+        "mute": 0.002092381240800023,
+        "one": 0.0021678349003195763,
+        "rock": 2.8701620976789854e-05,
+        "three": 7.081087574078992e-07,
+        "two_up": 3.224893589504063e-05,
+        "grabbing": 0.05884966626763344,
+        "point": 0.6668263673782349
+      }
+    },
+    {
+      "image": "/Users/artyom/Projects/DeepLearning/data/processed15/test/ok/hagrid_d36ce6de-e755-4926-947b-780b42bf923e.png",
+      "true_class": "ok",
+      "predicted_class": "three",
+      "confidence": 0.6584227085113525,
+      "correct": false,
+      "probabilities": {
+        "thumbs_up": 3.7341811548685655e-05,
+        "thumbs_down": 1.0398878657724708e-05,
+        "peace": 0.07528553903102875,
+        "ok": 0.23993535339832306,
+        "open_palm": 7.886139741231091e-08,
+        "fist": 5.0297033205026764e-09,
+        "call": 0.00019087427062913775,
+        "four": 0.004808943718671799,
+        "mute": 5.364073149394244e-05,
+        "one": 0.0017790081910789013,
+        "rock": 0.014198457822203636,
+        "three": 0.6584227085113525,
+        "two_up": 0.00015151572006288916,
+        "grabbing": 0.005120722111314535,
+        "point": 5.455020982481074e-06
+      }
+    },
+    {
+      "image": "/Users/artyom/Projects/DeepLearning/data/processed15/test/peace/hagrid_cedc97d3-39ab-45b8-b0c2-21e0cc3f606c.png",
+      "true_class": "peace",
+      "predicted_class": "rock",
+      "confidence": 0.6406283974647522,
+      "correct": false,
+      "probabilities": {
+        "thumbs_up": 1.162021635536803e-05,
+        "thumbs_down": 3.724917974068376e-07,
+        "peace": 0.20620402693748474,
+        "ok": 0.0014629040379077196,
+        "open_palm": 1.21889024740085e-06,
+        "fist": 4.716404156113185e-09,
+        "call": 8.04306455393089e-06,
+        "four": 0.0009115886059589684,
+        "mute": 9.908779611578211e-05,
+        "one": 0.07535573840141296,
+        "rock": 0.6406283974647522,
+        "three": 0.05643732473254204,
+        "two_up": 0.01887412928044796,
+        "grabbing": 3.1622121241525747e-06,
+        "point": 2.4402913822996197e-06
+      }
+    },
+    {
+      "image": "/Users/artyom/Projects/DeepLearning/data/processed15/test/point/hagrid_7b1d1445-733a-4fef-ac84-c9ea2374a9cd.png",
+      "true_class": "point",
+      "predicted_class": "fist",
+      "confidence": 0.60854172706604,
+      "correct": false,
+      "probabilities": {
+        "thumbs_up": 0.0002187788486480713,
+        "thumbs_down": 0.0050223153084516525,
+        "peace": 1.0282066398303868e-07,
+        "ok": 1.3577646784668218e-09,
+        "open_palm": 1.5224325579765718e-05,
+        "fist": 0.60854172706604,
+        "call": 2.358233608390492e-08,
+        "four": 1.440850638800839e-07,
+        "mute": 1.907996556838043e-05,
+        "one": 0.0016111423028632998,
+        "rock": 7.557737262686715e-05,
+        "three": 1.647184717512573e-07,
+        "two_up": 4.07542975153774e-05,
+        "grabbing": 0.022516656666994095,
+        "point": 0.3619382679462433
+      }
+    },
+    {
+      "image": "/Users/artyom/Projects/DeepLearning/data/processed15/test/three/hagrid_7794f715-e0d0-4be9-ad10-1efbee69245b.png",
+      "true_class": "three",
+      "predicted_class": "four",
+      "confidence": 0.5790254473686218,
+      "correct": false,
+      "probabilities": {
+        "thumbs_up": 0.001198599231429398,
+        "thumbs_down": 0.0009418856352567673,
+        "peace": 0.05886152759194374,
+        "ok": 0.015201053582131863,
+        "open_palm": 0.007841710932552814,
+        "fist": 9.008085726236459e-06,
+        "call": 0.0010923068039119244,
+        "four": 0.5790254473686218,
+        "mute": 0.02797606587409973,
+        "one": 0.002310320734977722,
+        "rock": 0.03615496680140495,
+        "three": 0.040162961930036545,
+        "two_up": 0.22145111858844757,
+        "grabbing": 0.007655194029211998,
+        "point": 0.00011781269131461158
+      }
+    },
+    {
+      "image": "/Users/artyom/Projects/DeepLearning/data/processed15/test/peace/hagrid_5b0dedcd-0c68-42d5-9b6d-3ac742ecffc4.png",
+      "true_class": "peace",
+      "predicted_class": "three",
+      "confidence": 0.5660069584846497,
+      "correct": false,
+      "probabilities": {
+        "thumbs_up": 1.555137600917078e-07,
+        "thumbs_down": 2.3190958131635853e-07,
+        "peace": 0.30046144127845764,
+        "ok": 0.0009521205211058259,
+        "open_palm": 6.716685541086065e-11,
+        "fist": 2.668477418199533e-12,
+        "call": 3.385611125850119e-05,
+        "four": 0.004551464691758156,
+        "mute": 4.789388867720845e-07,
+        "one": 0.00011713561252690852,
+        "rock": 0.1278475821018219,
+        "three": 0.5660069584846497,
+        "two_up": 2.6400126444059424e-05,
+        "grabbing": 2.1904440927755786e-06,
+        "point": 3.8794789603002755e-09
+      }
+    },
+    {
+      "image": "/Users/artyom/Projects/DeepLearning/data/processed15/test/three/hagrid_1f24bde1-d6c3-414b-b72b-a608d1a2b6f7.png",
+      "true_class": "three",
+      "predicted_class": "two_up",
+      "confidence": 0.5317689776420593,
+      "correct": false,
+      "probabilities": {
+        "thumbs_up": 8.359577918781724e-08,
+        "thumbs_down": 1.507915214915556e-08,
+        "peace": 0.002555831568315625,
+        "ok": 1.0519353565996425e-07,
+        "open_palm": 0.02030263841152191,
+        "fist": 1.0692211844798294e-06,
+        "call": 1.3762532091732282e-07,
+        "four": 0.0025251582264900208,
+        "mute": 2.3554910058010137e-06,
+        "one": 0.0017058541998267174,
+        "rock": 0.0006287423311732709,
+        "three": 0.4404768943786621,
+        "two_up": 0.5317689776420593,
+        "grabbing": 3.070135062444024e-05,
+        "point": 1.497509742875991e-06
+      }
+    },
+    {
+      "image": "/Users/artyom/Projects/DeepLearning/data/processed15/test/point/hagrid_e3806fbd-c7e9-4573-bb19-c60bf7a05645.png",
+      "true_class": "point",
+      "predicted_class": "thumbs_up",
+      "confidence": 0.46928027272224426,
+      "correct": false,
+      "probabilities": {
+        "thumbs_up": 0.46928027272224426,
+        "thumbs_down": 2.6562381663097767e-06,
+        "peace": 1.5286752841348061e-06,
+        "ok": 7.702288229438636e-08,
+        "open_palm": 0.0004098630743101239,
+        "fist": 7.471097518418901e-08,
+        "call": 0.3208346664905548,
+        "four": 2.8186631695348296e-08,
+        "mute": 0.0002482790732756257,
+        "one": 2.7307636628393084e-05,
+        "rock": 5.007543586543761e-05,
+        "three": 1.2663921324929106e-06,
+        "two_up": 0.0005089815240353346,
+        "grabbing": 2.785943252092693e-05,
+        "point": 0.20860709249973297
+      }
+    },
+    {
+      "image": "/Users/artyom/Projects/DeepLearning/data/processed15/test/ok/hagrid_6070c607-6baf-4bc7-a29b-23a40d422bd0.png",
+      "true_class": "ok",
+      "predicted_class": "three",
+      "confidence": 0.2805865705013275,
+      "correct": false,
+      "probabilities": {
+        "thumbs_up": 0.006546000950038433,
+        "thumbs_down": 6.176722422424064e-07,
+        "peace": 0.04631799831986427,
+        "ok": 0.059567783027887344,
+        "open_palm": 0.04015698656439781,
+        "fist": 1.4429917261082892e-09,
+        "call": 0.0024671985302120447,
+        "four": 0.17153571546077728,
+        "mute": 0.006040577311068773,
+        "one": 6.946411303943023e-07,
+        "rock": 0.022013958543539047,
+        "three": 0.2805865705013275,
+        "two_up": 0.11369936913251877,
+        "grabbing": 0.2510411739349365,
+        "point": 2.5364430257468484e-05
+      }
+    },
+    {
+      "image": "/Users/artyom/Projects/DeepLearning/data/processed15/test/grabbing/hagrid_926e52b2-9e5b-4af2-8620-f9d64b710746.png",
+      "true_class": "grabbing",
+      "predicted_class": "call",
+      "confidence": 0.27565285563468933,
+      "correct": false,
+      "probabilities": {
+        "thumbs_up": 0.01731967180967331,
+        "thumbs_down": 0.00012181409692857414,
+        "peace": 0.1433924287557602,
+        "ok": 0.12941591441631317,
+        "open_palm": 0.010737135075032711,
+        "fist": 1.3826719396092813e-06,
+        "call": 0.27565285563468933,
+        "four": 0.01654081977903843,
+        "mute": 0.18015247583389282,
+        "one": 0.012153162620961666,
+        "rock": 0.04574717581272125,
+        "three": 0.04018270596861839,
+        "two_up": 0.06644938886165619,
+        "grabbing": 0.05552346259355545,
+        "point": 0.006609696429222822
+      }
+    }
+  ],
+  "confidence_audit": {
+    "threshold": 0.9,
+    "errors_at_or_above_threshold": 6,
+    "purpose": "descriptive audit only; not a tuned rejection threshold or calibration measurement"
+  },
+  "interpretation": "Visual causes require manual review; confidence is not a correctness guarantee."
+}

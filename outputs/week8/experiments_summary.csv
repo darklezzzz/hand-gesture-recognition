@@ -1,0 +1,6 @@
+group,id,run_name,transfer_mode,moddrop_p,val_loss,val_accuracy,best_epoch
+grid_seed42,C1_ctrl_p07,w8_fusion_ctrl_p07_s42,frozen,0.7,0.139423,0.955556,20
+grid_seed42,C2_p00,w8_fusion_p00_s42,frozen,0.0,0.27456,0.902222,17
+grid_seed42,C3_p03,w8_fusion_p03_s42,frozen,0.3,0.17341,0.946667,14
+grid_seed42,C4_p05,w8_fusion_p05_s42,frozen,0.5,0.201623,0.933333,12
+grid_seed42,C5_ft_bestp,w8_fusion_ft_p07_s42,finetune,0.7,0.215847,0.937778,8

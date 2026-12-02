@@ -1,0 +1,195 @@
+{
+  "status": "KNOWN",
+  "label": "four",
+  "box": [
+    19,
+    16,
+    230,
+    227
+  ],
+  "classes": [
+    "thumbs_up",
+    "thumbs_down",
+    "peace",
+    "ok",
+    "open_palm",
+    "fist",
+    "call",
+    "four",
+    "mute",
+    "one",
+    "rock",
+    "three",
+    "two_up",
+    "grabbing",
+    "point"
+  ],
+  "confidence_threshold": 0.7,
+  "raw_status": "KNOWN",
+  "raw_label": "four",
+  "landmark_status": "OK",
+  "landmarks_available": true,
+  "landmarks": [
+    [
+      0.5853115320205688,
+      0.7694528102874756
+    ],
+    [
+      0.4916064143180847,
+      0.7077144384384155
+    ],
+    [
+      0.4648793339729309,
+      0.5991295576095581
+    ],
+    [
+      0.5461294054985046,
+      0.5281425714492798
+    ],
+    [
+      0.6242364048957825,
+      0.5133567452430725
+    ],
+    [
+      0.4292018413543701,
+      0.48048117756843567
+    ],
+    [
+      0.37066590785980225,
+      0.3691273033618927
+    ],
+    [
+      0.34203481674194336,
+      0.29576539993286133
+    ],
+    [
+      0.3225642442703247,
+      0.23417744040489197
+    ],
+    [
+      0.5024554133415222,
+      0.4599108397960663
+    ],
+    [
+      0.4896993637084961,
+      0.3313243091106415
+    ],
+    [
+      0.4896903336048126,
+      0.2478034496307373
+    ],
+    [
+      0.4890829026699066,
+      0.18109044432640076
+    ],
+    [
+      0.5697499513626099,
+      0.4696297347545624
+    ],
+    [
+      0.5703214406967163,
+      0.35323554277420044
+    ],
+    [
+      0.5718146562576294,
+      0.27372053265571594
+    ],
+    [
+      0.573367714881897,
+      0.20629310607910156
+    ],
+    [
+      0.6366178393363953,
+      0.5020671486854553
+    ],
+    [
+      0.6456500291824341,
+      0.4177757501602173
+    ],
+    [
+      0.6498855352401733,
+      0.35784175992012024
+    ],
+    [
+      0.652541995048523,
+      0.30562537908554077
+    ]
+  ],
+  "architecture": "MobileNetLandmarkFusion",
+  "num_classes": 15,
+  "predicted_class": "four",
+  "confidence": 0.8179681897163391,
+  "checkpoint_epoch": 19,
+  "probabilities": {
+    "thumbs_up": 2.077245939540368e-18,
+    "thumbs_down": 3.788177509071527e-17,
+    "peace": 2.825576643772365e-07,
+    "ok": 3.598184150632733e-08,
+    "open_palm": 4.917934948167613e-09,
+    "fist": 1.1451983914458259e-15,
+    "call": 3.05935694315718e-17,
+    "four": 0.8179681897163391,
+    "mute": 3.077247929129251e-13,
+    "one": 1.2663473433696811e-16,
+    "rock": 9.255153976539532e-09,
+    "three": 0.1820315271615982,
+    "two_up": 1.1726095094921618e-10,
+    "grabbing": 3.052027253147571e-08,
+    "point": 9.243890583429119e-18
+  },
+  "landmarks_used": true,
+  "raw_confidence": 0.8179681897163391,
+  "smoothed_class": "four",
+  "smoothed_confidence": 0.8179681897163391,
+  "smoothed_probabilities": {
+    "thumbs_up": 2.077245939540368e-18,
+    "thumbs_down": 3.788177509071527e-17,
+    "peace": 2.825576643772365e-07,
+    "ok": 3.598184150632733e-08,
+    "open_palm": 4.917934948167613e-09,
+    "fist": 1.1451983914458259e-15,
+    "call": 3.05935694315718e-17,
+    "four": 0.8179681897163391,
+    "mute": 3.077247929129251e-13,
+    "one": 1.2663473433696811e-16,
+    "rock": 9.255153976539532e-09,
+    "three": 0.1820315271615982,
+    "two_up": 1.1726095094921618e-10,
+    "grabbing": 3.052027253147571e-08,
+    "point": 9.243890583429119e-18
+  },
+  "smoothed_status": "KNOWN",
+  "smoothed_label": "four",
+  "candidate_gesture": "four",
+  "stable_gesture": null,
+  "stable_label": "STABILIZING",
+  "is_stable": false,
+  "stability_count": 1,
+  "min_stable_frames": 3,
+  "smoothing_window": 5,
+  "history_length": 1,
+  "reaction_triggered": false,
+  "reaction_active": false,
+  "reaction_gesture": null,
+  "reaction_frames_left": 0,
+  "processing_ms": 194.08670801203698,
+  "source": "/Users/artyom/Projects/DeepLearning/data/processed15/test/four/hagrid_50a0342d-b72c-493e-8cf5-1f58cbbc8a81.png",
+  "mirror": false,
+  "checkpoint": "/Users/artyom/Projects/DeepLearning/models/fusion_final/best.pt",
+  "checkpoint_sha256": "1cebebf23cc871adfaba57c2ab9e3e73b2c4f87f58e9dba6d433fa347bd31f2c",
+  "preprocessing": {
+    "image_size": 224,
+    "mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "std": [
+      0.229,
+      0.224,
+      0.225
+    ]
+  },
+  "detector_device": "GPU/Metal",
+  "device": "mps"
+}

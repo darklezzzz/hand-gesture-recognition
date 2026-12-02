@@ -1,0 +1,160 @@
+{
+  "checkpoint": "/Users/artyom/Projects/DeepLearning/models/fusion_final/best.pt",
+  "device": "mps",
+  "caveat": "Это проверка работоспособности конвейера «детектор → crop → классификатор», а не оценка точности классификации: тестовые снимки в data/processed15/test уже являются обрезанными кропами рук (по 1 снимку на класс).",
+  "total": 15,
+  "detector_found": 15,
+  "detector_missed": 0,
+  "correct": 13,
+  "mismatches": [
+    {
+      "true_class": "peace",
+      "predicted_class": "thumbs_up",
+      "status": "KNOWN",
+      "confidence": 0.9351
+    },
+    {
+      "true_class": "ok",
+      "predicted_class": "three",
+      "status": "UNKNOWN",
+      "confidence": 0.4437
+    }
+  ],
+  "per_class": [
+    {
+      "true_class": "thumbs_up",
+      "image": "test/thumbs_up/hagrid_0dbb27b2-088d-4da3-9819-a835cee52968.png",
+      "status": "KNOWN",
+      "predicted_class": "thumbs_up",
+      "confidence": 0.9998,
+      "landmark_status": "OK",
+      "correct": true
+    },
+    {
+      "true_class": "thumbs_down",
+      "image": "test/thumbs_down/hagrid_162cfe5b-090b-4712-a634-3612d75af909.png",
+      "status": "KNOWN",
+      "predicted_class": "thumbs_down",
+      "confidence": 1.0,
+      "landmark_status": "OK",
+      "correct": true
+    },
+    {
+      "true_class": "peace",
+      "image": "test/peace/hagrid_1f789e95-f4b8-469e-9b13-cb68562e6e30.png",
+      "status": "KNOWN",
+      "predicted_class": "thumbs_up",
+      "confidence": 0.9351,
+      "landmark_status": "OK",
+      "correct": false
+    },
+    {
+      "true_class": "ok",
+      "image": "test/ok/hagrid_085c0b36-d1fa-4894-9b92-3104811b81f6.png",
+      "status": "UNKNOWN",
+      "predicted_class": "three",
+      "confidence": 0.4437,
+      "landmark_status": "OK",
+      "correct": false
+    },
+    {
+      "true_class": "open_palm",
+      "image": "test/open_palm/hagrid_1422a778-14fe-4125-9c42-6976633e5c43.png",
+      "status": "KNOWN",
+      "predicted_class": "open_palm",
+      "confidence": 1.0,
+      "landmark_status": "OK",
+      "correct": true
+    },
+    {
+      "true_class": "fist",
+      "image": "test/fist/hagrid_32e4622f-c114-426f-aaf9-f974ac96b6dd.png",
+      "status": "KNOWN",
+      "predicted_class": "fist",
+      "confidence": 1.0,
+      "landmark_status": "OK",
+      "correct": true
+    },
+    {
+      "true_class": "call",
+      "image": "test/call/hagrid_190509ae-0bfd-4905-810d-ce83221a25b3.png",
+      "status": "KNOWN",
+      "predicted_class": "call",
+      "confidence": 0.9921,
+      "landmark_status": "OK",
+      "correct": true
+    },
+    {
+      "true_class": "four",
+      "image": "test/four/hagrid_18a179a4-5347-4b8f-86eb-eee827e46ecb.png",
+      "status": "KNOWN",
+      "predicted_class": "four",
+      "confidence": 1.0,
+      "landmark_status": "OK",
+      "correct": true
+    },
+    {
+      "true_class": "mute",
+      "image": "test/mute/hagrid_18e2f716-1487-43c8-afc2-451f6a8df404.png",
+      "status": "KNOWN",
+      "predicted_class": "mute",
+      "confidence": 1.0,
+      "landmark_status": "OK",
+      "correct": true
+    },
+    {
+      "true_class": "one",
+      "image": "test/one/hagrid_01863656-85a2-4fdf-acd5-f404cc058fe9.png",
+      "status": "KNOWN",
+      "predicted_class": "one",
+      "confidence": 0.9989,
+      "landmark_status": "OK",
+      "correct": true
+    },
+    {
+      "true_class": "rock",
+      "image": "test/rock/hagrid_09f55c96-2c43-46b6-b902-97b2655311c1.png",
+      "status": "KNOWN",
+      "predicted_class": "rock",
+      "confidence": 0.8637,
+      "landmark_status": "OK",
+      "correct": true
+    },
+    {
+      "true_class": "three",
+      "image": "test/three/hagrid_0f065302-968d-43b6-baab-c3f70443013e.png",
+      "status": "KNOWN",
+      "predicted_class": "three",
+      "confidence": 0.9953,
+      "landmark_status": "OK",
+      "correct": true
+    },
+    {
+      "true_class": "two_up",
+      "image": "test/two_up/hagrid_0380c8a0-99a3-4ed4-bbfd-962f82566f06.png",
+      "status": "KNOWN",
+      "predicted_class": "two_up",
+      "confidence": 0.9999,
+      "landmark_status": "OK",
+      "correct": true
+    },
+    {
+      "true_class": "grabbing",
+      "image": "test/grabbing/hagrid_2bf2f915-0c8b-4df9-9751-5a8f94ddbe14.png",
+      "status": "KNOWN",
+      "predicted_class": "grabbing",
+      "confidence": 1.0,
+      "landmark_status": "OK",
+      "correct": true
+    },
+    {
+      "true_class": "point",
+      "image": "test/point/hagrid_14b9626f-42ed-438c-b6ce-c2413ac6ef50.png",
+      "status": "KNOWN",
+      "predicted_class": "point",
+      "confidence": 1.0,
+      "landmark_status": "OK",
+      "correct": true
+    }
+  ]
+}

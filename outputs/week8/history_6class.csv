@@ -1,0 +1,5 @@
+run,architecture,classes,test_count,val_loss,test_accuracy,test_correct,test_loss,macro_f1
+baseline,GestureCNN,6,270,0.347518,0.92963,251,0.238482,0.927475
+augmented,GestureCNN,6,270,0.273942,0.92963,251,0.205424,0.930031
+mobilenet_frozen,MobileNetV3Small,6,270,0.2713,0.944444,255,0.180542,0.943857
+mobilenet_finetune,MobileNetV3Small,6,270,0.096414,0.977778,264,0.062388,0.977601

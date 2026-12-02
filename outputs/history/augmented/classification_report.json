@@ -1,0 +1,205 @@
+{
+  "classes": [
+    "thumbs_up",
+    "thumbs_down",
+    "peace",
+    "ok",
+    "open_palm",
+    "fist"
+  ],
+  "count": 270,
+  "correct": 251,
+  "accuracy": 0.9296296296296296,
+  "per_class": [
+    {
+      "class": "thumbs_up",
+      "precision": 1.0,
+      "recall": 0.9777777777777777,
+      "f1": 0.9887640449438202,
+      "support": 45,
+      "predicted_count": 44,
+      "true_positive": 44,
+      "false_positive": 0,
+      "false_negative": 1
+    },
+    {
+      "class": "thumbs_down",
+      "precision": 0.9347826086956522,
+      "recall": 0.9555555555555556,
+      "f1": 0.945054945054945,
+      "support": 45,
+      "predicted_count": 46,
+      "true_positive": 43,
+      "false_positive": 3,
+      "false_negative": 2
+    },
+    {
+      "class": "peace",
+      "precision": 0.8913043478260869,
+      "recall": 0.9111111111111111,
+      "f1": 0.9010989010989011,
+      "support": 45,
+      "predicted_count": 46,
+      "true_positive": 41,
+      "false_positive": 5,
+      "false_negative": 4
+    },
+    {
+      "class": "ok",
+      "precision": 0.8260869565217391,
+      "recall": 0.8444444444444444,
+      "f1": 0.8351648351648352,
+      "support": 45,
+      "predicted_count": 46,
+      "true_positive": 38,
+      "false_positive": 8,
+      "false_negative": 7
+    },
+    {
+      "class": "open_palm",
+      "precision": 0.9767441860465116,
+      "recall": 0.9333333333333333,
+      "f1": 0.9545454545454546,
+      "support": 45,
+      "predicted_count": 43,
+      "true_positive": 42,
+      "false_positive": 1,
+      "false_negative": 3
+    },
+    {
+      "class": "fist",
+      "precision": 0.9555555555555556,
+      "recall": 0.9555555555555556,
+      "f1": 0.9555555555555556,
+      "support": 45,
+      "predicted_count": 45,
+      "true_positive": 43,
+      "false_positive": 2,
+      "false_negative": 2
+    }
+  ],
+  "macro": {
+    "precision": 0.930745609107591,
+    "recall": 0.9296296296296297,
+    "f1": 0.930030622727252
+  },
+  "weighted": {
+    "precision": 0.9307456091075909,
+    "recall": 0.9296296296296296,
+    "f1": 0.9300306227272518
+  },
+  "confusion_matrix": [
+    [
+      44,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      43,
+      0,
+      1,
+      0,
+      1
+    ],
+    [
+      0,
+      1,
+      41,
+      3,
+      0,
+      0
+    ],
+    [
+      0,
+      2,
+      4,
+      38,
+      0,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      3,
+      42,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      1,
+      1,
+      43
+    ]
+  ],
+  "confusion_matrix_normalized_true": [
+    [
+      0.9777777777777777,
+      0.0,
+      0.022222222222222223,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.9555555555555556,
+      0.0,
+      0.022222222222222223,
+      0.0,
+      0.022222222222222223
+    ],
+    [
+      0.0,
+      0.022222222222222223,
+      0.9111111111111111,
+      0.06666666666666667,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.044444444444444446,
+      0.08888888888888889,
+      0.8444444444444444,
+      0.0,
+      0.022222222222222223
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.06666666666666667,
+      0.9333333333333333,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.022222222222222223,
+      0.022222222222222223,
+      0.9555555555555556
+    ]
+  ],
+  "matrix_axes": {
+    "rows": "true_class",
+    "columns": "predicted_class"
+  },
+  "zero_division": 0,
+  "macro_policy": "unweighted mean over every configured class, including absent classes",
+  "provenance": {
+    "checkpoint": "/Users/artyom/Projects/DeepLearning/models/augmented/best.pt",
+    "checkpoint_sha256": "2405fbf0e6e912aed10d269d6e9b9125b0cb45a823968b8ed728fae3b690ddbc",
+    "checkpoint_epoch": 20,
+    "dataset_manifest_sha256": "781431321f3f870e223010b3f05d2510e3bb2b189fb8779ccf947cd889d06b66",
+    "device": "mps",
+    "split": "test"
+  }
+}

@@ -1,0 +1,1829 @@
+{
+  "run_name": "mobilenet_landmark_fusion_15",
+  "created_at_utc": "2026-11-16T10:57:09.115520+00:00",
+  "architecture": "MobileNetLandmarkFusion",
+  "classes": [
+    "thumbs_up",
+    "thumbs_down",
+    "peace",
+    "ok",
+    "open_palm",
+    "fist",
+    "call",
+    "four",
+    "mute",
+    "one",
+    "rock",
+    "three",
+    "two_up",
+    "grabbing",
+    "point"
+  ],
+  "seed": 42,
+  "initialization_checkpoint": "/Users/artyom/Projects/DeepLearning/models/mobilenet_15/best.pt",
+  "initialization_sha256": "7075bc0e7422a7b4ae008949bbaae92d2ed06805ed2719f93cbe7303246f6ff3",
+  "epochs": 20,
+  "batch_size": 32,
+  "learning_rate": 0.001,
+  "weight_decay": 0.0001,
+  "patience": 5,
+  "device": "mps",
+  "num_workers": 0,
+  "torch_version": "2.14.0",
+  "preprocessing": {
+    "image_size": 224,
+    "mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "std": [
+      0.229,
+      0.224,
+      0.225
+    ]
+  },
+  "pretrained_weights": "MobileNet_V3_Small_Weights.IMAGENET1K_V1",
+  "transfer_mode": "frozen",
+  "warmup_epochs": 0,
+  "fine_tune_blocks": 0,
+  "backbone_learning_rate": null,
+  "dataset_root": "/Users/artyom/Projects/DeepLearning/data/processed15",
+  "dataset_sizes": {
+    "train": 1050,
+    "val": 225,
+    "test": 225
+  },
+  "dataset_manifest_sha256": "82a88309bc60f425f09f785af7ad8de28d6aba17deba52b86dbdfa8980684b12",
+  "augmentation": {
+    "enabled": false
+  },
+  "class_counts": {
+    "train": {
+      "thumbs_up": 70,
+      "thumbs_down": 70,
+      "peace": 70,
+      "ok": 70,
+      "open_palm": 70,
+      "fist": 70,
+      "call": 70,
+      "four": 70,
+      "mute": 70,
+      "one": 70,
+      "rock": 70,
+      "three": 70,
+      "two_up": 70,
+      "grabbing": 70,
+      "point": 70
+    },
+    "val": {
+      "thumbs_up": 15,
+      "thumbs_down": 15,
+      "peace": 15,
+      "ok": 15,
+      "open_palm": 15,
+      "fist": 15,
+      "call": 15,
+      "four": 15,
+      "mute": 15,
+      "one": 15,
+      "rock": 15,
+      "three": 15,
+      "two_up": 15,
+      "grabbing": 15,
+      "point": 15
+    },
+    "test": {
+      "thumbs_up": 15,
+      "thumbs_down": 15,
+      "peace": 15,
+      "ok": 15,
+      "open_palm": 15,
+      "fist": 15,
+      "call": 15,
+      "four": 15,
+      "mute": 15,
+      "one": 15,
+      "rock": 15,
+      "three": 15,
+      "two_up": 15,
+      "grabbing": 15,
+      "point": 15
+    }
+  },
+  "class_balancing": "none; unweighted loss and ordinary shuffled sampling",
+  "checkpoint_selection": "minimum validation cross-entropy loss",
+  "landmark_cache_path": "/Users/artyom/Projects/DeepLearning/data/processed15/landmarks_cache.json",
+  "landmark_cache_sha256": "4f6a013d162128a1738282b316be37d81dd49a034facc55e6b3939f94e587e0c",
+  "landmark_summary": {
+    "total_images": 1500,
+    "detected_images": 1346,
+    "missing_images": 154,
+    "detection_rate": 0.8973333333333333,
+    "by_split": {
+      "train": {
+        "total": 1050,
+        "detected": 926,
+        "missing": 124,
+        "coverage": 0.8819047619047619,
+        "total_images": 1050,
+        "detected_images": 926,
+        "missing_images": 124,
+        "detection_rate": 0.8819047619047619,
+        "by_class": {
+          "thumbs_up": {
+            "total": 70,
+            "detected": 64,
+            "missing": 6,
+            "coverage": 0.9142857142857143
+          },
+          "thumbs_down": {
+            "total": 70,
+            "detected": 60,
+            "missing": 10,
+            "coverage": 0.8571428571428571
+          },
+          "peace": {
+            "total": 70,
+            "detected": 64,
+            "missing": 6,
+            "coverage": 0.9142857142857143
+          },
+          "ok": {
+            "total": 70,
+            "detected": 68,
+            "missing": 2,
+            "coverage": 0.9714285714285714
+          },
+          "open_palm": {
+            "total": 70,
+            "detected": 65,
+            "missing": 5,
+            "coverage": 0.9285714285714286
+          },
+          "fist": {
+            "total": 70,
+            "detected": 54,
+            "missing": 16,
+            "coverage": 0.7714285714285715
+          },
+          "call": {
+            "total": 70,
+            "detected": 63,
+            "missing": 7,
+            "coverage": 0.9
+          },
+          "four": {
+            "total": 70,
+            "detected": 59,
+            "missing": 11,
+            "coverage": 0.8428571428571429
+          },
+          "mute": {
+            "total": 70,
+            "detected": 57,
+            "missing": 13,
+            "coverage": 0.8142857142857143
+          },
+          "one": {
+            "total": 70,
+            "detected": 68,
+            "missing": 2,
+            "coverage": 0.9714285714285714
+          },
+          "rock": {
+            "total": 70,
+            "detected": 67,
+            "missing": 3,
+            "coverage": 0.9571428571428572
+          },
+          "three": {
+            "total": 70,
+            "detected": 65,
+            "missing": 5,
+            "coverage": 0.9285714285714286
+          },
+          "two_up": {
+            "total": 70,
+            "detected": 65,
+            "missing": 5,
+            "coverage": 0.9285714285714286
+          },
+          "grabbing": {
+            "total": 70,
+            "detected": 62,
+            "missing": 8,
+            "coverage": 0.8857142857142857
+          },
+          "point": {
+            "total": 70,
+            "detected": 45,
+            "missing": 25,
+            "coverage": 0.6428571428571429
+          }
+        },
+        "classes": {
+          "thumbs_up": {
+            "total": 70,
+            "detected": 64,
+            "missing": 6,
+            "coverage": 0.9142857142857143
+          },
+          "thumbs_down": {
+            "total": 70,
+            "detected": 60,
+            "missing": 10,
+            "coverage": 0.8571428571428571
+          },
+          "peace": {
+            "total": 70,
+            "detected": 64,
+            "missing": 6,
+            "coverage": 0.9142857142857143
+          },
+          "ok": {
+            "total": 70,
+            "detected": 68,
+            "missing": 2,
+            "coverage": 0.9714285714285714
+          },
+          "open_palm": {
+            "total": 70,
+            "detected": 65,
+            "missing": 5,
+            "coverage": 0.9285714285714286
+          },
+          "fist": {
+            "total": 70,
+            "detected": 54,
+            "missing": 16,
+            "coverage": 0.7714285714285715
+          },
+          "call": {
+            "total": 70,
+            "detected": 63,
+            "missing": 7,
+            "coverage": 0.9
+          },
+          "four": {
+            "total": 70,
+            "detected": 59,
+            "missing": 11,
+            "coverage": 0.8428571428571429
+          },
+          "mute": {
+            "total": 70,
+            "detected": 57,
+            "missing": 13,
+            "coverage": 0.8142857142857143
+          },
+          "one": {
+            "total": 70,
+            "detected": 68,
+            "missing": 2,
+            "coverage": 0.9714285714285714
+          },
+          "rock": {
+            "total": 70,
+            "detected": 67,
+            "missing": 3,
+            "coverage": 0.9571428571428572
+          },
+          "three": {
+            "total": 70,
+            "detected": 65,
+            "missing": 5,
+            "coverage": 0.9285714285714286
+          },
+          "two_up": {
+            "total": 70,
+            "detected": 65,
+            "missing": 5,
+            "coverage": 0.9285714285714286
+          },
+          "grabbing": {
+            "total": 70,
+            "detected": 62,
+            "missing": 8,
+            "coverage": 0.8857142857142857
+          },
+          "point": {
+            "total": 70,
+            "detected": 45,
+            "missing": 25,
+            "coverage": 0.6428571428571429
+          }
+        },
+        "missing_paths": [
+          "train/call/hagrid_3d1d969c-0716-49e6-a9d8-25c23751b6a7.png",
+          "train/call/hagrid_5efc4e4d-d7d9-49e5-a26f-e6985d59e1b7.png",
+          "train/call/hagrid_821a7614-0775-41b3-a431-481192f65bf9.png",
+          "train/call/hagrid_d0f599b7-ce04-4c74-a1d4-62095e78eb05.png",
+          "train/call/hagrid_eb4d24ee-361a-46fa-abd2-11ddd8e4756b.png",
+          "train/call/hagrid_ed884725-31b8-4ed2-a4b3-acdbd58e739d.png",
+          "train/call/hagrid_ff15c9c8-7c9e-4c07-979c-037a293f3fcc.png",
+          "train/fist/hagrid_10942072-8a00-4085-8a2a-4d138788afb4.png",
+          "train/fist/hagrid_1a22882d-cb42-4a36-8d2a-183426721dca.png",
+          "train/fist/hagrid_2aa7ae47-8d92-4c63-8e3f-a81132807a7e.png",
+          "train/fist/hagrid_2b8a131c-4c81-499c-b3e1-a1c9e1e3bf18.png",
+          "train/fist/hagrid_2bd3b348-38a3-4ac7-99b1-116b8855d951.png",
+          "train/fist/hagrid_51e524d9-b0ab-454d-a3a5-1cc057d1951c.png",
+          "train/fist/hagrid_5dbd3701-92b1-40b6-955d-c53a3c003561.png",
+          "train/fist/hagrid_8c3a8086-12de-4557-92b2-e8f494f16ca5.png",
+          "train/fist/hagrid_a3306df4-88ae-4520-8f85-0612c9ed91aa.png",
+          "train/fist/hagrid_ab6e20cc-9aad-469b-a8bd-dbe255a03875.png",
+          "train/fist/hagrid_b9449d48-c6c7-4306-a5b1-fe9ca354f438.png",
+          "train/fist/hagrid_d3397524-5014-4ddc-ba42-0675510ff0ae.png",
+          "train/fist/hagrid_d41f576f-c1c4-4762-ab50-e837c2682e56.png",
+          "train/fist/hagrid_dfd623f7-5881-4581-8558-67adf7545b85.png",
+          "train/fist/hagrid_ebf2ef36-7882-4948-b2d3-0d0d8d39e49e.png",
+          "train/fist/hagrid_f4bb6a7f-396b-490e-92c0-f2b77082d918.png",
+          "train/four/hagrid_4e97bedf-a587-4277-ade8-8881a67cc7e2.png",
+          "train/four/hagrid_647dd60a-0e4a-40b1-aaf3-e3e13e200c91.png",
+          "train/four/hagrid_6ceb3dfc-cb99-4b13-8f40-818d0feba9b9.png",
+          "train/four/hagrid_6fc07ec1-b3c4-4552-84a6-8eebb98ff480.png",
+          "train/four/hagrid_709d91cc-69f2-427f-b361-2042e8d63a40.png",
+          "train/four/hagrid_8a59b5b3-d681-4706-aec4-586f6f91e9b5.png",
+          "train/four/hagrid_8eaff55d-b90d-4090-8173-8478cc65edff.png",
+          "train/four/hagrid_9105e8ee-7dcc-4998-91ff-c24727935a9c.png",
+          "train/four/hagrid_967b52b8-3939-4202-8ac4-f31430aff9f6.png",
+          "train/four/hagrid_d0b19389-f25d-4170-8364-2d3b0d4df04d.png",
+          "train/four/hagrid_d6b3833a-2482-4f46-aa64-c794c164da49.png",
+          "train/grabbing/hagrid_15e4523e-c27e-437e-b556-1360c75fa334.png",
+          "train/grabbing/hagrid_6ee18d36-af29-4254-97c0-acf33c0e7a7f.png",
+          "train/grabbing/hagrid_7b80140b-e93f-4de2-bf20-4c350c082a28.png",
+          "train/grabbing/hagrid_85a2af26-b345-4d9c-83d3-b4d74ce7dc63.png",
+          "train/grabbing/hagrid_cb9f7f2a-68fe-40c1-9c54-07e8ad76ce3b.png",
+          "train/grabbing/hagrid_cbab0477-1a11-45cf-bf90-f274a9d66ae9.png",
+          "train/grabbing/hagrid_eb76e1b5-5009-4208-a8fb-787935db6d43.png",
+          "train/grabbing/hagrid_faeb833b-cd10-4580-915d-38781509a464.png",
+          "train/mute/hagrid_2468e908-2e5a-4b80-a558-fb7e142956fb.png",
+          "train/mute/hagrid_31236628-0e97-4c2a-8eeb-5eb2127c3562.png",
+          "train/mute/hagrid_379a8665-775a-4165-8ba8-a16c248f5248.png",
+          "train/mute/hagrid_3a0ca548-fa18-439b-8414-1b7ead093f2b.png",
+          "train/mute/hagrid_7d6d3e2e-b379-41ae-adef-8c487c7a42bd.png",
+          "train/mute/hagrid_82120e26-5618-455e-955e-abdc5e166ab5.png",
+          "train/mute/hagrid_844e438a-9023-4c6c-8216-531c540cc943.png",
+          "train/mute/hagrid_89557dd8-fee8-45dc-88ee-8aa3db00490d.png",
+          "train/mute/hagrid_b499429a-e6d5-40c6-9d8f-8d6c0d04ad68.png",
+          "train/mute/hagrid_e033a1c5-a001-4d2c-a5c3-b7a6118202c2.png",
+          "train/mute/hagrid_e279b064-77c4-452d-a05e-869eb76009c1.png",
+          "train/mute/hagrid_e994c610-2825-4ac7-99fb-41b1e97b1edc.png",
+          "train/mute/hagrid_f629e237-945b-4452-a7e5-a7b168f86635.png",
+          "train/ok/hagrid_45c4a19b-0665-4cc5-a694-d97fcb54a9fd.png",
+          "train/ok/hagrid_d254d6ec-cbe9-4096-94c4-fc458255528e.png",
+          "train/one/hagrid_93a1628d-8487-45cf-8e86-d51871a02a63.png",
+          "train/one/hagrid_ba778db8-608e-475e-a599-c3583da3e5c0.png",
+          "train/open_palm/hagrid_2b39d780-bf01-437d-abc6-e335007dbd60.png",
+          "train/open_palm/hagrid_4db95f61-20d3-46fe-8e71-4c1ec4bf2c04.png",
+          "train/open_palm/hagrid_ba831318-3c41-444d-85a4-4660df0951b2.png",
+          "train/open_palm/hagrid_c29ff3b1-0a69-4e04-bdea-a6dd11587271.png",
+          "train/open_palm/hagrid_f8a7755d-1050-4403-896d-4a5c26c196a3.png",
+          "train/peace/hagrid_1d877b87-586b-4cfa-a6b9-359c9fe5cf08.png",
+          "train/peace/hagrid_5bbaa629-aabf-43b8-80bb-39fd737fe3e6.png",
+          "train/peace/hagrid_a8f6badd-d081-44ff-8194-3a834196e7f4.png",
+          "train/peace/hagrid_b19e38a0-041c-455a-9e15-4ed39e60211b.png",
+          "train/peace/hagrid_b9b9dec2-1e33-466d-aacf-98e484f66d5c.png",
+          "train/peace/hagrid_e5b571e0-37f7-4a61-8cf2-37d033d8c4ad.png",
+          "train/point/hagrid_14476e59-ec24-4eba-817b-5e3aa09d8ea2.png",
+          "train/point/hagrid_1493348a-100e-441f-9019-4a12768a67cb.png",
+          "train/point/hagrid_15192b7d-e088-482d-b2a3-cd22ba8340e0.png",
+          "train/point/hagrid_2f5d6862-9482-45fa-b862-c1361c79ecd0.png",
+          "train/point/hagrid_34e818f4-e8c3-452f-9437-f7b9d114598d.png",
+          "train/point/hagrid_3d450089-e34d-427c-a73e-a478155c2654.png",
+          "train/point/hagrid_3db716d4-4067-497a-a033-4778aa51d875.png",
+          "train/point/hagrid_44a18d6a-4468-4ef5-a095-8b710f7eb259.png",
+          "train/point/hagrid_44e7cfcb-2874-492d-8155-eedeb75fd5f1.png",
+          "train/point/hagrid_6ce9845c-4590-4132-ad9e-291c9064ce44.png",
+          "train/point/hagrid_6d093a3b-0798-4ab3-9766-10e37bcba943.png",
+          "train/point/hagrid_7b6413e2-c1c8-4cbc-be5c-2789a79c5ce8.png",
+          "train/point/hagrid_7d0e4f67-d204-4a6f-bcd0-31b710a71bac.png",
+          "train/point/hagrid_8e1630af-2042-4300-a2be-6721371287bd.png",
+          "train/point/hagrid_921db845-7c11-4f94-a7db-d28728c4be43.png",
+          "train/point/hagrid_9e1964b0-c3ac-485d-a3c5-7e5c1d810598.png",
+          "train/point/hagrid_a1f03a16-66c6-4a39-bf3b-b37444b37e6e.png",
+          "train/point/hagrid_b2b310b6-e9ad-4c40-8764-7d0bcdd7c25a.png",
+          "train/point/hagrid_beb52e25-6ad9-40fb-b47f-54733d31c8e0.png",
+          "train/point/hagrid_bf15ab48-4ad6-4008-a6d1-b17685618fed.png",
+          "train/point/hagrid_c3986d12-4657-4337-971c-7750749e2e9a.png",
+          "train/point/hagrid_dc44cd6c-1ae4-47a5-ae1c-3e0ceead8a0f.png",
+          "train/point/hagrid_e564501b-8994-4a03-9cc2-3364f96b4985.png",
+          "train/point/hagrid_f30060c6-c24f-4ac7-bdbe-e2b381fcbda0.png",
+          "train/point/hagrid_f7f57f7f-a374-434f-8ebd-f6ca0e2479d2.png",
+          "train/rock/hagrid_b7ce8a37-52af-40cb-bd21-333aeca428ca.png",
+          "train/rock/hagrid_d439b166-4645-41d4-8801-2847bd1c7aff.png",
+          "train/rock/hagrid_e98bf9cf-dd0c-4cee-806e-a0541940c8d5.png",
+          "train/three/hagrid_67cdf496-dc94-4661-883f-742e6febbaac.png",
+          "train/three/hagrid_9d271460-0ead-48d7-872f-5182b344fc19.png",
+          "train/three/hagrid_b81607ab-35bf-4d69-9ad1-a06a3db9667c.png",
+          "train/three/hagrid_c993b878-13dd-4b1c-9134-70172dd8ce80.png",
+          "train/three/hagrid_d2bae953-a6e4-435c-91bf-ece5f1f2fedc.png",
+          "train/thumbs_down/hagrid_21bfab87-a515-4daf-bd23-5ce742e302ee.png",
+          "train/thumbs_down/hagrid_29e0f482-fd20-404e-8c2e-1bcc001e5cf3.png",
+          "train/thumbs_down/hagrid_43c05fc8-7303-47bd-aed1-7f9c281d6088.png",
+          "train/thumbs_down/hagrid_4e3a4f40-3ef4-4021-b997-b8eb4defe3a2.png",
+          "train/thumbs_down/hagrid_737ede3b-8e96-4199-be41-a7b62a7d004c.png",
+          "train/thumbs_down/hagrid_76111201-a945-417f-95fc-d99bf577d652.png",
+          "train/thumbs_down/hagrid_a7a50ab8-bd16-4dc7-a8b2-e8d8d21c57b9.png",
+          "train/thumbs_down/hagrid_ab05d05b-bd8c-4a80-83c5-6abea1323093.png",
+          "train/thumbs_down/hagrid_cec022db-8ba8-4092-89d6-9cfa6add8332.png",
+          "train/thumbs_down/hagrid_f4942a2e-0b57-4e04-b69b-fc292f11df0c.png",
+          "train/thumbs_up/hagrid_19bafc57-de83-4e79-9876-410844bbeb4d.png",
+          "train/thumbs_up/hagrid_1ba949cc-88c5-4cf5-aec7-b8c8e0b4f4ff.png",
+          "train/thumbs_up/hagrid_8569aa73-963e-47cc-a4cf-de713767ab7d.png",
+          "train/thumbs_up/hagrid_90720b10-c183-4d27-88b9-7d0711e582dd.png",
+          "train/thumbs_up/hagrid_aa32a9aa-b1d0-4f7c-ba2d-ee43f47835f3.png",
+          "train/thumbs_up/hagrid_bb42473a-e90c-4bfa-a64c-3df2e2bb502a.png",
+          "train/two_up/hagrid_087ea0f5-d8a3-48f6-9504-bf03a4052b01.png",
+          "train/two_up/hagrid_6aaadf1b-b57b-4c57-b59a-593f17508b5e.png",
+          "train/two_up/hagrid_a49f5a13-17f9-40fd-8012-ebebbf8a0539.png",
+          "train/two_up/hagrid_b1bebd1e-b4a7-40fe-ae8d-ef5aeee58011.png",
+          "train/two_up/hagrid_f649fc1e-6c83-46c2-92bd-ed59e2d28e8c.png"
+        ]
+      },
+      "val": {
+        "total": 225,
+        "detected": 208,
+        "missing": 17,
+        "coverage": 0.9244444444444444,
+        "total_images": 225,
+        "detected_images": 208,
+        "missing_images": 17,
+        "detection_rate": 0.9244444444444444,
+        "by_class": {
+          "thumbs_up": {
+            "total": 15,
+            "detected": 14,
+            "missing": 1,
+            "coverage": 0.9333333333333333
+          },
+          "thumbs_down": {
+            "total": 15,
+            "detected": 14,
+            "missing": 1,
+            "coverage": 0.9333333333333333
+          },
+          "peace": {
+            "total": 15,
+            "detected": 14,
+            "missing": 1,
+            "coverage": 0.9333333333333333
+          },
+          "ok": {
+            "total": 15,
+            "detected": 14,
+            "missing": 1,
+            "coverage": 0.9333333333333333
+          },
+          "open_palm": {
+            "total": 15,
+            "detected": 12,
+            "missing": 3,
+            "coverage": 0.8
+          },
+          "fist": {
+            "total": 15,
+            "detected": 15,
+            "missing": 0,
+            "coverage": 1.0
+          },
+          "call": {
+            "total": 15,
+            "detected": 14,
+            "missing": 1,
+            "coverage": 0.9333333333333333
+          },
+          "four": {
+            "total": 15,
+            "detected": 15,
+            "missing": 0,
+            "coverage": 1.0
+          },
+          "mute": {
+            "total": 15,
+            "detected": 14,
+            "missing": 1,
+            "coverage": 0.9333333333333333
+          },
+          "one": {
+            "total": 15,
+            "detected": 14,
+            "missing": 1,
+            "coverage": 0.9333333333333333
+          },
+          "rock": {
+            "total": 15,
+            "detected": 15,
+            "missing": 0,
+            "coverage": 1.0
+          },
+          "three": {
+            "total": 15,
+            "detected": 15,
+            "missing": 0,
+            "coverage": 1.0
+          },
+          "two_up": {
+            "total": 15,
+            "detected": 15,
+            "missing": 0,
+            "coverage": 1.0
+          },
+          "grabbing": {
+            "total": 15,
+            "detected": 13,
+            "missing": 2,
+            "coverage": 0.8666666666666667
+          },
+          "point": {
+            "total": 15,
+            "detected": 10,
+            "missing": 5,
+            "coverage": 0.6666666666666666
+          }
+        },
+        "classes": {
+          "thumbs_up": {
+            "total": 15,
+            "detected": 14,
+            "missing": 1,
+            "coverage": 0.9333333333333333
+          },
+          "thumbs_down": {
+            "total": 15,
+            "detected": 14,
+            "missing": 1,
+            "coverage": 0.9333333333333333
+          },
+          "peace": {
+            "total": 15,
+            "detected": 14,
+            "missing": 1,
+            "coverage": 0.9333333333333333
+          },
+          "ok": {
+            "total": 15,
+            "detected": 14,
+            "missing": 1,
+            "coverage": 0.9333333333333333
+          },
+          "open_palm": {
+            "total": 15,
+            "detected": 12,
+            "missing": 3,
+            "coverage": 0.8
+          },
+          "fist": {
+            "total": 15,
+            "detected": 15,
+            "missing": 0,
+            "coverage": 1.0
+          },
+          "call": {
+            "total": 15,
+            "detected": 14,
+            "missing": 1,
+            "coverage": 0.9333333333333333
+          },
+          "four": {
+            "total": 15,
+            "detected": 15,
+            "missing": 0,
+            "coverage": 1.0
+          },
+          "mute": {
+            "total": 15,
+            "detected": 14,
+            "missing": 1,
+            "coverage": 0.9333333333333333
+          },
+          "one": {
+            "total": 15,
+            "detected": 14,
+            "missing": 1,
+            "coverage": 0.9333333333333333
+          },
+          "rock": {
+            "total": 15,
+            "detected": 15,
+            "missing": 0,
+            "coverage": 1.0
+          },
+          "three": {
+            "total": 15,
+            "detected": 15,
+            "missing": 0,
+            "coverage": 1.0
+          },
+          "two_up": {
+            "total": 15,
+            "detected": 15,
+            "missing": 0,
+            "coverage": 1.0
+          },
+          "grabbing": {
+            "total": 15,
+            "detected": 13,
+            "missing": 2,
+            "coverage": 0.8666666666666667
+          },
+          "point": {
+            "total": 15,
+            "detected": 10,
+            "missing": 5,
+            "coverage": 0.6666666666666666
+          }
+        },
+        "missing_paths": [
+          "val/call/hagrid_613030c4-bfdf-4fa8-a34f-9c5f3f08cf90.png",
+          "val/grabbing/hagrid_2d9f9434-fe96-4fa4-8096-6b74212b4026.png",
+          "val/grabbing/hagrid_4b17d3d8-6119-4d3a-830e-4b4f87861c11.png",
+          "val/mute/hagrid_9aa38483-a753-4618-95c8-fb7e15db633b.png",
+          "val/ok/hagrid_59bdf109-393b-475d-bfda-adacc67a9bf4.png",
+          "val/one/hagrid_5af07834-849f-48af-a492-6cd0267e84b2.png",
+          "val/open_palm/hagrid_08545d4c-aa61-42fa-94c4-0782434b338d.png",
+          "val/open_palm/hagrid_7ad6f586-485d-4cdf-9855-030153a0b091.png",
+          "val/open_palm/hagrid_fc445bcf-ff1d-43f7-953f-25c0d991ed46.png",
+          "val/peace/hagrid_44dc7adf-c9da-44ea-88a2-4418d101b659.png",
+          "val/point/hagrid_1311f9eb-95d7-433f-b003-285addbe26a5.png",
+          "val/point/hagrid_1583f18d-39b6-43c5-a9e0-6b5ce65c1ea0.png",
+          "val/point/hagrid_5bb1e0bc-609e-496b-ae2e-47a022369789.png",
+          "val/point/hagrid_70c6cd97-cde2-4aed-b4c9-beebaf0b4b36.png",
+          "val/point/hagrid_fbbed8e8-706b-469d-b82d-c87544e93bda.png",
+          "val/thumbs_down/hagrid_18ddfad1-b4a5-424d-b75d-2a2d9fbe2d81.png",
+          "val/thumbs_up/hagrid_45c4c874-5a6e-4f52-bf2c-f9eed0355ec4.png"
+        ]
+      },
+      "test": {
+        "total": 225,
+        "detected": 212,
+        "missing": 13,
+        "coverage": 0.9422222222222222,
+        "total_images": 225,
+        "detected_images": 212,
+        "missing_images": 13,
+        "detection_rate": 0.9422222222222222,
+        "by_class": {
+          "thumbs_up": {
+            "total": 15,
+            "detected": 15,
+            "missing": 0,
+            "coverage": 1.0
+          },
+          "thumbs_down": {
+            "total": 15,
+            "detected": 14,
+            "missing": 1,
+            "coverage": 0.9333333333333333
+          },
+          "peace": {
+            "total": 15,
+            "detected": 15,
+            "missing": 0,
+            "coverage": 1.0
+          },
+          "ok": {
+            "total": 15,
+            "detected": 15,
+            "missing": 0,
+            "coverage": 1.0
+          },
+          "open_palm": {
+            "total": 15,
+            "detected": 15,
+            "missing": 0,
+            "coverage": 1.0
+          },
+          "fist": {
+            "total": 15,
+            "detected": 12,
+            "missing": 3,
+            "coverage": 0.8
+          },
+          "call": {
+            "total": 15,
+            "detected": 15,
+            "missing": 0,
+            "coverage": 1.0
+          },
+          "four": {
+            "total": 15,
+            "detected": 14,
+            "missing": 1,
+            "coverage": 0.9333333333333333
+          },
+          "mute": {
+            "total": 15,
+            "detected": 13,
+            "missing": 2,
+            "coverage": 0.8666666666666667
+          },
+          "one": {
+            "total": 15,
+            "detected": 14,
+            "missing": 1,
+            "coverage": 0.9333333333333333
+          },
+          "rock": {
+            "total": 15,
+            "detected": 14,
+            "missing": 1,
+            "coverage": 0.9333333333333333
+          },
+          "three": {
+            "total": 15,
+            "detected": 15,
+            "missing": 0,
+            "coverage": 1.0
+          },
+          "two_up": {
+            "total": 15,
+            "detected": 15,
+            "missing": 0,
+            "coverage": 1.0
+          },
+          "grabbing": {
+            "total": 15,
+            "detected": 13,
+            "missing": 2,
+            "coverage": 0.8666666666666667
+          },
+          "point": {
+            "total": 15,
+            "detected": 13,
+            "missing": 2,
+            "coverage": 0.8666666666666667
+          }
+        },
+        "classes": {
+          "thumbs_up": {
+            "total": 15,
+            "detected": 15,
+            "missing": 0,
+            "coverage": 1.0
+          },
+          "thumbs_down": {
+            "total": 15,
+            "detected": 14,
+            "missing": 1,
+            "coverage": 0.9333333333333333
+          },
+          "peace": {
+            "total": 15,
+            "detected": 15,
+            "missing": 0,
+            "coverage": 1.0
+          },
+          "ok": {
+            "total": 15,
+            "detected": 15,
+            "missing": 0,
+            "coverage": 1.0
+          },
+          "open_palm": {
+            "total": 15,
+            "detected": 15,
+            "missing": 0,
+            "coverage": 1.0
+          },
+          "fist": {
+            "total": 15,
+            "detected": 12,
+            "missing": 3,
+            "coverage": 0.8
+          },
+          "call": {
+            "total": 15,
+            "detected": 15,
+            "missing": 0,
+            "coverage": 1.0
+          },
+          "four": {
+            "total": 15,
+            "detected": 14,
+            "missing": 1,
+            "coverage": 0.9333333333333333
+          },
+          "mute": {
+            "total": 15,
+            "detected": 13,
+            "missing": 2,
+            "coverage": 0.8666666666666667
+          },
+          "one": {
+            "total": 15,
+            "detected": 14,
+            "missing": 1,
+            "coverage": 0.9333333333333333
+          },
+          "rock": {
+            "total": 15,
+            "detected": 14,
+            "missing": 1,
+            "coverage": 0.9333333333333333
+          },
+          "three": {
+            "total": 15,
+            "detected": 15,
+            "missing": 0,
+            "coverage": 1.0
+          },
+          "two_up": {
+            "total": 15,
+            "detected": 15,
+            "missing": 0,
+            "coverage": 1.0
+          },
+          "grabbing": {
+            "total": 15,
+            "detected": 13,
+            "missing": 2,
+            "coverage": 0.8666666666666667
+          },
+          "point": {
+            "total": 15,
+            "detected": 13,
+            "missing": 2,
+            "coverage": 0.8666666666666667
+          }
+        },
+        "missing_paths": [
+          "test/fist/hagrid_32e4622f-c114-426f-aaf9-f974ac96b6dd.png",
+          "test/fist/hagrid_7211e6b6-d995-4d24-a153-1e3e9705eeb2.png",
+          "test/fist/hagrid_9b39cd44-2221-4ad8-a546-f866b08708a5.png",
+          "test/four/hagrid_778551db-d37b-43d4-a315-a8289ab24c19.png",
+          "test/grabbing/hagrid_71b6e810-8016-40bb-96b1-8daf37303fe3.png",
+          "test/grabbing/hagrid_926e52b2-9e5b-4af2-8620-f9d64b710746.png",
+          "test/mute/hagrid_5a2117b2-8868-41f8-92a7-6f1af9cfd9d2.png",
+          "test/mute/hagrid_7f7b68b4-5c7a-4791-85b2-8b52b9fd976f.png",
+          "test/one/hagrid_01863656-85a2-4fdf-acd5-f404cc058fe9.png",
+          "test/point/hagrid_52e7156c-7f38-4070-8dbc-0eede749f7ce.png",
+          "test/point/hagrid_71698be5-62d7-4ae9-816f-cde9843ba21a.png",
+          "test/rock/hagrid_3b8d0064-0ca0-4a7b-b267-4ef04e0d73af.png",
+          "test/thumbs_down/hagrid_bab19360-9bb7-4e35-bd2a-321d4aaf57b7.png"
+        ]
+      }
+    },
+    "by_class": {
+      "thumbs_up": {
+        "total": 100,
+        "detected": 93,
+        "missing": 7,
+        "coverage": 0.93
+      },
+      "thumbs_down": {
+        "total": 100,
+        "detected": 88,
+        "missing": 12,
+        "coverage": 0.88
+      },
+      "peace": {
+        "total": 100,
+        "detected": 93,
+        "missing": 7,
+        "coverage": 0.93
+      },
+      "ok": {
+        "total": 100,
+        "detected": 97,
+        "missing": 3,
+        "coverage": 0.97
+      },
+      "open_palm": {
+        "total": 100,
+        "detected": 92,
+        "missing": 8,
+        "coverage": 0.92
+      },
+      "fist": {
+        "total": 100,
+        "detected": 81,
+        "missing": 19,
+        "coverage": 0.81
+      },
+      "call": {
+        "total": 100,
+        "detected": 92,
+        "missing": 8,
+        "coverage": 0.92
+      },
+      "four": {
+        "total": 100,
+        "detected": 88,
+        "missing": 12,
+        "coverage": 0.88
+      },
+      "mute": {
+        "total": 100,
+        "detected": 84,
+        "missing": 16,
+        "coverage": 0.84
+      },
+      "one": {
+        "total": 100,
+        "detected": 96,
+        "missing": 4,
+        "coverage": 0.96
+      },
+      "rock": {
+        "total": 100,
+        "detected": 96,
+        "missing": 4,
+        "coverage": 0.96
+      },
+      "three": {
+        "total": 100,
+        "detected": 95,
+        "missing": 5,
+        "coverage": 0.95
+      },
+      "two_up": {
+        "total": 100,
+        "detected": 95,
+        "missing": 5,
+        "coverage": 0.95
+      },
+      "grabbing": {
+        "total": 100,
+        "detected": 88,
+        "missing": 12,
+        "coverage": 0.88
+      },
+      "point": {
+        "total": 100,
+        "detected": 68,
+        "missing": 32,
+        "coverage": 0.68
+      }
+    },
+    "missing_strategy": "zero landmark vector with has_landmarks=0 mask",
+    "total": 1500,
+    "detected": 1346,
+    "missing": 154,
+    "coverage": 0.8973333333333333,
+    "splits": {
+      "train": {
+        "total": 1050,
+        "detected": 926,
+        "missing": 124,
+        "coverage": 0.8819047619047619,
+        "total_images": 1050,
+        "detected_images": 926,
+        "missing_images": 124,
+        "detection_rate": 0.8819047619047619,
+        "by_class": {
+          "thumbs_up": {
+            "total": 70,
+            "detected": 64,
+            "missing": 6,
+            "coverage": 0.9142857142857143
+          },
+          "thumbs_down": {
+            "total": 70,
+            "detected": 60,
+            "missing": 10,
+            "coverage": 0.8571428571428571
+          },
+          "peace": {
+            "total": 70,
+            "detected": 64,
+            "missing": 6,
+            "coverage": 0.9142857142857143
+          },
+          "ok": {
+            "total": 70,
+            "detected": 68,
+            "missing": 2,
+            "coverage": 0.9714285714285714
+          },
+          "open_palm": {
+            "total": 70,
+            "detected": 65,
+            "missing": 5,
+            "coverage": 0.9285714285714286
+          },
+          "fist": {
+            "total": 70,
+            "detected": 54,
+            "missing": 16,
+            "coverage": 0.7714285714285715
+          },
+          "call": {
+            "total": 70,
+            "detected": 63,
+            "missing": 7,
+            "coverage": 0.9
+          },
+          "four": {
+            "total": 70,
+            "detected": 59,
+            "missing": 11,
+            "coverage": 0.8428571428571429
+          },
+          "mute": {
+            "total": 70,
+            "detected": 57,
+            "missing": 13,
+            "coverage": 0.8142857142857143
+          },
+          "one": {
+            "total": 70,
+            "detected": 68,
+            "missing": 2,
+            "coverage": 0.9714285714285714
+          },
+          "rock": {
+            "total": 70,
+            "detected": 67,
+            "missing": 3,
+            "coverage": 0.9571428571428572
+          },
+          "three": {
+            "total": 70,
+            "detected": 65,
+            "missing": 5,
+            "coverage": 0.9285714285714286
+          },
+          "two_up": {
+            "total": 70,
+            "detected": 65,
+            "missing": 5,
+            "coverage": 0.9285714285714286
+          },
+          "grabbing": {
+            "total": 70,
+            "detected": 62,
+            "missing": 8,
+            "coverage": 0.8857142857142857
+          },
+          "point": {
+            "total": 70,
+            "detected": 45,
+            "missing": 25,
+            "coverage": 0.6428571428571429
+          }
+        },
+        "classes": {
+          "thumbs_up": {
+            "total": 70,
+            "detected": 64,
+            "missing": 6,
+            "coverage": 0.9142857142857143
+          },
+          "thumbs_down": {
+            "total": 70,
+            "detected": 60,
+            "missing": 10,
+            "coverage": 0.8571428571428571
+          },
+          "peace": {
+            "total": 70,
+            "detected": 64,
+            "missing": 6,
+            "coverage": 0.9142857142857143
+          },
+          "ok": {
+            "total": 70,
+            "detected": 68,
+            "missing": 2,
+            "coverage": 0.9714285714285714
+          },
+          "open_palm": {
+            "total": 70,
+            "detected": 65,
+            "missing": 5,
+            "coverage": 0.9285714285714286
+          },
+          "fist": {
+            "total": 70,
+            "detected": 54,
+            "missing": 16,
+            "coverage": 0.7714285714285715
+          },
+          "call": {
+            "total": 70,
+            "detected": 63,
+            "missing": 7,
+            "coverage": 0.9
+          },
+          "four": {
+            "total": 70,
+            "detected": 59,
+            "missing": 11,
+            "coverage": 0.8428571428571429
+          },
+          "mute": {
+            "total": 70,
+            "detected": 57,
+            "missing": 13,
+            "coverage": 0.8142857142857143
+          },
+          "one": {
+            "total": 70,
+            "detected": 68,
+            "missing": 2,
+            "coverage": 0.9714285714285714
+          },
+          "rock": {
+            "total": 70,
+            "detected": 67,
+            "missing": 3,
+            "coverage": 0.9571428571428572
+          },
+          "three": {
+            "total": 70,
+            "detected": 65,
+            "missing": 5,
+            "coverage": 0.9285714285714286
+          },
+          "two_up": {
+            "total": 70,
+            "detected": 65,
+            "missing": 5,
+            "coverage": 0.9285714285714286
+          },
+          "grabbing": {
+            "total": 70,
+            "detected": 62,
+            "missing": 8,
+            "coverage": 0.8857142857142857
+          },
+          "point": {
+            "total": 70,
+            "detected": 45,
+            "missing": 25,
+            "coverage": 0.6428571428571429
+          }
+        },
+        "missing_paths": [
+          "train/call/hagrid_3d1d969c-0716-49e6-a9d8-25c23751b6a7.png",
+          "train/call/hagrid_5efc4e4d-d7d9-49e5-a26f-e6985d59e1b7.png",
+          "train/call/hagrid_821a7614-0775-41b3-a431-481192f65bf9.png",
+          "train/call/hagrid_d0f599b7-ce04-4c74-a1d4-62095e78eb05.png",
+          "train/call/hagrid_eb4d24ee-361a-46fa-abd2-11ddd8e4756b.png",
+          "train/call/hagrid_ed884725-31b8-4ed2-a4b3-acdbd58e739d.png",
+          "train/call/hagrid_ff15c9c8-7c9e-4c07-979c-037a293f3fcc.png",
+          "train/fist/hagrid_10942072-8a00-4085-8a2a-4d138788afb4.png",
+          "train/fist/hagrid_1a22882d-cb42-4a36-8d2a-183426721dca.png",
+          "train/fist/hagrid_2aa7ae47-8d92-4c63-8e3f-a81132807a7e.png",
+          "train/fist/hagrid_2b8a131c-4c81-499c-b3e1-a1c9e1e3bf18.png",
+          "train/fist/hagrid_2bd3b348-38a3-4ac7-99b1-116b8855d951.png",
+          "train/fist/hagrid_51e524d9-b0ab-454d-a3a5-1cc057d1951c.png",
+          "train/fist/hagrid_5dbd3701-92b1-40b6-955d-c53a3c003561.png",
+          "train/fist/hagrid_8c3a8086-12de-4557-92b2-e8f494f16ca5.png",
+          "train/fist/hagrid_a3306df4-88ae-4520-8f85-0612c9ed91aa.png",
+          "train/fist/hagrid_ab6e20cc-9aad-469b-a8bd-dbe255a03875.png",
+          "train/fist/hagrid_b9449d48-c6c7-4306-a5b1-fe9ca354f438.png",
+          "train/fist/hagrid_d3397524-5014-4ddc-ba42-0675510ff0ae.png",
+          "train/fist/hagrid_d41f576f-c1c4-4762-ab50-e837c2682e56.png",
+          "train/fist/hagrid_dfd623f7-5881-4581-8558-67adf7545b85.png",
+          "train/fist/hagrid_ebf2ef36-7882-4948-b2d3-0d0d8d39e49e.png",
+          "train/fist/hagrid_f4bb6a7f-396b-490e-92c0-f2b77082d918.png",
+          "train/four/hagrid_4e97bedf-a587-4277-ade8-8881a67cc7e2.png",
+          "train/four/hagrid_647dd60a-0e4a-40b1-aaf3-e3e13e200c91.png",
+          "train/four/hagrid_6ceb3dfc-cb99-4b13-8f40-818d0feba9b9.png",
+          "train/four/hagrid_6fc07ec1-b3c4-4552-84a6-8eebb98ff480.png",
+          "train/four/hagrid_709d91cc-69f2-427f-b361-2042e8d63a40.png",
+          "train/four/hagrid_8a59b5b3-d681-4706-aec4-586f6f91e9b5.png",
+          "train/four/hagrid_8eaff55d-b90d-4090-8173-8478cc65edff.png",
+          "train/four/hagrid_9105e8ee-7dcc-4998-91ff-c24727935a9c.png",
+          "train/four/hagrid_967b52b8-3939-4202-8ac4-f31430aff9f6.png",
+          "train/four/hagrid_d0b19389-f25d-4170-8364-2d3b0d4df04d.png",
+          "train/four/hagrid_d6b3833a-2482-4f46-aa64-c794c164da49.png",
+          "train/grabbing/hagrid_15e4523e-c27e-437e-b556-1360c75fa334.png",
+          "train/grabbing/hagrid_6ee18d36-af29-4254-97c0-acf33c0e7a7f.png",
+          "train/grabbing/hagrid_7b80140b-e93f-4de2-bf20-4c350c082a28.png",
+          "train/grabbing/hagrid_85a2af26-b345-4d9c-83d3-b4d74ce7dc63.png",
+          "train/grabbing/hagrid_cb9f7f2a-68fe-40c1-9c54-07e8ad76ce3b.png",
+          "train/grabbing/hagrid_cbab0477-1a11-45cf-bf90-f274a9d66ae9.png",
+          "train/grabbing/hagrid_eb76e1b5-5009-4208-a8fb-787935db6d43.png",
+          "train/grabbing/hagrid_faeb833b-cd10-4580-915d-38781509a464.png",
+          "train/mute/hagrid_2468e908-2e5a-4b80-a558-fb7e142956fb.png",
+          "train/mute/hagrid_31236628-0e97-4c2a-8eeb-5eb2127c3562.png",
+          "train/mute/hagrid_379a8665-775a-4165-8ba8-a16c248f5248.png",
+          "train/mute/hagrid_3a0ca548-fa18-439b-8414-1b7ead093f2b.png",
+          "train/mute/hagrid_7d6d3e2e-b379-41ae-adef-8c487c7a42bd.png",
+          "train/mute/hagrid_82120e26-5618-455e-955e-abdc5e166ab5.png",
+          "train/mute/hagrid_844e438a-9023-4c6c-8216-531c540cc943.png",
+          "train/mute/hagrid_89557dd8-fee8-45dc-88ee-8aa3db00490d.png",
+          "train/mute/hagrid_b499429a-e6d5-40c6-9d8f-8d6c0d04ad68.png",
+          "train/mute/hagrid_e033a1c5-a001-4d2c-a5c3-b7a6118202c2.png",
+          "train/mute/hagrid_e279b064-77c4-452d-a05e-869eb76009c1.png",
+          "train/mute/hagrid_e994c610-2825-4ac7-99fb-41b1e97b1edc.png",
+          "train/mute/hagrid_f629e237-945b-4452-a7e5-a7b168f86635.png",
+          "train/ok/hagrid_45c4a19b-0665-4cc5-a694-d97fcb54a9fd.png",
+          "train/ok/hagrid_d254d6ec-cbe9-4096-94c4-fc458255528e.png",
+          "train/one/hagrid_93a1628d-8487-45cf-8e86-d51871a02a63.png",
+          "train/one/hagrid_ba778db8-608e-475e-a599-c3583da3e5c0.png",
+          "train/open_palm/hagrid_2b39d780-bf01-437d-abc6-e335007dbd60.png",
+          "train/open_palm/hagrid_4db95f61-20d3-46fe-8e71-4c1ec4bf2c04.png",
+          "train/open_palm/hagrid_ba831318-3c41-444d-85a4-4660df0951b2.png",
+          "train/open_palm/hagrid_c29ff3b1-0a69-4e04-bdea-a6dd11587271.png",
+          "train/open_palm/hagrid_f8a7755d-1050-4403-896d-4a5c26c196a3.png",
+          "train/peace/hagrid_1d877b87-586b-4cfa-a6b9-359c9fe5cf08.png",
+          "train/peace/hagrid_5bbaa629-aabf-43b8-80bb-39fd737fe3e6.png",
+          "train/peace/hagrid_a8f6badd-d081-44ff-8194-3a834196e7f4.png",
+          "train/peace/hagrid_b19e38a0-041c-455a-9e15-4ed39e60211b.png",
+          "train/peace/hagrid_b9b9dec2-1e33-466d-aacf-98e484f66d5c.png",
+          "train/peace/hagrid_e5b571e0-37f7-4a61-8cf2-37d033d8c4ad.png",
+          "train/point/hagrid_14476e59-ec24-4eba-817b-5e3aa09d8ea2.png",
+          "train/point/hagrid_1493348a-100e-441f-9019-4a12768a67cb.png",
+          "train/point/hagrid_15192b7d-e088-482d-b2a3-cd22ba8340e0.png",
+          "train/point/hagrid_2f5d6862-9482-45fa-b862-c1361c79ecd0.png",
+          "train/point/hagrid_34e818f4-e8c3-452f-9437-f7b9d114598d.png",
+          "train/point/hagrid_3d450089-e34d-427c-a73e-a478155c2654.png",
+          "train/point/hagrid_3db716d4-4067-497a-a033-4778aa51d875.png",
+          "train/point/hagrid_44a18d6a-4468-4ef5-a095-8b710f7eb259.png",
+          "train/point/hagrid_44e7cfcb-2874-492d-8155-eedeb75fd5f1.png",
+          "train/point/hagrid_6ce9845c-4590-4132-ad9e-291c9064ce44.png",
+          "train/point/hagrid_6d093a3b-0798-4ab3-9766-10e37bcba943.png",
+          "train/point/hagrid_7b6413e2-c1c8-4cbc-be5c-2789a79c5ce8.png",
+          "train/point/hagrid_7d0e4f67-d204-4a6f-bcd0-31b710a71bac.png",
+          "train/point/hagrid_8e1630af-2042-4300-a2be-6721371287bd.png",
+          "train/point/hagrid_921db845-7c11-4f94-a7db-d28728c4be43.png",
+          "train/point/hagrid_9e1964b0-c3ac-485d-a3c5-7e5c1d810598.png",
+          "train/point/hagrid_a1f03a16-66c6-4a39-bf3b-b37444b37e6e.png",
+          "train/point/hagrid_b2b310b6-e9ad-4c40-8764-7d0bcdd7c25a.png",
+          "train/point/hagrid_beb52e25-6ad9-40fb-b47f-54733d31c8e0.png",
+          "train/point/hagrid_bf15ab48-4ad6-4008-a6d1-b17685618fed.png",
+          "train/point/hagrid_c3986d12-4657-4337-971c-7750749e2e9a.png",
+          "train/point/hagrid_dc44cd6c-1ae4-47a5-ae1c-3e0ceead8a0f.png",
+          "train/point/hagrid_e564501b-8994-4a03-9cc2-3364f96b4985.png",
+          "train/point/hagrid_f30060c6-c24f-4ac7-bdbe-e2b381fcbda0.png",
+          "train/point/hagrid_f7f57f7f-a374-434f-8ebd-f6ca0e2479d2.png",
+          "train/rock/hagrid_b7ce8a37-52af-40cb-bd21-333aeca428ca.png",
+          "train/rock/hagrid_d439b166-4645-41d4-8801-2847bd1c7aff.png",
+          "train/rock/hagrid_e98bf9cf-dd0c-4cee-806e-a0541940c8d5.png",
+          "train/three/hagrid_67cdf496-dc94-4661-883f-742e6febbaac.png",
+          "train/three/hagrid_9d271460-0ead-48d7-872f-5182b344fc19.png",
+          "train/three/hagrid_b81607ab-35bf-4d69-9ad1-a06a3db9667c.png",
+          "train/three/hagrid_c993b878-13dd-4b1c-9134-70172dd8ce80.png",
+          "train/three/hagrid_d2bae953-a6e4-435c-91bf-ece5f1f2fedc.png",
+          "train/thumbs_down/hagrid_21bfab87-a515-4daf-bd23-5ce742e302ee.png",
+          "train/thumbs_down/hagrid_29e0f482-fd20-404e-8c2e-1bcc001e5cf3.png",
+          "train/thumbs_down/hagrid_43c05fc8-7303-47bd-aed1-7f9c281d6088.png",
+          "train/thumbs_down/hagrid_4e3a4f40-3ef4-4021-b997-b8eb4defe3a2.png",
+          "train/thumbs_down/hagrid_737ede3b-8e96-4199-be41-a7b62a7d004c.png",
+          "train/thumbs_down/hagrid_76111201-a945-417f-95fc-d99bf577d652.png",
+          "train/thumbs_down/hagrid_a7a50ab8-bd16-4dc7-a8b2-e8d8d21c57b9.png",
+          "train/thumbs_down/hagrid_ab05d05b-bd8c-4a80-83c5-6abea1323093.png",
+          "train/thumbs_down/hagrid_cec022db-8ba8-4092-89d6-9cfa6add8332.png",
+          "train/thumbs_down/hagrid_f4942a2e-0b57-4e04-b69b-fc292f11df0c.png",
+          "train/thumbs_up/hagrid_19bafc57-de83-4e79-9876-410844bbeb4d.png",
+          "train/thumbs_up/hagrid_1ba949cc-88c5-4cf5-aec7-b8c8e0b4f4ff.png",
+          "train/thumbs_up/hagrid_8569aa73-963e-47cc-a4cf-de713767ab7d.png",
+          "train/thumbs_up/hagrid_90720b10-c183-4d27-88b9-7d0711e582dd.png",
+          "train/thumbs_up/hagrid_aa32a9aa-b1d0-4f7c-ba2d-ee43f47835f3.png",
+          "train/thumbs_up/hagrid_bb42473a-e90c-4bfa-a64c-3df2e2bb502a.png",
+          "train/two_up/hagrid_087ea0f5-d8a3-48f6-9504-bf03a4052b01.png",
+          "train/two_up/hagrid_6aaadf1b-b57b-4c57-b59a-593f17508b5e.png",
+          "train/two_up/hagrid_a49f5a13-17f9-40fd-8012-ebebbf8a0539.png",
+          "train/two_up/hagrid_b1bebd1e-b4a7-40fe-ae8d-ef5aeee58011.png",
+          "train/two_up/hagrid_f649fc1e-6c83-46c2-92bd-ed59e2d28e8c.png"
+        ]
+      },
+      "val": {
+        "total": 225,
+        "detected": 208,
+        "missing": 17,
+        "coverage": 0.9244444444444444,
+        "total_images": 225,
+        "detected_images": 208,
+        "missing_images": 17,
+        "detection_rate": 0.9244444444444444,
+        "by_class": {
+          "thumbs_up": {
+            "total": 15,
+            "detected": 14,
+            "missing": 1,
+            "coverage": 0.9333333333333333
+          },
+          "thumbs_down": {
+            "total": 15,
+            "detected": 14,
+            "missing": 1,
+            "coverage": 0.9333333333333333
+          },
+          "peace": {
+            "total": 15,
+            "detected": 14,
+            "missing": 1,
+            "coverage": 0.9333333333333333
+          },
+          "ok": {
+            "total": 15,
+            "detected": 14,
+            "missing": 1,
+            "coverage": 0.9333333333333333
+          },
+          "open_palm": {
+            "total": 15,
+            "detected": 12,
+            "missing": 3,
+            "coverage": 0.8
+          },
+          "fist": {
+            "total": 15,
+            "detected": 15,
+            "missing": 0,
+            "coverage": 1.0
+          },
+          "call": {
+            "total": 15,
+            "detected": 14,
+            "missing": 1,
+            "coverage": 0.9333333333333333
+          },
+          "four": {
+            "total": 15,
+            "detected": 15,
+            "missing": 0,
+            "coverage": 1.0
+          },
+          "mute": {
+            "total": 15,
+            "detected": 14,
+            "missing": 1,
+            "coverage": 0.9333333333333333
+          },
+          "one": {
+            "total": 15,
+            "detected": 14,
+            "missing": 1,
+            "coverage": 0.9333333333333333
+          },
+          "rock": {
+            "total": 15,
+            "detected": 15,
+            "missing": 0,
+            "coverage": 1.0
+          },
+          "three": {
+            "total": 15,
+            "detected": 15,
+            "missing": 0,
+            "coverage": 1.0
+          },
+          "two_up": {
+            "total": 15,
+            "detected": 15,
+            "missing": 0,
+            "coverage": 1.0
+          },
+          "grabbing": {
+            "total": 15,
+            "detected": 13,
+            "missing": 2,
+            "coverage": 0.8666666666666667
+          },
+          "point": {
+            "total": 15,
+            "detected": 10,
+            "missing": 5,
+            "coverage": 0.6666666666666666
+          }
+        },
+        "classes": {
+          "thumbs_up": {
+            "total": 15,
+            "detected": 14,
+            "missing": 1,
+            "coverage": 0.9333333333333333
+          },
+          "thumbs_down": {
+            "total": 15,
+            "detected": 14,
+            "missing": 1,
+            "coverage": 0.9333333333333333
+          },
+          "peace": {
+            "total": 15,
+            "detected": 14,
+            "missing": 1,
+            "coverage": 0.9333333333333333
+          },
+          "ok": {
+            "total": 15,
+            "detected": 14,
+            "missing": 1,
+            "coverage": 0.9333333333333333
+          },
+          "open_palm": {
+            "total": 15,
+            "detected": 12,
+            "missing": 3,
+            "coverage": 0.8
+          },
+          "fist": {
+            "total": 15,
+            "detected": 15,
+            "missing": 0,
+            "coverage": 1.0
+          },
+          "call": {
+            "total": 15,
+            "detected": 14,
+            "missing": 1,
+            "coverage": 0.9333333333333333
+          },
+          "four": {
+            "total": 15,
+            "detected": 15,
+            "missing": 0,
+            "coverage": 1.0
+          },
+          "mute": {
+            "total": 15,
+            "detected": 14,
+            "missing": 1,
+            "coverage": 0.9333333333333333
+          },
+          "one": {
+            "total": 15,
+            "detected": 14,
+            "missing": 1,
+            "coverage": 0.9333333333333333
+          },
+          "rock": {
+            "total": 15,
+            "detected": 15,
+            "missing": 0,
+            "coverage": 1.0
+          },
+          "three": {
+            "total": 15,
+            "detected": 15,
+            "missing": 0,
+            "coverage": 1.0
+          },
+          "two_up": {
+            "total": 15,
+            "detected": 15,
+            "missing": 0,
+            "coverage": 1.0
+          },
+          "grabbing": {
+            "total": 15,
+            "detected": 13,
+            "missing": 2,
+            "coverage": 0.8666666666666667
+          },
+          "point": {
+            "total": 15,
+            "detected": 10,
+            "missing": 5,
+            "coverage": 0.6666666666666666
+          }
+        },
+        "missing_paths": [
+          "val/call/hagrid_613030c4-bfdf-4fa8-a34f-9c5f3f08cf90.png",
+          "val/grabbing/hagrid_2d9f9434-fe96-4fa4-8096-6b74212b4026.png",
+          "val/grabbing/hagrid_4b17d3d8-6119-4d3a-830e-4b4f87861c11.png",
+          "val/mute/hagrid_9aa38483-a753-4618-95c8-fb7e15db633b.png",
+          "val/ok/hagrid_59bdf109-393b-475d-bfda-adacc67a9bf4.png",
+          "val/one/hagrid_5af07834-849f-48af-a492-6cd0267e84b2.png",
+          "val/open_palm/hagrid_08545d4c-aa61-42fa-94c4-0782434b338d.png",
+          "val/open_palm/hagrid_7ad6f586-485d-4cdf-9855-030153a0b091.png",
+          "val/open_palm/hagrid_fc445bcf-ff1d-43f7-953f-25c0d991ed46.png",
+          "val/peace/hagrid_44dc7adf-c9da-44ea-88a2-4418d101b659.png",
+          "val/point/hagrid_1311f9eb-95d7-433f-b003-285addbe26a5.png",
+          "val/point/hagrid_1583f18d-39b6-43c5-a9e0-6b5ce65c1ea0.png",
+          "val/point/hagrid_5bb1e0bc-609e-496b-ae2e-47a022369789.png",
+          "val/point/hagrid_70c6cd97-cde2-4aed-b4c9-beebaf0b4b36.png",
+          "val/point/hagrid_fbbed8e8-706b-469d-b82d-c87544e93bda.png",
+          "val/thumbs_down/hagrid_18ddfad1-b4a5-424d-b75d-2a2d9fbe2d81.png",
+          "val/thumbs_up/hagrid_45c4c874-5a6e-4f52-bf2c-f9eed0355ec4.png"
+        ]
+      },
+      "test": {
+        "total": 225,
+        "detected": 212,
+        "missing": 13,
+        "coverage": 0.9422222222222222,
+        "total_images": 225,
+        "detected_images": 212,
+        "missing_images": 13,
+        "detection_rate": 0.9422222222222222,
+        "by_class": {
+          "thumbs_up": {
+            "total": 15,
+            "detected": 15,
+            "missing": 0,
+            "coverage": 1.0
+          },
+          "thumbs_down": {
+            "total": 15,
+            "detected": 14,
+            "missing": 1,
+            "coverage": 0.9333333333333333
+          },
+          "peace": {
+            "total": 15,
+            "detected": 15,
+            "missing": 0,
+            "coverage": 1.0
+          },
+          "ok": {
+            "total": 15,
+            "detected": 15,
+            "missing": 0,
+            "coverage": 1.0
+          },
+          "open_palm": {
+            "total": 15,
+            "detected": 15,
+            "missing": 0,
+            "coverage": 1.0
+          },
+          "fist": {
+            "total": 15,
+            "detected": 12,
+            "missing": 3,
+            "coverage": 0.8
+          },
+          "call": {
+            "total": 15,
+            "detected": 15,
+            "missing": 0,
+            "coverage": 1.0
+          },
+          "four": {
+            "total": 15,
+            "detected": 14,
+            "missing": 1,
+            "coverage": 0.9333333333333333
+          },
+          "mute": {
+            "total": 15,
+            "detected": 13,
+            "missing": 2,
+            "coverage": 0.8666666666666667
+          },
+          "one": {
+            "total": 15,
+            "detected": 14,
+            "missing": 1,
+            "coverage": 0.9333333333333333
+          },
+          "rock": {
+            "total": 15,
+            "detected": 14,
+            "missing": 1,
+            "coverage": 0.9333333333333333
+          },
+          "three": {
+            "total": 15,
+            "detected": 15,
+            "missing": 0,
+            "coverage": 1.0
+          },
+          "two_up": {
+            "total": 15,
+            "detected": 15,
+            "missing": 0,
+            "coverage": 1.0
+          },
+          "grabbing": {
+            "total": 15,
+            "detected": 13,
+            "missing": 2,
+            "coverage": 0.8666666666666667
+          },
+          "point": {
+            "total": 15,
+            "detected": 13,
+            "missing": 2,
+            "coverage": 0.8666666666666667
+          }
+        },
+        "classes": {
+          "thumbs_up": {
+            "total": 15,
+            "detected": 15,
+            "missing": 0,
+            "coverage": 1.0
+          },
+          "thumbs_down": {
+            "total": 15,
+            "detected": 14,
+            "missing": 1,
+            "coverage": 0.9333333333333333
+          },
+          "peace": {
+            "total": 15,
+            "detected": 15,
+            "missing": 0,
+            "coverage": 1.0
+          },
+          "ok": {
+            "total": 15,
+            "detected": 15,
+            "missing": 0,
+            "coverage": 1.0
+          },
+          "open_palm": {
+            "total": 15,
+            "detected": 15,
+            "missing": 0,
+            "coverage": 1.0
+          },
+          "fist": {
+            "total": 15,
+            "detected": 12,
+            "missing": 3,
+            "coverage": 0.8
+          },
+          "call": {
+            "total": 15,
+            "detected": 15,
+            "missing": 0,
+            "coverage": 1.0
+          },
+          "four": {
+            "total": 15,
+            "detected": 14,
+            "missing": 1,
+            "coverage": 0.9333333333333333
+          },
+          "mute": {
+            "total": 15,
+            "detected": 13,
+            "missing": 2,
+            "coverage": 0.8666666666666667
+          },
+          "one": {
+            "total": 15,
+            "detected": 14,
+            "missing": 1,
+            "coverage": 0.9333333333333333
+          },
+          "rock": {
+            "total": 15,
+            "detected": 14,
+            "missing": 1,
+            "coverage": 0.9333333333333333
+          },
+          "three": {
+            "total": 15,
+            "detected": 15,
+            "missing": 0,
+            "coverage": 1.0
+          },
+          "two_up": {
+            "total": 15,
+            "detected": 15,
+            "missing": 0,
+            "coverage": 1.0
+          },
+          "grabbing": {
+            "total": 15,
+            "detected": 13,
+            "missing": 2,
+            "coverage": 0.8666666666666667
+          },
+          "point": {
+            "total": 15,
+            "detected": 13,
+            "missing": 2,
+            "coverage": 0.8666666666666667
+          }
+        },
+        "missing_paths": [
+          "test/fist/hagrid_32e4622f-c114-426f-aaf9-f974ac96b6dd.png",
+          "test/fist/hagrid_7211e6b6-d995-4d24-a153-1e3e9705eeb2.png",
+          "test/fist/hagrid_9b39cd44-2221-4ad8-a546-f866b08708a5.png",
+          "test/four/hagrid_778551db-d37b-43d4-a315-a8289ab24c19.png",
+          "test/grabbing/hagrid_71b6e810-8016-40bb-96b1-8daf37303fe3.png",
+          "test/grabbing/hagrid_926e52b2-9e5b-4af2-8620-f9d64b710746.png",
+          "test/mute/hagrid_5a2117b2-8868-41f8-92a7-6f1af9cfd9d2.png",
+          "test/mute/hagrid_7f7b68b4-5c7a-4791-85b2-8b52b9fd976f.png",
+          "test/one/hagrid_01863656-85a2-4fdf-acd5-f404cc058fe9.png",
+          "test/point/hagrid_52e7156c-7f38-4070-8dbc-0eede749f7ce.png",
+          "test/point/hagrid_71698be5-62d7-4ae9-816f-cde9843ba21a.png",
+          "test/rock/hagrid_3b8d0064-0ca0-4a7b-b267-4ef04e0d73af.png",
+          "test/thumbs_down/hagrid_bab19360-9bb7-4e35-bd2a-321d4aaf57b7.png"
+        ]
+      }
+    },
+    "classes": {
+      "thumbs_up": {
+        "total": 100,
+        "detected": 93,
+        "missing": 7,
+        "coverage": 0.93
+      },
+      "thumbs_down": {
+        "total": 100,
+        "detected": 88,
+        "missing": 12,
+        "coverage": 0.88
+      },
+      "peace": {
+        "total": 100,
+        "detected": 93,
+        "missing": 7,
+        "coverage": 0.93
+      },
+      "ok": {
+        "total": 100,
+        "detected": 97,
+        "missing": 3,
+        "coverage": 0.97
+      },
+      "open_palm": {
+        "total": 100,
+        "detected": 92,
+        "missing": 8,
+        "coverage": 0.92
+      },
+      "fist": {
+        "total": 100,
+        "detected": 81,
+        "missing": 19,
+        "coverage": 0.81
+      },
+      "call": {
+        "total": 100,
+        "detected": 92,
+        "missing": 8,
+        "coverage": 0.92
+      },
+      "four": {
+        "total": 100,
+        "detected": 88,
+        "missing": 12,
+        "coverage": 0.88
+      },
+      "mute": {
+        "total": 100,
+        "detected": 84,
+        "missing": 16,
+        "coverage": 0.84
+      },
+      "one": {
+        "total": 100,
+        "detected": 96,
+        "missing": 4,
+        "coverage": 0.96
+      },
+      "rock": {
+        "total": 100,
+        "detected": 96,
+        "missing": 4,
+        "coverage": 0.96
+      },
+      "three": {
+        "total": 100,
+        "detected": 95,
+        "missing": 5,
+        "coverage": 0.95
+      },
+      "two_up": {
+        "total": 100,
+        "detected": 95,
+        "missing": 5,
+        "coverage": 0.95
+      },
+      "grabbing": {
+        "total": 100,
+        "detected": 88,
+        "missing": 12,
+        "coverage": 0.88
+      },
+      "point": {
+        "total": 100,
+        "detected": 68,
+        "missing": 32,
+        "coverage": 0.68
+      }
+    }
+  },
+  "visual_head_trainable": false,
+  "visual_modality_dropout": 0.7,
+  "landmark_cache": {
+    "cache_path": "/Users/artyom/Projects/DeepLearning/data/processed15/landmarks_cache.json",
+    "cache_sha256": "4f6a013d162128a1738282b316be37d81dd49a034facc55e6b3939f94e587e0c",
+    "detector_sha256": "fbc2a30080c3c557093b5ddfc334698132eb341044ccee322ccf8bcf3607cde1",
+    "dataset_manifest_sha256": "82a88309bc60f425f09f785af7ad8de28d6aba17deba52b86dbdfa8980684b12"
+  },
+  "landmark_coverage": {
+    "train": {
+      "total": 1050,
+      "detected": 926,
+      "missing": 124,
+      "coverage": 0.8819047619047619
+    },
+    "val": {
+      "total": 225,
+      "detected": 208,
+      "missing": 17,
+      "coverage": 0.9244444444444444
+    },
+    "test": {
+      "total": 225,
+      "detected": 212,
+      "missing": 13,
+      "coverage": 0.9422222222222222
+    }
+  }
+}

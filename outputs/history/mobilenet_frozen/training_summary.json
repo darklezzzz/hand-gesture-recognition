@@ -1,0 +1,13 @@
+{
+  "best_epoch": 12,
+  "best_val_loss": 0.271300166859119,
+  "best_val_accuracy": 0.9,
+  "epochs_completed": 17,
+  "stopped_early": true,
+  "seconds": 69.22612154201488,
+  "parameters": 1524006,
+  "checkpoint": "/Users/artyom/Projects/DeepLearning/models/mobilenet_frozen/best.pt",
+  "trainable_parameters_at_best": 596998,
+  "output": "/Users/artyom/Projects/DeepLearning/outputs/mobilenet_frozen",
+  "test_evaluated": false
+}

@@ -1,0 +1,69 @@
+{
+  "status": "UNKNOWN",
+  "label": "UNKNOWN",
+  "box": [
+    26,
+    18,
+    234,
+    226
+  ],
+  "classes": [
+    "thumbs_up",
+    "thumbs_down",
+    "peace",
+    "ok",
+    "open_palm",
+    "fist",
+    "call",
+    "four",
+    "mute",
+    "one",
+    "rock",
+    "three",
+    "two_up",
+    "grabbing",
+    "point"
+  ],
+  "predicted_class": "thumbs_up",
+  "confidence": 0.6564776301383972,
+  "probabilities": {
+    "thumbs_up": 0.6564776301383972,
+    "thumbs_down": 8.857047760102432e-06,
+    "peace": 4.402317699714331e-06,
+    "ok": 8.130570883224664e-09,
+    "open_palm": 1.627381891466939e-07,
+    "fist": 7.120427511497773e-12,
+    "call": 0.3429279625415802,
+    "four": 7.035026783341891e-09,
+    "mute": 2.6907326173386537e-05,
+    "one": 1.6689922631485388e-05,
+    "rock": 3.6966360994483694e-07,
+    "three": 9.00139582427073e-07,
+    "two_up": 4.077905941812787e-06,
+    "grabbing": 2.882969738493557e-06,
+    "point": 0.0005290939589031041
+  },
+  "confidence_threshold": 0.7,
+  "checkpoint_epoch": 15,
+  "processing_ms": 862.5792500097305,
+  "source": "/Users/artyom/Projects/DeepLearning/data/processed15/test/call/hagrid_190509ae-0bfd-4905-810d-ce83221a25b3.png",
+  "mirror": false,
+  "checkpoint": "/Users/artyom/Projects/DeepLearning/models/mobilenet_15/best.pt",
+  "checkpoint_sha256": "7075bc0e7422a7b4ae008949bbaae92d2ed06805ed2719f93cbe7303246f6ff3",
+  "architecture": "MobileNetV3Small",
+  "preprocessing": {
+    "image_size": 224,
+    "mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "std": [
+      0.229,
+      0.224,
+      0.225
+    ]
+  },
+  "detector_device": "GPU/Metal",
+  "device": "mps"
+}

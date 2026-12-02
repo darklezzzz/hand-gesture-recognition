@@ -1,0 +1,71 @@
+{
+  "accuracy": 0.96,
+  "correct": 216,
+  "count": 225,
+  "macro": {
+    "precision": 0.9627777777777778,
+    "recall": 0.9600000000000001,
+    "f1": 0.9593052800616759
+  },
+  "weighted": {
+    "precision": 0.9627777777777777,
+    "recall": 0.96,
+    "f1": 0.959305280061676
+  },
+  "loss": 0.16743843138217016,
+  "split": "test",
+  "device": "mps",
+  "checkpoint": "/Users/artyom/Projects/DeepLearning/models/mobilenet_landmark_fusion_15/best.pt",
+  "checkpoint_epoch": 13,
+  "checkpoint_sha256": "61125d30822b54d1dd5b657d4a4b20f4429c0789f392b9a364f1b5c888957898",
+  "selection": "minimum validation loss",
+  "classes": [
+    "thumbs_up",
+    "thumbs_down",
+    "peace",
+    "ok",
+    "open_palm",
+    "fist",
+    "call",
+    "four",
+    "mute",
+    "one",
+    "rock",
+    "three",
+    "two_up",
+    "grabbing",
+    "point"
+  ],
+  "checkpoint_val_metrics": {
+    "loss": 0.1541059625646772,
+    "accuracy": 0.9555555555555556,
+    "correct": 215,
+    "count": 225
+  },
+  "architecture": "MobileNetLandmarkFusion",
+  "preprocessing": {
+    "image_size": 224,
+    "mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "std": [
+      0.229,
+      0.224,
+      0.225
+    ]
+  },
+  "dataset_root": "/Users/artyom/Projects/DeepLearning/data/processed15",
+  "dataset_manifest_sha256": "82a88309bc60f425f09f785af7ad8de28d6aba17deba52b86dbdfa8980684b12",
+  "same_dataset_as_training": true,
+  "landmarks_used_in_evaluation": true,
+  "landmark_coverage": {
+    "total": 225,
+    "detected": 212,
+    "missing": 13,
+    "coverage": 0.9422222222222222
+  },
+  "landmark_cache_sha256": "4f6a013d162128a1738282b316be37d81dd49a034facc55e6b3939f94e587e0c",
+  "same_landmark_cache_as_training": true
+}

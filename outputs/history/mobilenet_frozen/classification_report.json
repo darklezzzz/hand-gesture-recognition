@@ -1,0 +1,205 @@
+{
+  "classes": [
+    "thumbs_up",
+    "thumbs_down",
+    "peace",
+    "ok",
+    "open_palm",
+    "fist"
+  ],
+  "count": 270,
+  "correct": 255,
+  "accuracy": 0.9444444444444444,
+  "per_class": [
+    {
+      "class": "thumbs_up",
+      "precision": 0.8958333333333334,
+      "recall": 0.9555555555555556,
+      "f1": 0.9247311827956989,
+      "support": 45,
+      "predicted_count": 48,
+      "true_positive": 43,
+      "false_positive": 5,
+      "false_negative": 2
+    },
+    {
+      "class": "thumbs_down",
+      "precision": 0.9555555555555556,
+      "recall": 0.9555555555555556,
+      "f1": 0.9555555555555556,
+      "support": 45,
+      "predicted_count": 45,
+      "true_positive": 43,
+      "false_positive": 2,
+      "false_negative": 2
+    },
+    {
+      "class": "peace",
+      "precision": 0.9736842105263158,
+      "recall": 0.8222222222222222,
+      "f1": 0.891566265060241,
+      "support": 45,
+      "predicted_count": 38,
+      "true_positive": 37,
+      "false_positive": 1,
+      "false_negative": 8
+    },
+    {
+      "class": "ok",
+      "precision": 0.9148936170212766,
+      "recall": 0.9555555555555556,
+      "f1": 0.9347826086956522,
+      "support": 45,
+      "predicted_count": 47,
+      "true_positive": 43,
+      "false_positive": 4,
+      "false_negative": 2
+    },
+    {
+      "class": "open_palm",
+      "precision": 0.9375,
+      "recall": 1.0,
+      "f1": 0.967741935483871,
+      "support": 45,
+      "predicted_count": 48,
+      "true_positive": 45,
+      "false_positive": 3,
+      "false_negative": 0
+    },
+    {
+      "class": "fist",
+      "precision": 1.0,
+      "recall": 0.9777777777777777,
+      "f1": 0.9887640449438202,
+      "support": 45,
+      "predicted_count": 44,
+      "true_positive": 44,
+      "false_positive": 0,
+      "false_negative": 1
+    }
+  ],
+  "macro": {
+    "precision": 0.9462444527394135,
+    "recall": 0.9444444444444445,
+    "f1": 0.9438569320891398
+  },
+  "weighted": {
+    "precision": 0.9462444527394136,
+    "recall": 0.9444444444444444,
+    "f1": 0.9438569320891398
+  },
+  "confusion_matrix": [
+    [
+      43,
+      0,
+      0,
+      2,
+      0,
+      0
+    ],
+    [
+      2,
+      43,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      2,
+      1,
+      37,
+      2,
+      3,
+      0
+    ],
+    [
+      1,
+      0,
+      1,
+      43,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      45,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      0,
+      0,
+      44
+    ]
+  ],
+  "confusion_matrix_normalized_true": [
+    [
+      0.9555555555555556,
+      0.0,
+      0.0,
+      0.044444444444444446,
+      0.0,
+      0.0
+    ],
+    [
+      0.044444444444444446,
+      0.9555555555555556,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.044444444444444446,
+      0.022222222222222223,
+      0.8222222222222222,
+      0.044444444444444446,
+      0.06666666666666667,
+      0.0
+    ],
+    [
+      0.022222222222222223,
+      0.0,
+      0.022222222222222223,
+      0.9555555555555556,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.022222222222222223,
+      0.0,
+      0.0,
+      0.0,
+      0.9777777777777777
+    ]
+  ],
+  "matrix_axes": {
+    "rows": "true_class",
+    "columns": "predicted_class"
+  },
+  "zero_division": 0,
+  "macro_policy": "unweighted mean over every configured class, including absent classes",
+  "provenance": {
+    "checkpoint": "/Users/artyom/Projects/DeepLearning/models/mobilenet_frozen/best.pt",
+    "checkpoint_sha256": "ff30650e8f77ff62315eaf57c766b614bb24fda4ffc836df5f032e62dee0dab2",
+    "checkpoint_epoch": 12,
+    "dataset_manifest_sha256": "781431321f3f870e223010b3f05d2510e3bb2b189fb8779ccf947cd889d06b66",
+    "device": "mps",
+    "split": "test"
+  }
+}

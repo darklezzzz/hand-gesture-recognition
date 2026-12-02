@@ -1,0 +1,13 @@
+{
+  "source_run": "w8_fusion_ctrl_p07_s123",
+  "source_checkpoint": "models/w8_fusion_ctrl_p07_s123/best.pt",
+  "git_commit": "c050ca7",
+  "git_dirty": false,
+  "sha256": "1cebebf23cc871adfaba57c2ab9e3e73b2c4f87f58e9dba6d433fa347bd31f2c",
+  "val_loss": 0.12049921830418397,
+  "val_accuracy": 0.9733333333333334,
+  "test_accuracy": 0.9644444444444444,
+  "test_correct": 217,
+  "test_count": 225,
+  "test_macro_f1": 0.9642297438070517
+}

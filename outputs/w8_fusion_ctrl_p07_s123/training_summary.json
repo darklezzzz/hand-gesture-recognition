@@ -1,0 +1,13 @@
+{
+  "best_epoch": 19,
+  "best_val_loss": 0.12049921830418397,
+  "best_val_accuracy": 0.9733333333333334,
+  "epochs_completed": 20,
+  "stopped_early": false,
+  "seconds": 73.737319457985,
+  "parameters": 1541231,
+  "checkpoint": "/Users/artyom/Projects/DeepLearning/models/w8_fusion_ctrl_p07_s123/best.pt",
+  "trainable_parameters_at_best": 23375,
+  "output": "/Users/artyom/Projects/DeepLearning/outputs/w8_fusion_ctrl_p07_s123",
+  "test_evaluated": false
+}

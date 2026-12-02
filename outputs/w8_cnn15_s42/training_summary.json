@@ -1,0 +1,13 @@
+{
+  "best_epoch": 20,
+  "best_val_loss": 1.0519668134053548,
+  "best_val_accuracy": 0.6266666666666667,
+  "epochs_completed": 20,
+  "stopped_early": false,
+  "seconds": 50.218256832973566,
+  "parameters": 156831,
+  "checkpoint": "/Users/artyom/Projects/DeepLearning/models/w8_cnn15_s42/best.pt",
+  "trainable_parameters_at_best": 156831,
+  "output": "/Users/artyom/Projects/DeepLearning/outputs/w8_cnn15_s42",
+  "test_evaluated": false
+}

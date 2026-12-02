@@ -1,0 +1,12 @@
+{
+  "best_epoch": 20,
+  "best_val_loss": 0.27394174469841853,
+  "best_val_accuracy": 0.8925925925925926,
+  "epochs_completed": 20,
+  "stopped_early": false,
+  "seconds": 65.6484575420036,
+  "parameters": 155670,
+  "checkpoint": "/Users/artyom/Projects/DeepLearning/models/augmented/best.pt",
+  "output": "/Users/artyom/Projects/DeepLearning/outputs/augmented",
+  "test_evaluated": false
+}

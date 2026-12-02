@@ -1,0 +1,28 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Downloaded datasets and derived binary artifacts (metadata stays reviewable).
+data/sources/
+data/raw/**/*.png
+data/raw/**/*.jpg
+data/processed/**/*.png
+data/processed/**/*.jpg
+data/raw15/
+data/processed15/**/*.png
+outputs/*.png
+outputs/**/*.png
+outputs/week8/bench_frames/
+!outputs/week8/gestures15_examples.png
+models/**/*.pt
+models/pretrained/
+models/mediapipe/
+.DS_Store
+*.zip

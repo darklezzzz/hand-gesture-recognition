@@ -1,0 +1,8 @@
+true_class,predicted_class,count
+four,three,3
+thumbs_up,call,1
+fist,point,1
+call,thumbs_up,1
+four,mute,1
+grabbing,peace,1
+point,fist,1

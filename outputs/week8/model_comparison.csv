@@ -1,0 +1,7 @@
+key,label,architecture,parameters,epoch,val_loss,val_accuracy,test_loss,accuracy,correct,count,errors,macro_precision,macro_recall,macro_f1,use_landmarks
+cnn15_20ep,GestureCNN (20 ep),GestureCNN,156831,20,1.051967,0.626667,1.076103,0.64,144,225,81,0.651083,0.64,0.627923,False
+cnn15_aug_long,"GestureCNN (80 ep, aug)",GestureCNN,156831,77,0.647841,0.764444,0.597164,0.773333,174,225,51,0.783103,0.773333,0.773389,False
+mobilenet_15,MobileNetV3Small (image-only),MobileNetV3Small,1533231,15,0.341832,0.875556,0.359986,0.893333,201,225,24,0.904759,0.893333,0.89479,False
+fusion_v1,Fusion v1 (код до исправлений),MobileNetLandmarkFusion,1541231,13,0.154106,0.955556,0.167438,0.96,216,225,9,0.962778,0.96,0.959305,True
+fusion_final,Fusion v2 (fusion_final),MobileNetLandmarkFusion,1541231,19,0.120499,0.973333,0.164216,0.964444,217,225,8,0.965427,0.964444,0.96423,True
+fusion_final_ablation,Fusion v2 (--without-landmarks),MobileNetLandmarkFusion,1541231,19,,,0.480878,0.853333,192,225,33,0.872204,0.853333,0.854266,False

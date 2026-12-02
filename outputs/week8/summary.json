@@ -1,0 +1,300 @@
+{
+  "dataset": "data/processed15 (1050 train / 225 val / 225 test, 15 classes)",
+  "model_comparison_15class": [
+    {
+      "key": "cnn15_20ep",
+      "label": "GestureCNN (20 ep)",
+      "architecture": "GestureCNN",
+      "parameters": 156831,
+      "epoch": 20,
+      "val_loss": 1.051967,
+      "val_accuracy": 0.626667,
+      "test_loss": 1.076103,
+      "accuracy": 0.64,
+      "correct": 144,
+      "count": 225,
+      "errors": 81,
+      "macro_precision": 0.651083,
+      "macro_recall": 0.64,
+      "macro_f1": 0.627923,
+      "use_landmarks": false
+    },
+    {
+      "key": "cnn15_aug_long",
+      "label": "GestureCNN (80 ep, aug)",
+      "architecture": "GestureCNN",
+      "parameters": 156831,
+      "epoch": 77,
+      "val_loss": 0.647841,
+      "val_accuracy": 0.764444,
+      "test_loss": 0.597164,
+      "accuracy": 0.773333,
+      "correct": 174,
+      "count": 225,
+      "errors": 51,
+      "macro_precision": 0.783103,
+      "macro_recall": 0.773333,
+      "macro_f1": 0.773389,
+      "use_landmarks": false
+    },
+    {
+      "key": "mobilenet_15",
+      "label": "MobileNetV3Small (image-only)",
+      "architecture": "MobileNetV3Small",
+      "parameters": 1533231,
+      "epoch": 15,
+      "val_loss": 0.341832,
+      "val_accuracy": 0.875556,
+      "test_loss": 0.359986,
+      "accuracy": 0.893333,
+      "correct": 201,
+      "count": 225,
+      "errors": 24,
+      "macro_precision": 0.904759,
+      "macro_recall": 0.893333,
+      "macro_f1": 0.89479,
+      "use_landmarks": false
+    },
+    {
+      "key": "fusion_v1",
+      "label": "Fusion v1 (код до исправлений)",
+      "architecture": "MobileNetLandmarkFusion",
+      "parameters": 1541231,
+      "epoch": 13,
+      "val_loss": 0.154106,
+      "val_accuracy": 0.955556,
+      "test_loss": 0.167438,
+      "accuracy": 0.96,
+      "correct": 216,
+      "count": 225,
+      "errors": 9,
+      "macro_precision": 0.962778,
+      "macro_recall": 0.96,
+      "macro_f1": 0.959305,
+      "use_landmarks": true
+    },
+    {
+      "key": "fusion_final",
+      "label": "Fusion v2 (fusion_final)",
+      "architecture": "MobileNetLandmarkFusion",
+      "parameters": 1541231,
+      "epoch": 19,
+      "val_loss": 0.120499,
+      "val_accuracy": 0.973333,
+      "test_loss": 0.164216,
+      "accuracy": 0.964444,
+      "correct": 217,
+      "count": 225,
+      "errors": 8,
+      "macro_precision": 0.965427,
+      "macro_recall": 0.964444,
+      "macro_f1": 0.96423,
+      "use_landmarks": true
+    },
+    {
+      "key": "fusion_final_ablation",
+      "label": "Fusion v2 (--without-landmarks)",
+      "architecture": "MobileNetLandmarkFusion",
+      "parameters": 1541231,
+      "epoch": 19,
+      "val_loss": null,
+      "val_accuracy": null,
+      "test_loss": 0.480878,
+      "accuracy": 0.853333,
+      "correct": 192,
+      "count": 225,
+      "errors": 33,
+      "macro_precision": 0.872204,
+      "macro_recall": 0.853333,
+      "macro_f1": 0.854266,
+      "use_landmarks": false
+    }
+  ],
+  "landmark_subsets": [
+    {
+      "subset": "detected_landmarks",
+      "count": 212,
+      "mobilenet15_correct": 191,
+      "mobilenet15_accuracy": 0.900943,
+      "fusion_final_correct": 206,
+      "fusion_final_accuracy": 0.971698
+    },
+    {
+      "subset": "missing_landmarks",
+      "count": 13,
+      "mobilenet15_correct": 10,
+      "mobilenet15_accuracy": 0.769231,
+      "fusion_final_correct": 11,
+      "fusion_final_accuracy": 0.846154
+    }
+  ],
+  "error_pairs": [
+    {
+      "true_class": "four",
+      "predicted_class": "three",
+      "mobilenet_15": 4,
+      "fusion_final": 2,
+      "delta": -2
+    },
+    {
+      "true_class": "call",
+      "predicted_class": "thumbs_up",
+      "mobilenet_15": 2,
+      "fusion_final": 1,
+      "delta": -1
+    },
+    {
+      "true_class": "fist",
+      "predicted_class": "point",
+      "mobilenet_15": 2,
+      "fusion_final": 0,
+      "delta": -2
+    },
+    {
+      "true_class": "ok",
+      "predicted_class": "three",
+      "mobilenet_15": 2,
+      "fusion_final": 0,
+      "delta": -2
+    },
+    {
+      "true_class": "rock",
+      "predicted_class": "two_up",
+      "mobilenet_15": 2,
+      "fusion_final": 0,
+      "delta": -2
+    },
+    {
+      "true_class": "four",
+      "predicted_class": "mute",
+      "mobilenet_15": 1,
+      "fusion_final": 1,
+      "delta": 0
+    },
+    {
+      "true_class": "grabbing",
+      "predicted_class": "call",
+      "mobilenet_15": 1,
+      "fusion_final": 1,
+      "delta": 0
+    },
+    {
+      "true_class": "one",
+      "predicted_class": "fist",
+      "mobilenet_15": 1,
+      "fusion_final": 0,
+      "delta": -1
+    },
+    {
+      "true_class": "peace",
+      "predicted_class": "rock",
+      "mobilenet_15": 1,
+      "fusion_final": 0,
+      "delta": -1
+    },
+    {
+      "true_class": "peace",
+      "predicted_class": "three",
+      "mobilenet_15": 1,
+      "fusion_final": 0,
+      "delta": -1
+    },
+    {
+      "true_class": "point",
+      "predicted_class": "fist",
+      "mobilenet_15": 1,
+      "fusion_final": 1,
+      "delta": 0
+    },
+    {
+      "true_class": "point",
+      "predicted_class": "thumbs_up",
+      "mobilenet_15": 1,
+      "fusion_final": 0,
+      "delta": -1
+    },
+    {
+      "true_class": "rock",
+      "predicted_class": "three",
+      "mobilenet_15": 1,
+      "fusion_final": 0,
+      "delta": -1
+    },
+    {
+      "true_class": "three",
+      "predicted_class": "four",
+      "mobilenet_15": 1,
+      "fusion_final": 1,
+      "delta": 0
+    },
+    {
+      "true_class": "three",
+      "predicted_class": "mute",
+      "mobilenet_15": 1,
+      "fusion_final": 0,
+      "delta": -1
+    },
+    {
+      "true_class": "three",
+      "predicted_class": "two_up",
+      "mobilenet_15": 1,
+      "fusion_final": 0,
+      "delta": -1
+    },
+    {
+      "true_class": "thumbs_up",
+      "predicted_class": "call",
+      "mobilenet_15": 1,
+      "fusion_final": 1,
+      "delta": 0
+    }
+  ],
+  "history_6class_note": "Другой test-набор (270 фото, 6 классов); не смешивается с 15-классовой таблицей.",
+  "history_6class": [
+    {
+      "run": "baseline",
+      "architecture": "GestureCNN",
+      "classes": 6,
+      "test_count": 270,
+      "val_loss": 0.347518,
+      "test_accuracy": 0.92963,
+      "test_correct": 251,
+      "test_loss": 0.238482,
+      "macro_f1": 0.927475
+    },
+    {
+      "run": "augmented",
+      "architecture": "GestureCNN",
+      "classes": 6,
+      "test_count": 270,
+      "val_loss": 0.273942,
+      "test_accuracy": 0.92963,
+      "test_correct": 251,
+      "test_loss": 0.205424,
+      "macro_f1": 0.930031
+    },
+    {
+      "run": "mobilenet_frozen",
+      "architecture": "MobileNetV3Small",
+      "classes": 6,
+      "test_count": 270,
+      "val_loss": 0.2713,
+      "test_accuracy": 0.944444,
+      "test_correct": 255,
+      "test_loss": 0.180542,
+      "macro_f1": 0.943857
+    },
+    {
+      "run": "mobilenet_finetune",
+      "architecture": "MobileNetV3Small",
+      "classes": 6,
+      "test_count": 270,
+      "val_loss": 0.096414,
+      "test_accuracy": 0.977778,
+      "test_correct": 264,
+      "test_loss": 0.062388,
+      "macro_f1": 0.977601
+    }
+  ],
+  "smoothing_scenarios_all_passed": true
+}

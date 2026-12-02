@@ -1,0 +1,53 @@
+{
+  "accuracy": 0.9296296296296296,
+  "correct": 251,
+  "count": 270,
+  "macro": {
+    "precision": 0.929813786959948,
+    "recall": 0.9296296296296297,
+    "f1": 0.9274747006249676
+  },
+  "weighted": {
+    "precision": 0.9298137869599479,
+    "recall": 0.9296296296296296,
+    "f1": 0.9274747006249675
+  },
+  "loss": 0.2384817174187413,
+  "split": "test",
+  "device": "mps",
+  "checkpoint": "/Users/artyom/Projects/DeepLearning/models/baseline/best.pt",
+  "checkpoint_epoch": 17,
+  "checkpoint_sha256": "c64a2b7fef05b58430d71d3e37c2163931ff4577be848d692dcf57783ddf6138",
+  "selection": "minimum validation loss",
+  "classes": [
+    "thumbs_up",
+    "thumbs_down",
+    "peace",
+    "ok",
+    "open_palm",
+    "fist"
+  ],
+  "checkpoint_val_metrics": {
+    "loss": 0.34751797989010813,
+    "accuracy": 0.8925925925925926,
+    "correct": 241,
+    "count": 270
+  },
+  "architecture": "GestureCNN",
+  "preprocessing": {
+    "image_size": 128,
+    "mean": [
+      0.5,
+      0.5,
+      0.5
+    ],
+    "std": [
+      0.5,
+      0.5,
+      0.5
+    ]
+  },
+  "dataset_root": "/Users/artyom/Projects/DeepLearning/data/processed",
+  "dataset_manifest_sha256": "781431321f3f870e223010b3f05d2510e3bb2b189fb8779ccf947cd889d06b66",
+  "same_dataset_as_training": true
+}

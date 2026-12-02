@@ -1,0 +1,10 @@
+image,true_class,predicted_class,confidence,correct
+/Users/artyom/Projects/DeepLearning/data/processed15/test/four/hagrid_778551db-d37b-43d4-a315-a8289ab24c19.png,four,three,0.998108983039856,False
+/Users/artyom/Projects/DeepLearning/data/processed15/test/thumbs_up/hagrid_0fbfc30c-2da6-4d2a-b53c-1b828109fedc.png,thumbs_up,call,0.995952844619751,False
+/Users/artyom/Projects/DeepLearning/data/processed15/test/call/hagrid_bd9d5539-b99c-4dbb-b3ad-a2a9e5408cad.png,call,thumbs_up,0.9909188747406006,False
+/Users/artyom/Projects/DeepLearning/data/processed15/test/four/hagrid_845dacfa-7a62-47be-9fb5-e93c7c541f21.png,four,three,0.8972792625427246,False
+/Users/artyom/Projects/DeepLearning/data/processed15/test/fist/hagrid_7211e6b6-d995-4d24-a153-1e3e9705eeb2.png,fist,point,0.797153890132904,False
+/Users/artyom/Projects/DeepLearning/data/processed15/test/point/hagrid_7b1d1445-733a-4fef-ac84-c9ea2374a9cd.png,point,fist,0.7761363387107849,False
+/Users/artyom/Projects/DeepLearning/data/processed15/test/four/hagrid_c6b43cfc-ef6e-491a-980c-ca2db0791b31.png,four,three,0.5820278525352478,False
+/Users/artyom/Projects/DeepLearning/data/processed15/test/four/hagrid_ce8db4e8-613f-452e-ba69-dcbdc9fa4c8c.png,four,mute,0.5599804520606995,False
+/Users/artyom/Projects/DeepLearning/data/processed15/test/grabbing/hagrid_926e52b2-9e5b-4af2-8620-f9d64b710746.png,grabbing,peace,0.41044461727142334,False

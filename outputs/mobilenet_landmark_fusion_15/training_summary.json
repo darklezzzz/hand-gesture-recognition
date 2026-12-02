@@ -1,0 +1,13 @@
+{
+  "best_epoch": 13,
+  "best_val_loss": 0.1541059625646772,
+  "best_val_accuracy": 0.9555555555555556,
+  "epochs_completed": 18,
+  "stopped_early": true,
+  "seconds": 54.15887191699585,
+  "parameters": 1541231,
+  "checkpoint": "/Users/artyom/Projects/DeepLearning/models/mobilenet_landmark_fusion_15/best.pt",
+  "trainable_parameters_at_best": 23375,
+  "output": "/Users/artyom/Projects/DeepLearning/outputs/mobilenet_landmark_fusion_15",
+  "test_evaluated": false
+}

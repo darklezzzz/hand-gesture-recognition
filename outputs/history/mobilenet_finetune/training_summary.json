@@ -1,0 +1,13 @@
+{
+  "best_epoch": 7,
+  "best_val_loss": 0.0964138811626644,
+  "best_val_accuracy": 0.9666666666666667,
+  "epochs_completed": 12,
+  "stopped_early": true,
+  "seconds": 54.30238120799186,
+  "parameters": 1524006,
+  "checkpoint": "/Users/artyom/Projects/DeepLearning/models/mobilenet_finetune/best.pt",
+  "trainable_parameters_at_best": 1241638,
+  "output": "/Users/artyom/Projects/DeepLearning/outputs/mobilenet_finetune",
+  "test_evaluated": false
+}
